@@ -1,0 +1,439 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+  overflow: hidden;
+}
+
+.bible-container {
+  max-width: 900px;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.bible-header {
+  flex-shrink: 0;
+  text-align: center;
+  background-color: black;
+  padding: 0 15px;
+  border-bottom: 1px solid red;
+}
+
+.scripture-container {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 10px 20px;
+}
+
+h1, h2, h3 {
+  text-align: center;
+}
+
+h1 {
+  color: red;
+}
+
+p {
+  line-height: 1.8;
+  text-align: left;
+}
+
+.verse-number {
+  color: gray;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+.chapter-selector {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.chapter-selector select {
+  background-color: black;
+  color: white;
+  border: 1px solid red;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.red-letter {
+  color: #ff3333;
+}
+
+.strongs-word {
+  all: unset;
+  display: inline;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.strongs-word:focus-visible {
+  outline: 1px dotted currentColor;
+}
+
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.strongs-modal {
+  position: relative;
+  background-color: #111;
+  color: white;
+  border: 1px solid red;
+  border-radius: 10px;
+  padding: 25px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.modal-close {
+  position: absolute;
+  top: 8px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.greek-word {
+  color: #ff3333;
+  font-size: 32px;
+}
+
+.strongs-modal h4 {
+  color: #ff3333;
+  margin-bottom: 5px;
+}
+
+.strongs-modal p {
+  margin-top: 5px;
+}
+
+.strongs-modal hr {
+  border: none;
+  border-top: 1px solid #444;
+}
+
+.toggle-button {
+  background-color: black;
+  color: white;
+  border: 1px solid red;
+  border-radius: 5px;
+  padding: 8px 15px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.toggle-button[aria-pressed="true"] {
+  background-color: #990000;
+}
+
+.scripture-paragraph {
+  line-height: 1.8;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.toggle-button {
+  margin: 4px;
+}
+
+
+/* Dark mode colors */
+
+.dark-mode {
+  --background-color: #000000;
+  --text-color: #ffffff;
+  --red-letter-color: #ff3333;
+  --verse-number-color: #999999;
+  --modal-background: #111111;
+  --border-color: #ff3333;
+}
+
+/* Light mode colors */
+
+.light-mode {
+  --background-color: #ffffff;
+  --text-color: #111111;
+  --red-letter-color: #b91c1c;
+  --verse-number-color: #666666;
+  --modal-background: #f5f5f5;
+  --border-color: #b91c1c;
+}
+
+/* Apply theme colors */
+
+.bible-container {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.bible-header {
+  background-color: var(--background-color);
+  border-color: var(--border-color);
+}
+
+.bible-container h1 {
+  color: var(--red-letter-color);
+}
+
+.scripture-container {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.red-letter {
+  color: var(--red-letter-color);
+}
+
+.verse-number {
+  color: var(--verse-number-color);
+}
+
+.chapter-selector select,
+.toggle-button {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+.toggle-button[aria-pressed="true"] {
+  background-color: var(--border-color);
+  color: white;
+}
+
+/* Apply theme to entire browser background */
+
+body:has(.light-mode) {
+  background-color: #ffffff;
+}
+
+body:has(.dark-mode) {
+  background-color: #000000;
+}
+
+body:has(.light-mode) .strongs-modal {
+  background-color: #f5f5f5;
+  color: #111111;
+  border-color: #b91c1c;
+}
+
+body:has(.light-mode) .modal-close {
+  color: #111111;
+}
+
+body:has(.light-mode) .greek-word,
+body:has(.light-mode) .strongs-modal h4 {
+  color: #b91c1c;
+}
+
+body:has(.light-mode) .strongs-modal hr {
+  border-color: #cccccc;
+}
+
+
+.book-modal {
+  position: relative;
+  background-color: #111;
+  color: white;
+  border: 1px solid red;
+  border-radius: 10px;
+  padding: 25px;
+  width: 95%;
+  max-width: 600px;
+  max-height: 85vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.testament-selector {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.book-button {
+  background-color: black;
+  color: white;
+  border: 1px solid red;
+  border-radius: 5px;
+  padding: 12px 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.book-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+  border-color: gray;
+}
+
+.book-button:not(:disabled):hover {
+  background-color: #990000;
+}
+
+/* Light mode */
+
+body:has(.light-mode) .book-modal {
+  background-color: #f5f5f5;
+  color: #111111;
+  border-color: #b91c1c;
+}
+
+body:has(.light-mode) .book-button,
+body:has(.light-mode) .book-modal .toggle-button {
+  background-color: white;
+  color: black;
+  border-color: #b91c1c;
+}
+
+body:has(.light-mode) .book-modal
+.toggle-button[aria-pressed="true"] {
+  background-color: #b91c1c;
+  color: white;
+}
+
+body:has(.light-mode) .book-button:disabled {
+  border-color: gray;
+}
+
+
+.chapter-modal {
+    position: relative;
+    background-color: #111;
+    color: white;
+    border: 1px solid red;
+    border-radius: 10px;
+    padding: 25px;
+    width: 95%;
+    max-width: 500px;
+    max-height: 85vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 6px;
+}
+
+.chapter-button {
+    background-color: black;
+    color: white;
+    border: 1px solid red;
+    border-radius: 5px;
+    padding: 12px 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.chapter-button:hover {
+    background-color: #660000;
+}
+
+.chapter-button[aria-pressed="true"] {
+    background-color: #990000;
+    color: white;
+}
+
+/* Light mode */
+
+body:has(.light-mode) .chapter-modal {
+    background-color: #f5f5f5;
+    color: #111111;
+    border-color: #b91c1c;
+}
+
+body:has(.light-mode) .chapter-button {
+    background-color: white;
+    color: black;
+    border-color: #b91c1c;
+}
+
+body:has(.light-mode) .chapter-button:hover {
+    background-color: #eeeeee;
+}
+
+body:has(.light-mode)
+.chapter-button[aria-pressed="true"] {
+    background-color: #b91c1c;
+    color: white;
+}
+
+
+/* READER TOOLBAR */
+
+.reader-toolbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.toolbar-button {
+  background-color: transparent;
+  color: var(--red-letter-color);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.toolbar-button:hover {
+  border-color: var(--border-color);
+}
+
+.toolbar-button[aria-pressed="true"] {
+  background-color: var(--border-color);
+  color: white;
+}
+
+.toolbar-button:focus-visible {
+  outline: 2px solid var(--border-color);
+  outline-offset: 2px;
+}
+
+
+
+
+
