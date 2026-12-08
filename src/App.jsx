@@ -7,13 +7,14 @@ import BookModal from './components/BookModal';
 import ChapterModal from './components/ChapterModal';
 import { saveSetting, loadSetting } from './utils/storage';
 import Toolbar from './components/Toolbar';
+import { getSeason } from './utils/seasons';
 
 const fontSizes = [16, 20, 24, 28];
 
 function App() {
 
     // STATE VARIABLES
-
+    const season = getSeason();
     const [chapterIndex, setChapterIndex] = useState(() => {
 
         const saved = loadSetting('chapterIndex', 0);
@@ -33,13 +34,13 @@ function App() {
     const [fontSizeIndex, setFontSizeIndex] = useState(() => {
 
         const saved = loadSetting('fontSizeIndex', 0);
-
+    
         return Number.isInteger(saved) &&
             saved >= 0 &&
             saved < fontSizes.length
             ? saved
             : 0;
-
+    
     });
 
     const [darkMode, setDarkMode] = useState(
@@ -76,6 +77,8 @@ function App() {
         fontSizeIndex,
         darkMode
     ]);
+// SEASONAL BACKGROUND
+
 
 
     // EVENT HANDLER FUNCTIONS
@@ -111,7 +114,13 @@ function App() {
 
     return (
 
-        <div className={`bible-container ${darkMode ? 'dark-mode' : 'light-mode'}`}>
+        <div
+    className={`bible-container ${darkMode ? 'dark-mode' : 'light-mode'}`}
+    style={{
+        '--seasonal-background':
+            `url("${import.meta.env.BASE_URL}images/${season}.jpg")`
+    }}
+>
 
             
 <div className="bible-header">

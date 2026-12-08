@@ -166,14 +166,16 @@ p {
 
 /* Dark mode colors */
 
+
 .dark-mode {
-  --background-color: #000000;
-  --text-color: #ffffff;
+  --background-color: #181818;
+  --text-color: #f5f5f5;
   --red-letter-color: #ff3333;
   --verse-number-color: #999999;
-  --modal-background: #111111;
+  --modal-background: #242424;
   --border-color: #ff3333;
 }
+
 
 /* Light mode colors */
 
@@ -405,10 +407,11 @@ body:has(.light-mode)
   margin: 15px 0;
 }
 
+
 .toolbar-button {
   background-color: transparent;
   color: var(--red-letter-color);
-  border: 1px solid transparent;
+  border: 1px solid var(--border-color);
   border-radius: 6px;
   width: 44px;
   height: 44px;
@@ -417,7 +420,37 @@ body:has(.light-mode)
   display: flex;
   justify-content: center;
   align-items: center;
+  transition: box-shadow 0.25s ease,
+              background-color 0.25s ease;
 }
+
+/* HOVER GLOW */
+
+.toolbar-button:hover {
+  box-shadow: 0 0 12px var(--border-color);
+}
+
+/* SELECTED GLOW */
+
+.toolbar-button[aria-pressed="true"] {
+  background-color: rgba(255, 0, 0, 0.15);
+  box-shadow: 0 0 15px var(--border-color);
+}
+
+/* CLICK EFFECT */
+
+.toolbar-button:active {
+  box-shadow: 0 0 20px var(--border-color);
+}
+
+/* KEYBOARD FOCUS */
+
+.toolbar-button:focus-visible {
+  outline: 2px solid var(--border-color);
+  outline-offset: 3px;
+  box-shadow: 0 0 12px var(--border-color);
+}
+
 
 .toolbar-button:hover {
   border-color: var(--border-color);
@@ -432,6 +465,114 @@ body:has(.light-mode)
   outline: 2px solid var(--border-color);
   outline-offset: 2px;
 }
+
+/* DARK MODE BLUE HOVER GLOW */
+
+.dark-mode .toolbar-button:hover {
+  box-shadow:
+      0 0 10px #b3e5fc,
+      0 0 20px #66ccff,
+      0 0 35px #00bfff,
+      0 0 50px #0099ff;
+}
+
+/* SEASONAL BACKGROUND */
+
+body {
+  background-color: #181818;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* BIBLE READER CONTAINER */
+
+.bible-container {
+  background-color: var(--background-color);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
+}
+
+.bible-header {
+  background-color: var(--background-color);
+}
+
+.scripture-container {
+  background-color: var(--background-color);
+}
+
+
+/* DARK MODE MODAL DESIGN */
+
+body:has(.dark-mode) .strongs-modal,
+body:has(.dark-mode) .book-modal,
+body:has(.dark-mode) .chapter-modal {
+    background-color: #242424;
+    color: #f5f5f5;
+    border: 1px solid #ff3333;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.8);
+}
+
+body:has(.dark-mode) .book-button,
+body:has(.dark-mode) .chapter-button,
+body:has(.dark-mode) .book-modal .toggle-button {
+    background-color: #333333;
+    color: #f5f5f5;
+    border: 1px solid #ff3333;
+}
+
+body:has(.dark-mode) .chapter-button[aria-pressed="true"],
+body:has(.dark-mode) .book-modal .toggle-button[aria-pressed="true"] {
+    background-color: #990000;
+    color: white;
+}
+
+body:has(.dark-mode) .book-button:disabled {
+    border-color: #777777;
+    opacity: 0.4;
+}
+
+body:has(.dark-mode) .book-button:not(:disabled):hover,
+body:has(.dark-mode) .chapter-button:hover,
+body:has(.dark-mode) .book-modal .toggle-button:hover {
+    box-shadow:
+        0 0 5px #b3e5fc,
+        0 0 10px #66ccff,
+        0 0 15px #00bfff;
+}
+
+/* AUTOMATIC SEASONAL BACKGROUND */
+
+body {
+  background-image: var(--seasonal-background);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+@media (max-width: 900px) {
+  body {
+      background-image: none;
+  }
+}
+.bible-container::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: var(--seasonal-background);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+@media (max-width: 900px) {
+  .bible-container::before {
+      display: none;
+  }
+}
+
 
 
 
