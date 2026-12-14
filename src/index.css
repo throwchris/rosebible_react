@@ -215,6 +215,9 @@ p {
 
 .verse-number {
   color: var(--verse-number-color);
+  font-size: 12px;
+  margin-right: 0;
+  vertical-align: super;
 }
 
 .chapter-selector select,

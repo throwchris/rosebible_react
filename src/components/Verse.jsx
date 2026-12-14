@@ -30,7 +30,7 @@ function Verse({ verse, paragraphMode }) {
                     {verse.verse}
                 </span>
 
-                {' '}
+                
 
                 {verse.segments.map((segment, index) => (
 
