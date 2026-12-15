@@ -1,7 +1,7 @@
 import mark from './mark.json';
+import john from './john.json';
 
 export const bibleData = {
-
-    Mark: mark
-
+    Mark: mark,
+    John: john
 };
