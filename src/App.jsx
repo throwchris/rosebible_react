@@ -1,4 +1,4 @@
-
+import { bibleData } from './data/bibleData';
 import SearchModal from './components/SearchModal';
 import { useState, useEffect } from 'react';
 import Header from './components/Header';
@@ -9,6 +9,7 @@ import ChapterModal from './components/ChapterModal';
 import { saveSetting, loadSetting } from './utils/storage';
 import Toolbar from './components/Toolbar';
 import { getSeason } from './utils/seasons';
+
 
 const fontSizes = [16, 20, 24, 28];
 
@@ -114,6 +115,29 @@ function App() {
     function handleSearchSelect(result) {
 
         console.log("Selected scripture:", result);
+    
+        const book = bibleData[result.book];
+    
+        if (!book) {
+            console.log("Book not found:", result.book);
+            return;
+        }
+    
+        const newChapterIndex = book.chapters.findIndex(
+            (chapter) => chapter.chapter === result.chapter
+        );
+    
+        console.log("Current chapter index:", chapterIndex);
+        console.log("New chapter index:", newChapterIndex);
+    
+        if (newChapterIndex === -1) {
+            console.log("Chapter not found");
+            return;
+        }
+    
+        setSelectedBook(result.book);
+    
+        setChapterIndex(newChapterIndex);
     
         setShowSearchModal(false);
     

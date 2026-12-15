@@ -24,13 +24,16 @@ function Verse({ verse, paragraphMode }) {
 
     return (
         <>
-            <VerseTag className="verse">
+            <VerseTag
+                id={`verse-${verse.verse}`}
+                className="verse"
+            >
 
                 <span className="verse-number">
                     {verse.verse}
                 </span>
 
-                
+
 
                 {verse.segments.map((segment, index) => (
 
@@ -66,8 +69,8 @@ function Verse({ verse, paragraphMode }) {
 
                 ))}
 
-{' '}
-</VerseTag>
+                {' '}
+            </VerseTag>
 
             {selectedWord && (
                 <StrongsModal
