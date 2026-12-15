@@ -36,13 +36,13 @@ function App() {
     const [fontSizeIndex, setFontSizeIndex] = useState(() => {
 
         const saved = loadSetting('fontSizeIndex', 0);
-    
+
         return Number.isInteger(saved) &&
             saved >= 0 &&
             saved < fontSizes.length
             ? saved
             : 0;
-    
+
     });
 
     const [darkMode, setDarkMode] = useState(
@@ -54,8 +54,10 @@ function App() {
     const [bookModalOpen, setBookModalOpen] = useState(false);
 
     const [chapterModalOpen, setChapterModalOpen] = useState(false);
-    
+
     const [showSearchModal, setShowSearchModal] = useState(false);
+
+    const [targetVerse, setTargetVerse] = useState(null);
 
     // CURRENT CHAPTER
 
@@ -80,7 +82,46 @@ function App() {
         fontSizeIndex,
         darkMode
     ]);
-// SEASONAL BACKGROUND
+
+   // SCROLL TO SELECTED VERSE
+
+useEffect(() => {
+
+    if (targetVerse === null) {
+        return;
+    }
+
+    const timer = setTimeout(() => {
+
+        const verseElement = document.getElementById(
+            `verse-${targetVerse}`
+        );
+
+        if (verseElement) {
+
+            verseElement.scrollIntoView({
+                behavior: 'smooth',
+                block: 'center'
+            });
+            
+            // Highlight selected verse
+            verseElement.classList.add('verse-highlight');
+            
+            // Remove highlight after 3 seconds
+            setTimeout(() => {
+                verseElement.classList.remove('verse-highlight');
+            }, 3000);
+            
+            setTargetVerse(null);
+
+        }
+
+    }, 200);
+
+    return () => clearTimeout(timer);
+
+}, [targetVerse, chapterIndex, selectedBook]);
+    // SEASONAL BACKGROUND
 
 
 
@@ -114,12 +155,9 @@ function App() {
 
     function handleSearchSelect(result) {
 
-        console.log("Selected scripture:", result);
-    
         const book = bibleData[result.book];
     
         if (!book) {
-            console.log("Book not found:", result.book);
             return;
         }
     
@@ -127,17 +165,15 @@ function App() {
             (chapter) => chapter.chapter === result.chapter
         );
     
-        console.log("Current chapter index:", chapterIndex);
-        console.log("New chapter index:", newChapterIndex);
-    
         if (newChapterIndex === -1) {
-            console.log("Chapter not found");
             return;
         }
     
         setSelectedBook(result.book);
     
         setChapterIndex(newChapterIndex);
+    
+        setTargetVerse(result.verse);
     
         setShowSearchModal(false);
     
@@ -147,42 +183,42 @@ function App() {
     return (
 
         <div
-    className={`bible-container ${darkMode ? 'dark-mode' : 'light-mode'}`}
-    style={{
-        '--seasonal-background':
-            `url("${import.meta.env.BASE_URL}images/${season}.jpg")`
-    }}
->
-
-            
-<div className="bible-header">
-
-<Header />
-
-<Toolbar
-    paragraphMode={paragraphMode}
-    darkMode={darkMode}
-    fontSize={fontSizes[fontSizeIndex]}
-
-    onOpenBooks={() => setBookModalOpen(true)}
-
-    onOpenChapters={() => setChapterModalOpen(true)}
-
-    onToggleParagraph={() => setParagraphMode(!paragraphMode)}
-
-    onChangeFontSize={changeFontSize}
-
-    onToggleDarkMode={() => setDarkMode(!darkMode)}
-
-    onOpenSearch={() => setShowSearchModal(true)}
-/>
+            className={`bible-container ${darkMode ? 'dark-mode' : 'light-mode'}`}
+            style={{
+                '--seasonal-background':
+                    `url("${import.meta.env.BASE_URL}images/${season}.jpg")`
+            }}
+        >
 
 
-<h2>The Gospel According to {selectedBook}</h2>
+            <div className="bible-header">
 
-<h3>Chapter {chapter.chapter}</h3>
+                <Header />
 
-</div>
+                <Toolbar
+                    paragraphMode={paragraphMode}
+                    darkMode={darkMode}
+                    fontSize={fontSizes[fontSizeIndex]}
+
+                    onOpenBooks={() => setBookModalOpen(true)}
+
+                    onOpenChapters={() => setChapterModalOpen(true)}
+
+                    onToggleParagraph={() => setParagraphMode(!paragraphMode)}
+
+                    onChangeFontSize={changeFontSize}
+
+                    onToggleDarkMode={() => setDarkMode(!darkMode)}
+
+                    onOpenSearch={() => setShowSearchModal(true)}
+                />
+
+
+                <h2>The Gospel According to {selectedBook}</h2>
+
+                <h3>Chapter {chapter.chapter}</h3>
+
+            </div>
 
 
 
@@ -212,31 +248,31 @@ function App() {
 
             {chapterModalOpen && (
 
-<ChapterModal
-    book={selectedBook}
-    chapters={mark.chapters}
-    chapterIndex={chapterIndex}
-    onSelectChapter={handleChapterSelect}
-    onClose={() => setChapterModalOpen(false)}
-/>
+                <ChapterModal
+                    book={selectedBook}
+                    chapters={mark.chapters}
+                    chapterIndex={chapterIndex}
+                    onSelectChapter={handleChapterSelect}
+                    onClose={() => setChapterModalOpen(false)}
+                />
 
-)}
+            )}
 
 
-{/* SEARCH MODAL */}
+            {/* SEARCH MODAL */}
 
-{showSearchModal && (
+            {showSearchModal && (
 
-<SearchModal
-    onClose={() => setShowSearchModal(false)}
-    onSelect={handleSearchSelect}
-/>
+                <SearchModal
+                    onClose={() => setShowSearchModal(false)}
+                    onSelect={handleSearchSelect}
+                />
 
-)}
+            )}
 
-</div>
+        </div>
 
-);
+    );
 
 }
 
