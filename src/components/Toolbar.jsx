@@ -1,5 +1,6 @@
 
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faMagnifyingGlass } from '@fortawesome/free-solid-svg-icons';
 
 import {
     faBookOpen,
@@ -19,7 +20,8 @@ function Toolbar({
     onOpenChapters,
     onToggleParagraph,
     onChangeFontSize,
-    onToggleDarkMode
+    onToggleDarkMode,
+    onOpenSearch
 }) {
 
     return (
@@ -87,6 +89,15 @@ function Toolbar({
                     icon={darkMode ? faSun : faMoon}
                 />
             </button>
+
+            <button
+    className="toolbar-button"
+    onClick={onOpenSearch}
+    title="Search Bible"
+    aria-label="Search Bible"
+>
+    <FontAwesomeIcon icon={faMagnifyingGlass} />
+</button>
 
         </div>
 

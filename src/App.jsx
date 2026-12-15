@@ -1,4 +1,5 @@
 
+import SearchModal from './components/SearchModal';
 import { useState, useEffect } from 'react';
 import Header from './components/Header';
 import BibleReader from './components/BibleReader';
@@ -52,7 +53,8 @@ function App() {
     const [bookModalOpen, setBookModalOpen] = useState(false);
 
     const [chapterModalOpen, setChapterModalOpen] = useState(false);
-
+    
+    const [showSearchModal, setShowSearchModal] = useState(false);
 
     // CURRENT CHAPTER
 
@@ -109,7 +111,13 @@ function App() {
 
     }
 
+    function handleSearchSelect(result) {
 
+        console.log("Selected scripture:", result);
+    
+        setShowSearchModal(false);
+    
+    }
     // USER INTERFACE
 
     return (
@@ -141,7 +149,10 @@ function App() {
     onChangeFontSize={changeFontSize}
 
     onToggleDarkMode={() => setDarkMode(!darkMode)}
+
+    onOpenSearch={() => setShowSearchModal(true)}
 />
+
 
 <h2>The Gospel According to {selectedBook}</h2>
 
@@ -177,19 +188,31 @@ function App() {
 
             {chapterModalOpen && (
 
-                <ChapterModal
-                    book={selectedBook}
-                    chapters={mark.chapters}
-                    chapterIndex={chapterIndex}
-                    onSelectChapter={handleChapterSelect}
-                    onClose={() => setChapterModalOpen(false)}
-                />
+<ChapterModal
+    book={selectedBook}
+    chapters={mark.chapters}
+    chapterIndex={chapterIndex}
+    onSelectChapter={handleChapterSelect}
+    onClose={() => setChapterModalOpen(false)}
+/>
 
-            )}
+)}
 
-        </div>
 
-    );
+{/* SEARCH MODAL */}
+
+{showSearchModal && (
+
+<SearchModal
+    onClose={() => setShowSearchModal(false)}
+    onSelect={handleSearchSelect}
+/>
+
+)}
+
+</div>
+
+);
 
 }
 
