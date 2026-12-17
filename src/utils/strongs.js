@@ -1,7 +1,90 @@
+let hebrewLookup = null;
+let hebrewLoadingPromise = null;
+
+
+// LOAD HEBREW DICTIONARY
+
+async function loadHebrewDictionary() {
+
+    if (hebrewLookup) {
+
+        return hebrewLookup;
+
+    }
+
+    if (!hebrewLoadingPromise) {
+
+        hebrewLoadingPromise = (async () => {
+
+            const response = await fetch(
+                `${import.meta.env.BASE_URL}data/strongs-hebrew.json`
+            );
+
+            if (!response.ok) {
+
+                throw new Error(
+                    'Unable to load Hebrew dictionary'
+                );
+
+            }
+
+            const hebrewData = await response.json();
+
+            const hebrewEntries =
+                hebrewData.osis.osisText.div.div;
+
+            const lookup = new Map();
+
+            hebrewEntries.forEach((entry) => {
+
+                const strongNumber = entry.w?.['@_ID'];
+
+                if (strongNumber) {
+
+                    lookup.set(strongNumber, entry);
+
+                }
+
+            });
+
+            hebrewLookup = lookup;
+
+            console.log(
+                'Hebrew dictionary loaded:',
+                hebrewLookup.size
+            );
+
+            return hebrewLookup;
+
+        })();
+
+    }
+
+    try {
+
+        return await hebrewLoadingPromise;
+
+    } catch (error) {
+
+        hebrewLoadingPromise = null;
+
+        throw error;
+
+    }
+
+}
+
+
+// HIDE STRONG'S NUMBERS
 
 export function hideStrongs(text) {
+
     return text.replace(/[GH]\d+/g, '');
+
 }
+
+
+// PARSE STRONG'S NUMBERS
 
 export function parseStrongs(text) {
 
@@ -10,10 +93,51 @@ export function parseStrongs(text) {
         const match = part.match(/([GH]\d+)$/);
 
         return {
+
             text: hideStrongs(part),
+
             strongs: match ? match[1] : null
+
         };
 
     });
+
+}
+
+
+// GET HEBREW STRONG'S ENTRY
+
+export async function getHebrewStrongs(strongNumber) {
+
+    const lookup = await loadHebrewDictionary();
+
+    return lookup.get(strongNumber) || null;
+
+}
+
+
+// IDENTIFY STRONG'S LANGUAGE
+
+export function getStrongsLanguage(strongNumber) {
+
+    if (!strongNumber) {
+
+        return null;
+
+    }
+
+    if (/^G\d+$/.test(strongNumber)) {
+
+        return 'Greek';
+
+    }
+
+    if (/^H\d+$/.test(strongNumber)) {
+
+        return 'Hebrew';
+
+    }
+
+    return null;
 
 }

@@ -1,9 +1,9 @@
+import { getBookTitle } from './utils/bookTitles';
 import { bibleData } from './data/bibleData';
 import SearchModal from './components/SearchModal';
 import { useState, useEffect } from 'react';
 import Header from './components/Header';
 import BibleReader from './components/BibleReader';
-import mark from './data/mark.json';
 import BookModal from './components/BookModal';
 import ChapterModal from './components/ChapterModal';
 import { saveSetting, loadSetting } from './utils/storage';
@@ -17,13 +17,20 @@ function App() {
 
     // STATE VARIABLES
     const season = getSeason();
+    const [selectedBook, setSelectedBook] = useState(() => {
+
+        const saved = loadSetting('selectedBook', 'Mark');
+
+        return bibleData[saved] ? saved : 'Mark';
+
+    });
     const [chapterIndex, setChapterIndex] = useState(() => {
 
         const saved = loadSetting('chapterIndex', 0);
 
         return Number.isInteger(saved) &&
             saved >= 0 &&
-            saved < mark.chapters.length
+            saved < bibleData[selectedBook].chapters.length
             ? saved
             : 0;
 
@@ -49,7 +56,7 @@ function App() {
         () => loadSetting('darkMode', true)
     );
 
-    const [selectedBook, setSelectedBook] = useState('Mark');
+
 
     const [bookModalOpen, setBookModalOpen] = useState(false);
 
@@ -61,12 +68,15 @@ function App() {
 
     // CURRENT CHAPTER
 
-    const chapter = mark.chapters[chapterIndex];
+    const currentBook = bibleData[selectedBook];
 
+    const chapter = currentBook.chapters[chapterIndex];
 
     // SAVE READER PREFERENCES
 
     useEffect(() => {
+
+        saveSetting('selectedBook', selectedBook);
 
         saveSetting('chapterIndex', chapterIndex);
 
@@ -77,50 +87,51 @@ function App() {
         saveSetting('darkMode', darkMode);
 
     }, [
+        selectedBook,
         chapterIndex,
         paragraphMode,
         fontSizeIndex,
         darkMode
     ]);
 
-   // SCROLL TO SELECTED VERSE
+    // SCROLL TO SELECTED VERSE
 
-useEffect(() => {
+    useEffect(() => {
 
-    if (targetVerse === null) {
-        return;
-    }
-
-    const timer = setTimeout(() => {
-
-        const verseElement = document.getElementById(
-            `verse-${targetVerse}`
-        );
-
-        if (verseElement) {
-
-            verseElement.scrollIntoView({
-                behavior: 'smooth',
-                block: 'center'
-            });
-            
-            // Highlight selected verse
-            verseElement.classList.add('verse-highlight');
-            
-            // Remove highlight after 3 seconds
-            setTimeout(() => {
-                verseElement.classList.remove('verse-highlight');
-            }, 3000);
-            
-            setTargetVerse(null);
-
+        if (targetVerse === null) {
+            return;
         }
 
-    }, 200);
+        const timer = setTimeout(() => {
 
-    return () => clearTimeout(timer);
+            const verseElement = document.getElementById(
+                `verse-${targetVerse}`
+            );
 
-}, [targetVerse, chapterIndex, selectedBook]);
+            if (verseElement) {
+
+                verseElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'center'
+                });
+
+                // Highlight selected verse
+                verseElement.classList.add('verse-highlight');
+
+                // Remove highlight after 3 seconds
+                setTimeout(() => {
+                    verseElement.classList.remove('verse-highlight');
+                }, 10000);
+
+                setTargetVerse(null);
+
+            }
+
+        }, 200);
+
+        return () => clearTimeout(timer);
+
+    }, [targetVerse, chapterIndex, selectedBook]);
     // SEASONAL BACKGROUND
 
 
@@ -137,9 +148,15 @@ useEffect(() => {
 
     function handleBookSelect(book) {
 
+        if (!bibleData[book]) {
+            return;
+        }
+
         setSelectedBook(book);
 
         setChapterIndex(0);
+
+        setTargetVerse(null);
 
         setBookModalOpen(false);
 
@@ -156,27 +173,27 @@ useEffect(() => {
     function handleSearchSelect(result) {
 
         const book = bibleData[result.book];
-    
+
         if (!book) {
             return;
         }
-    
+
         const newChapterIndex = book.chapters.findIndex(
             (chapter) => chapter.chapter === result.chapter
         );
-    
+
         if (newChapterIndex === -1) {
             return;
         }
-    
+
         setSelectedBook(result.book);
-    
+
         setChapterIndex(newChapterIndex);
-    
+
         setTargetVerse(result.verse);
-    
+
         setShowSearchModal(false);
-    
+
     }
     // USER INTERFACE
 
@@ -214,7 +231,7 @@ useEffect(() => {
                 />
 
 
-                <h2>The Gospel According to {selectedBook}</h2>
+                <h2>{getBookTitle(selectedBook)}</h2>
 
                 <h3>Chapter {chapter.chapter}</h3>
 
@@ -225,7 +242,7 @@ useEffect(() => {
             {/* SCRIPTURE READER */}
 
             <BibleReader
-                key={chapterIndex}
+                key={`${selectedBook}-${chapterIndex}`}
                 chapter={chapter}
                 paragraphMode={paragraphMode}
                 fontSize={fontSizes[fontSizeIndex]}
@@ -250,7 +267,7 @@ useEffect(() => {
 
                 <ChapterModal
                     book={selectedBook}
-                    chapters={mark.chapters}
+                    chapters={currentBook.chapters}
                     chapterIndex={chapterIndex}
                     onSelectChapter={handleChapterSelect}
                     onClose={() => setChapterModalOpen(false)}
