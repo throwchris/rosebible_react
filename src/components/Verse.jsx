@@ -1,26 +1,52 @@
-
 import { useState } from 'react';
-import { parseStrongs } from '../utils/strongs';
+
+import {
+    parseStrongs,
+    getStrongsLanguage
+} from '../utils/strongs';
+
 import greekDictionary from '../data/strongs-greek.json';
 import StrongsModal from './StrongsModal';
 
+
 function Verse({ verse, paragraphMode }) {
+
     const VerseTag = paragraphMode ? 'span' : 'p';
 
     const [selectedWord, setSelectedWord] = useState(null);
 
+
+    // HANDLE GREEK AND HEBREW WORD CLICKS
+
     function handleWordClick(word) {
 
-        const definition = greekDictionary[word.strongs];
+        const language = getStrongsLanguage(word.strongs);
 
-        if (definition) {
+        console.log('Clicked word:', word);
+        console.log('Strong language:', language);
+
+        if (language === 'Hebrew') {
+
             setSelectedWord({
                 word: word,
-                definition: definition
+                definition: null
             });
+
+        } else if (language === 'Greek') {
+
+            const definition = greekDictionary[word.strongs];
+
+            setSelectedWord({
+                word: word,
+                definition: definition || null
+            });
+
         }
 
     }
+
+
+    // DISPLAY SCRIPTURE
 
     return (
         <>
@@ -32,8 +58,6 @@ function Verse({ verse, paragraphMode }) {
                 <span className="verse-number">
                     {verse.verse}
                 </span>
-
-
 
                 {verse.segments.map((segment, index) => (
 
@@ -70,14 +94,20 @@ function Verse({ verse, paragraphMode }) {
                 ))}
 
                 {' '}
+
             </VerseTag>
 
+
+            {/* STRONG'S CONCORDANCE MODAL */}
+
             {selectedWord && (
+
                 <StrongsModal
                     word={selectedWord.word}
                     definition={selectedWord.definition}
                     onClose={() => setSelectedWord(null)}
                 />
+
             )}
 
         </>
