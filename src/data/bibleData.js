@@ -4,6 +4,8 @@ import luke from './luke.json';
 import john from './john.json';
 import obadiah from './obadiah.json';
 import jude from './jude.json';
+import philemon from './philemon.json';
+import secondJohn from './2john.json';
 
 export const bibleData = {
 
@@ -14,6 +16,8 @@ export const bibleData = {
     Mark: mark,
     Luke: luke,
     John: john,
-    Jude: jude
+    Jude: jude,
+    Philemon: philemon,
+    "2 John": secondJohn
 
 };
