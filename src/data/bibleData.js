@@ -11,20 +11,34 @@ import haggai from './haggai.json';
 import nahum from './nahum.json';
 import jonah from './jonah.json';
 import zephaniah from './zephaniah.json';
+import malachi from './malachi.json';
+import habakkuk from './habakkuk.json';
+import james from './james.json';
+import joel from './joel.json';
+import ruth from './ruth.json';
+import titus from './titus.json';
+import secondThessalonians from './2thessalonians.json';
 
 export const bibleData = {
 
+    Ruth: ruth,
+    Joel: joel,
     Obadiah: obadiah,
     Jonah: jonah,
     Nahum: nahum,
+    Habakkuk: habakkuk,
     Zephaniah: zephaniah,
     Haggai: haggai,
+    Malachi: malachi,
 
     Matthew: matthew,
     Mark: mark,
     Luke: luke,
     John: john,
+    "2 Thessalonians": secondThessalonians,
+    Titus: titus,
     Philemon: philemon,
+    James: james,
     "2 John": secondJohn,
     "3 John": thirdJohn,
     Jude: jude

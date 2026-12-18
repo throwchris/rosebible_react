@@ -1,0 +1,875 @@
+{
+    "book": "Ruth",
+    "chapters": [
+        {
+            "chapter": 1,
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Now it came to passH1961 in the daysH3117 when the judgesH8199 ruled,H8199 that there wasH1961 a famineH7458 in the land.H776 And a certain manH376 of BethlehemjudahH4480 wentH1980 to sojournH1481 in the countryH7704 of Moab,H4124 he,H1931 and his wife,H802 and his twoH8147 sons.H1121",
+                    "segments": [
+                        {
+                            "text": "Now it came to passH1961 in the daysH3117 when the judgesH8199 ruled,H8199 that there wasH1961 a famineH7458 in the land.H776 And a certain manH376 of BethlehemjudahH4480 wentH1980 to sojournH1481 in the countryH7704 of Moab,H4124 he,H1931 and his wife,H802 and his twoH8147 sons.H1121",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "And the nameH8034 of the manH376 was Elimelech,H458 and the nameH8034 of his wifeH802 Naomi,H5281 and the nameH8034 of his twoH8147 sonsH1121 MahlonH4248 and Chilion,H3630 EphrathitesH673 of Bethlehemjudah.H4480 And they cameH935 into the countryH7704 of Moab,H4124 and continuedH1961 there.H8033",
+                    "segments": [
+                        {
+                            "text": "And the nameH8034 of the manH376 was Elimelech,H458 and the nameH8034 of his wifeH802 Naomi,H5281 and the nameH8034 of his twoH8147 sonsH1121 MahlonH4248 and Chilion,H3630 EphrathitesH673 of Bethlehemjudah.H4480 And they cameH935 into the countryH7704 of Moab,H4124 and continuedH1961 there.H8033",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "And ElimelechH458 Naomi'sH5281 husbandH376 died;H4191 and sheH1931 was left,H7604 and her twoH8147 sons.H1121",
+                    "segments": [
+                        {
+                            "text": "And ElimelechH458 Naomi'sH5281 husbandH376 died;H4191 and sheH1931 was left,H7604 and her twoH8147 sons.H1121",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "And they tookH5375 them wivesH802 of the women of Moab;H4125 the nameH8034 of the oneH259 was Orpah,H6204 and the nameH8034 of the otherH8145 Ruth:H7327 and they dwelledH3427 thereH8033 about tenH6235 years.H8141",
+                    "segments": [
+                        {
+                            "text": "And they tookH5375 them wivesH802 of the women of Moab;H4125 the nameH8034 of the oneH259 was Orpah,H6204 and the nameH8034 of the otherH8145 Ruth:H7327 and they dwelledH3427 thereH8033 about tenH6235 years.H8141",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "And MahlonH4248 and ChilionH3630 diedH4191 alsoH1571 bothH8147 of them; and the womanH802 was leftH7604 of her two sonsH4480 and her husband.H4480 ",
+                    "segments": [
+                        {
+                            "text": "And MahlonH4248 and ChilionH3630 diedH4191 alsoH1571 bothH8147 of them; and the womanH802 was leftH7604 of her two sonsH4480 and her husband.H4480 ",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "Then sheH1931 aroseH6965 with her daughters in law,H3618 that she might returnH7725 from the countryH4480 of Moab:H4124 forH3588 she had heardH8085 in the countryH7704 of MoabH4124 how thatH3588 the LORDH3068 had visitedH6485 his peopleH5971 in givingH5414 them bread.H3899",
+                    "segments": [
+                        {
+                            "text": "Then sheH1931 aroseH6965 with her daughters in law,H3618 that she might returnH7725 from the countryH4480 of Moab:H4124 forH3588 she had heardH8085 in the countryH7704 of MoabH4124 how thatH3588 the LORDH3068 had visitedH6485 his peopleH5971 in givingH5414 them bread.H3899",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "Wherefore she went forthH3318 out ofH4480 the placeH4725 whereH834 she was,H1961 and her twoH8147 daughters in lawH3618 with her;H5973 and they wentH1980 on the wayH1870 to returnH7725 untoH413 the landH776 of Judah.H3063",
+                    "segments": [
+                        {
+                            "text": "Wherefore she went forthH3318 out ofH4480 the placeH4725 whereH834 she was,H1961 and her twoH8147 daughters in lawH3618 with her;H5973 and they wentH1980 on the wayH1870 to returnH7725 untoH413 the landH776 of Judah.H3063",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "And NaomiH5281 saidH559 unto her twoH8147 daughters in law,H3618 Go,H1980 returnH7725 eachH802 to her mother'sH517 house:H1004 the LORDH3068 dealH6213 kindlyH2617 withH5973 you, asH834 ye have dealtH6213 withH5973 the dead,H4191 and withH5973 me.",
+                    "segments": [
+                        {
+                            "text": "And NaomiH5281 saidH559 unto her twoH8147 daughters in law,H3618 Go,H1980 returnH7725 eachH802 to her mother'sH517 house:H1004 the LORDH3068 dealH6213 kindlyH2617 withH5973 you, asH834 ye have dealtH6213 withH5973 the dead,H4191 and withH5973 me.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "The LORDH3068 grantH5414 you that ye may findH4672 rest,H4496 eachH802 of you in the houseH1004 of her husband.H376 Then she kissedH5401 them; and they lifted upH5375 their voice,H6963 and wept.H1058",
+                    "segments": [
+                        {
+                            "text": "The LORDH3068 grantH5414 you that ye may findH4672 rest,H4496 eachH802 of you in the houseH1004 of her husband.H376 Then she kissedH5401 them; and they lifted upH5375 their voice,H6963 and wept.H1058",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "And they saidH559 unto her, SurelyH3588 we will returnH7725 withH854 thee unto thy people.H5971",
+                    "segments": [
+                        {
+                            "text": "And they saidH559 unto her, SurelyH3588 we will returnH7725 withH854 thee unto thy people.H5971",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "And NaomiH5281 said,H559 Turn again,H7725 my daughters:H1323 whyH4100 will ye goH1980 withH5973 me? are there yetH5750 any more sonsH1121 in my womb,H4578 that they may beH1961 your husbands?H376",
+                    "segments": [
+                        {
+                            "text": "And NaomiH5281 said,H559 Turn again,H7725 my daughters:H1323 whyH4100 will ye goH1980 withH5973 me? are there yetH5750 any more sonsH1121 in my womb,H4578 that they may beH1961 your husbands?H376",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "Turn again,H7725 my daughters,H1323 goH1980 your way; forH3588 I am too oldH2204 to haveH4480 an husband.H376 IfH3588 I should say,H559 I haveH3426 hope,H8615 if I should haveH1961 an husbandH376 alsoH1571 to night,H3915 and should alsoH1571 bearH3205 sons;H1121",
+                    "segments": [
+                        {
+                            "text": "Turn again,H7725 my daughters,H1323 goH1980 your way; forH3588 I am too oldH2204 to haveH4480 an husband.H376 IfH3588 I should say,H559 I haveH3426 hope,H8615 if I should haveH1961 an husbandH376 alsoH1571 to night,H3915 and should alsoH1571 bearH3205 sons;H1121",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "Would ye tarryH7663 for themH2004 tillH5704 they were grown?H1431 would ye stayH5702 for themH2004 from havingH1961 husbands?H376 nay,H408 my daughters;H1323 forH3588 it grievethH4843 me muchH3966 forH4480 your sakes thatH3588 the handH3027 of the LORDH3068 is gone outH3318 against me.",
+                    "segments": [
+                        {
+                            "text": "Would ye tarryH7663 for themH2004 tillH5704 they were grown?H1431 would ye stayH5702 for themH2004 from havingH1961 husbands?H376 nay,H408 my daughters;H1323 forH3588 it grievethH4843 me muchH3966 forH4480 your sakes thatH3588 the handH3027 of the LORDH3068 is gone outH3318 against me.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "And they lifted upH5375 their voice,H6963 and weptH1058 again:H5750 and OrpahH6204 kissedH5401 her mother in law;H2545 but RuthH7327 claveH1692 unto her.",
+                    "segments": [
+                        {
+                            "text": "And they lifted upH5375 their voice,H6963 and weptH1058 again:H5750 and OrpahH6204 kissedH5401 her mother in law;H2545 but RuthH7327 claveH1692 unto her.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "And she said,H559 Behold,H2009 thy sister in lawH2994 is gone backH7725 untoH413 her people,H5971 and untoH413 her gods:H430 returnH7725 thou afterH310 thy sister in law.H2994",
+                    "segments": [
+                        {
+                            "text": "And she said,H559 Behold,H2009 thy sister in lawH2994 is gone backH7725 untoH413 her people,H5971 and untoH413 her gods:H430 returnH7725 thou afterH310 thy sister in law.H2994",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "And RuthH7327 said,H559 IntreatH6293 me notH408 to leaveH5800 thee, or to returnH7725 from following afterH4480 thee: forH3588 whitherH413 thou goest,H1980 I will go;H1980 and whereH834 thou lodgest,H3885 I will lodge:H3885 thy peopleH5971 shall be my people,H5971 and thy GodH430 my God:H430",
+                    "segments": [
+                        {
+                            "text": "And RuthH7327 said,H559 IntreatH6293 me notH408 to leaveH5800 thee, or to returnH7725 from following afterH4480 thee: forH3588 whitherH413 thou goest,H1980 I will go;H1980 and whereH834 thou lodgest,H3885 I will lodge:H3885 thy peopleH5971 shall be my people,H5971 and thy GodH430 my God:H430",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 17,
+                    "text": "WhereH834 thou diest,H4191 will I die,H4191 and thereH8033 will I be buried:H6912 the LORDH3068 doH6213 soH3541 to me, and moreH3254 also,H3541 if ought butH3588 deathH4194 partH6504 theeH996 and me.H996",
+                    "segments": [
+                        {
+                            "text": "WhereH834 thou diest,H4191 will I die,H4191 and thereH8033 will I be buried:H6912 the LORDH3068 doH6213 soH3541 to me, and moreH3254 also,H3541 if ought butH3588 deathH4194 partH6504 theeH996 and me.H996",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 18,
+                    "text": "When she sawH7200 thatH3588 sheH1931 was stedfastly mindedH553 to goH1980 withH854 her, then she leftH2308 speakingH1696 untoH413 her.",
+                    "segments": [
+                        {
+                            "text": "When she sawH7200 thatH3588 sheH1931 was stedfastly mindedH553 to goH1980 withH854 her, then she leftH2308 speakingH1696 untoH413 her.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 19,
+                    "text": "So they twoH8147 wentH1980 untilH5704 they cameH935 to Bethlehem.H1035 And it came to pass,H1961 when they were comeH935 to Bethlehem,H1035 that allH3605 the cityH5892 was movedH1949 aboutH5921 them, and they said,H559 Is thisH2063 Naomi?H5281",
+                    "segments": [
+                        {
+                            "text": "So they twoH8147 wentH1980 untilH5704 they cameH935 to Bethlehem.H1035 And it came to pass,H1961 when they were comeH935 to Bethlehem,H1035 that allH3605 the cityH5892 was movedH1949 aboutH5921 them, and they said,H559 Is thisH2063 Naomi?H5281",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 20,
+                    "text": "And she saidH559 untoH413 them, CallH7121 me notH408 Naomi,H5281 callH7121 me Mara:H4755 forH3588 the AlmightyH7706 hath dealt very bitterlyH3966 with me.",
+                    "segments": [
+                        {
+                            "text": "And she saidH559 untoH413 them, CallH7121 me notH408 Naomi,H5281 callH7121 me Mara:H4755 forH3588 the AlmightyH7706 hath dealt very bitterlyH3966 with me.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 21,
+                    "text": "IH589 went outH1980 full,H4392 and the LORDH3068 hath brought me home againH7725 empty:H7387 whyH4100 then callH7121 ye me Naomi,H5281 seeing the LORDH3068 hath testifiedH6030 against me, and the AlmightyH7706 hath afflictedH7489 me?",
+                    "segments": [
+                        {
+                            "text": "IH589 went outH1980 full,H4392 and the LORDH3068 hath brought me home againH7725 empty:H7387 whyH4100 then callH7121 ye me Naomi,H5281 seeing the LORDH3068 hath testifiedH6030 against me, and the AlmightyH7706 hath afflictedH7489 me?",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 22,
+                    "text": "So NaomiH5281 returned,H7725 and RuthH7327 the Moabitess,H4125 her daughter in law,H3618 with her,H5973 which returnedH7725 out of the countryH4480 of Moab:H4124 and theyH1992 cameH935 to BethlehemH1035 in the beginningH8462 of barleyH8184 harvest.H7105",
+                    "segments": [
+                        {
+                            "text": "So NaomiH5281 returned,H7725 and RuthH7327 the Moabitess,H4125 her daughter in law,H3618 with her,H5973 which returnedH7725 out of the countryH4480 of Moab:H4124 and theyH1992 cameH935 to BethlehemH1035 in the beginningH8462 of barleyH8184 harvest.H7105",
+                            "redLetter": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "And NaomiH5281 had a kinsmanH4129 of her husband's,H376 a mightyH1368 manH376 of wealth,H2428 of the familyH4480 of Elimelech;H458 and his nameH8034 was Boaz.H1162",
+                    "segments": [
+                        {
+                            "text": "And NaomiH5281 had a kinsmanH4129 of her husband's,H376 a mightyH1368 manH376 of wealth,H2428 of the familyH4480 of Elimelech;H458 and his nameH8034 was Boaz.H1162",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "And RuthH7327 the MoabitessH4125 saidH559 untoH413 Naomi,H5281 Let me nowH4994 goH1980 to the field,H7704 and gleanH3950 ears of cornH7641 afterH310 him in whose sightH5869 I shall findH4672 grace.H2580 And she saidH559 unto her, Go,H1980 my daughter.H1323",
+                    "segments": [
+                        {
+                            "text": "And RuthH7327 the MoabitessH4125 saidH559 untoH413 Naomi,H5281 Let me nowH4994 goH1980 to the field,H7704 and gleanH3950 ears of cornH7641 afterH310 him in whose sightH5869 I shall findH4672 grace.H2580 And she saidH559 unto her, Go,H1980 my daughter.H1323",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "And she went,H1980 and came,H935 and gleanedH3950 in the fieldH7704 afterH310 the reapers:H7114 and her hapH4745 was to lightH7136 on a partH2513 of the fieldH7704 belonging unto Boaz,H1162 whoH834 was of the kindredH4480 of Elimelech.H458",
+                    "segments": [
+                        {
+                            "text": "And she went,H1980 and came,H935 and gleanedH3950 in the fieldH7704 afterH310 the reapers:H7114 and her hapH4745 was to lightH7136 on a partH2513 of the fieldH7704 belonging unto Boaz,H1162 whoH834 was of the kindredH4480 of Elimelech.H458",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "And, behold,H2009 BoazH1162 cameH935 from Bethlehem,H4480 and saidH559 unto the reapers,H7114 The LORDH3068 be withH5973 you. And they answeredH559 him, The LORDH3068 blessH1288 thee.",
+                    "segments": [
+                        {
+                            "text": "And, behold,H2009 BoazH1162 cameH935 from Bethlehem,H4480 and saidH559 unto the reapers,H7114 The LORDH3068 be withH5973 you. And they answeredH559 him, The LORDH3068 blessH1288 thee.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "Then saidH559 BoazH1162 unto his servantH5288 that was setH5324 overH5921 the reapers,H7114 WhoseH4310 damselH5291 is this?H2063",
+                    "segments": [
+                        {
+                            "text": "Then saidH559 BoazH1162 unto his servantH5288 that was setH5324 overH5921 the reapers,H7114 WhoseH4310 damselH5291 is this?H2063",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "And the servantH5288 that was setH5324 overH5921 the reapersH7114 answeredH6030 and said,H559 ItH1931 is the MoabitishH4125 damselH5291 that came backH7725 withH5973 NaomiH5281 out of the countryH4480 of Moab:H4124",
+                    "segments": [
+                        {
+                            "text": "And the servantH5288 that was setH5324 overH5921 the reapersH7114 answeredH6030 and said,H559 ItH1931 is the MoabitishH4125 damselH5291 that came backH7725 withH5973 NaomiH5281 out of the countryH4480 of Moab:H4124",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "And she said,H559 I prayH4994 you, let me gleanH3950 and gatherH622 afterH310 the reapersH7114 among the sheaves:H6016 so she came,H935 and hath continuedH5975 even fromH4480 the morningH1242 untilH5704 now,H6258 thatH2088 she tarriedH3427 a littleH4592 in the house.H1004",
+                    "segments": [
+                        {
+                            "text": "And she said,H559 I prayH4994 you, let me gleanH3950 and gatherH622 afterH310 the reapersH7114 among the sheaves:H6016 so she came,H935 and hath continuedH5975 even fromH4480 the morningH1242 untilH5704 now,H6258 thatH2088 she tarriedH3427 a littleH4592 in the house.H1004",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "Then saidH559 BoazH1162 untoH413 Ruth,H7327 HearestH8085 thou not,H3808 my daughter?H1323 GoH1980 notH408 to gleanH3950 in anotherH312 field,H7704 neitherH1571 goH5674 from hence,H4480 butH3541 abideH1692 here fast byH5973 my maidens:H5291",
+                    "segments": [
+                        {
+                            "text": "Then saidH559 BoazH1162 untoH413 Ruth,H7327 HearestH8085 thou not,H3808 my daughter?H1323 GoH1980 notH408 to gleanH3950 in anotherH312 field,H7704 neitherH1571 goH5674 from hence,H4480 butH3541 abideH1692 here fast byH5973 my maidens:H5291",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "Let thine eyesH5869 be on the fieldH7704 thatH834 they do reap,H7114 and goH1980 thou afterH310 them: have I notH3808 chargedH6680 the young menH5288 that they shall notH1115 touchH5060 thee? and when thou art athirst,H6770 goH1980 untoH413 the vessels,H3627 and drinkH8354 of that whichH4480 the young menH5288 have drawn.H7579",
+                    "segments": [
+                        {
+                            "text": "Let thine eyesH5869 be on the fieldH7704 thatH834 they do reap,H7114 and goH1980 thou afterH310 them: have I notH3808 chargedH6680 the young menH5288 that they shall notH1115 touchH5060 thee? and when thou art athirst,H6770 goH1980 untoH413 the vessels,H3627 and drinkH8354 of that whichH4480 the young menH5288 have drawn.H7579",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "Then she fellH5307 onH5921 her face,H6440 and bowed herselfH7812 to the ground,H776 and saidH559 untoH413 him, WhyH4069 have I foundH4672 graceH2580 in thine eyes,H5869 that thou shouldest take knowledgeH5234 of me, seeing IH595 am a stranger?H5237",
+                    "segments": [
+                        {
+                            "text": "Then she fellH5307 onH5921 her face,H6440 and bowed herselfH7812 to the ground,H776 and saidH559 untoH413 him, WhyH4069 have I foundH4672 graceH2580 in thine eyes,H5869 that thou shouldest take knowledgeH5234 of me, seeing IH595 am a stranger?H5237",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "And BoazH1162 answeredH6030 and saidH559 unto her, It hath fullyH5046 been shewedH5046 me, allH3605 thatH834 thou hast doneH6213 unto(H853) thy mother in lawH2545 sinceH310 the deathH4194 of thine husband:H376 and how thou hast leftH5800 thy fatherH1 and thy mother,H517 and the landH776 of thy nativity,H4138 and art comeH1980 untoH413 a peopleH5971 whichH834 thou knewestH3045 notH3808 heretofore.H8032 ",
+                    "segments": [
+                        {
+                            "text": "And BoazH1162 answeredH6030 and saidH559 unto her, It hath fullyH5046 been shewedH5046 me, allH3605 thatH834 thou hast doneH6213 unto(H853) thy mother in lawH2545 sinceH310 the deathH4194 of thine husband:H376 and how thou hast leftH5800 thy fatherH1 and thy mother,H517 and the landH776 of thy nativity,H4138 and art comeH1980 untoH413 a peopleH5971 whichH834 thou knewestH3045 notH3808 heretofore.H8032 ",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "The LORDH3068 recompenseH7999 thy work,H6467 and a fullH8003 rewardH4909 be givenH1961 thee ofH4480 the LORDH3068 GodH430 of Israel,H3478 underH8478 whoseH834 wingsH3671 thou art comeH935 to trust.H2620",
+                    "segments": [
+                        {
+                            "text": "The LORDH3068 recompenseH7999 thy work,H6467 and a fullH8003 rewardH4909 be givenH1961 thee ofH4480 the LORDH3068 GodH430 of Israel,H3478 underH8478 whoseH834 wingsH3671 thou art comeH935 to trust.H2620",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "Then she said,H559 Let me findH4672 favourH2580 in thy sight,H5869 my lord;H113 forH3588 that thou hast comfortedH5162 me, and for thatH3588 thou hast spokenH1696 friendlyH5921 unto thine handmaid,H8198 though IH595 beH1961 notH3808 like unto oneH259 of thine handmaidens.H8198",
+                    "segments": [
+                        {
+                            "text": "Then she said,H559 Let me findH4672 favourH2580 in thy sight,H5869 my lord;H113 forH3588 that thou hast comfortedH5162 me, and for thatH3588 thou hast spokenH1696 friendlyH5921 unto thine handmaid,H8198 though IH595 beH1961 notH3808 like unto oneH259 of thine handmaidens.H8198",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "And BoazH1162 saidH559 unto her, At mealtimeH6256 comeH5066 thou hither,H1988 and eatH398 ofH4480 the bread,H3899 and dipH2881 thy morselH6595 in the vinegar.H2558 And she satH3427 besideH4480 the reapers:H7114 and he reachedH6642 her parchedH7039 corn, and she did eat,H398 and was sufficed,H7646 and left.H3498",
+                    "segments": [
+                        {
+                            "text": "And BoazH1162 saidH559 unto her, At mealtimeH6256 comeH5066 thou hither,H1988 and eatH398 ofH4480 the bread,H3899 and dipH2881 thy morselH6595 in the vinegar.H2558 And she satH3427 besideH4480 the reapers:H7114 and he reachedH6642 her parchedH7039 corn, and she did eat,H398 and was sufficed,H7646 and left.H3498",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "And when she was risen upH6965 to glean,H3950 BoazH1162 commandedH6680 his young men,H5288 saying,H559 Let her gleanH3950 evenH1571 amongH996 the sheaves,H6016 and reproachH3637 her not:H3808",
+                    "segments": [
+                        {
+                            "text": "And when she was risen upH6965 to glean,H3950 BoazH1162 commandedH6680 his young men,H5288 saying,H559 Let her gleanH3950 evenH1571 amongH996 the sheaves,H6016 and reproachH3637 her not:H3808",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "And let fallH7997 alsoH1571 some ofH4480 the handfulsH6653 of purposeH7997 for her, and leaveH5800 them, that she may gleanH3950 them, and rebukeH1605 her not.H3808",
+                    "segments": [
+                        {
+                            "text": "And let fallH7997 alsoH1571 some ofH4480 the handfulsH6653 of purposeH7997 for her, and leaveH5800 them, that she may gleanH3950 them, and rebukeH1605 her not.H3808",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 17,
+                    "text": "So she gleanedH3950 in the fieldH7704 untilH5704 even,H6153 and beat outH2251 thatH834 she had gleaned:H3950 and it wasH1961 about an ephahH374 of barley.H8184",
+                    "segments": [
+                        {
+                            "text": "So she gleanedH3950 in the fieldH7704 untilH5704 even,H6153 and beat outH2251 thatH834 she had gleaned:H3950 and it wasH1961 about an ephahH374 of barley.H8184",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 18,
+                    "text": "And she took it up,H5375 and wentH935 into the city:H5892 and her mother in lawH2545 sawH7200 whatH834 she had gleaned:H3950 and she brought forth,H3318 and gaveH5414 to her(H853) thatH834 she had reservedH3498 after she was sufficed.H4480 ",
+                    "segments": [
+                        {
+                            "text": "And she took it up,H5375 and wentH935 into the city:H5892 and her mother in lawH2545 sawH7200 whatH834 she had gleaned:H3950 and she brought forth,H3318 and gaveH5414 to her(H853) thatH834 she had reservedH3498 after she was sufficed.H4480 ",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 19,
+                    "text": "And her mother in lawH2545 saidH559 unto her, WhereH375 hast thou gleanedH3950 to day?H3117 and whereH375 wroughtestH6213 thou? blessedH1288 beH1961 he that did take knowledgeH5234 of thee. And she shewedH5046 her mother in lawH2545 withH5973 whomH834 she had wrought,H6213 and said,H559 The man'sH376 nameH8034 withH5973 whomH834 I wroughtH6213 to dayH3117 is Boaz.H1162",
+                    "segments": [
+                        {
+                            "text": "And her mother in lawH2545 saidH559 unto her, WhereH375 hast thou gleanedH3950 to day?H3117 and whereH375 wroughtestH6213 thou? blessedH1288 beH1961 he that did take knowledgeH5234 of thee. And she shewedH5046 her mother in lawH2545 withH5973 whomH834 she had wrought,H6213 and said,H559 The man'sH376 nameH8034 withH5973 whomH834 I wroughtH6213 to dayH3117 is Boaz.H1162",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 20,
+                    "text": "And NaomiH5281 saidH559 unto her daughter in law,H3618 BlessedH1288 be heH1931 of the LORD,H3068 whoH834 hath notH3808 left offH5800 his kindnessH2617 toH854 the livingH2416 and toH854 the dead.H4191 And NaomiH5281 saidH559 unto her, The manH376 is near of kinH7138 unto us, oneH1931 of our next kinsmen.H4480 ",
+                    "segments": [
+                        {
+                            "text": "And NaomiH5281 saidH559 unto her daughter in law,H3618 BlessedH1288 be heH1931 of the LORD,H3068 whoH834 hath notH3808 left offH5800 his kindnessH2617 toH854 the livingH2416 and toH854 the dead.H4191 And NaomiH5281 saidH559 unto her, The manH376 is near of kinH7138 unto us, oneH1931 of our next kinsmen.H4480 ",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 21,
+                    "text": "And RuthH7327 the MoabitessH4125 said,H559 He saidH559 untoH413 me also,H1571 Thou shalt keep fastH1692 byH5973 myH834 young men,H5288 untilH5704 they have endedH3615 allH3605 myH834 harvest.H7105",
+                    "segments": [
+                        {
+                            "text": "And RuthH7327 the MoabitessH4125 said,H559 He saidH559 untoH413 me also,H1571 Thou shalt keep fastH1692 byH5973 myH834 young men,H5288 untilH5704 they have endedH3615 allH3605 myH834 harvest.H7105",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 22,
+                    "text": "And NaomiH5281 saidH559 untoH413 RuthH7327 her daughter in law,H3618 It is good,H2896 my daughter,H1323 thatH3588 thou go outH3318 withH5973 his maidens,H5291 that they meetH6293 thee notH3808 in any otherH312 field.H7704",
+                    "segments": [
+                        {
+                            "text": "And NaomiH5281 saidH559 untoH413 RuthH7327 her daughter in law,H3618 It is good,H2896 my daughter,H1323 thatH3588 thou go outH3318 withH5973 his maidens,H5291 that they meetH6293 thee notH3808 in any otherH312 field.H7704",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 23,
+                    "text": "So she kept fastH1692 by the maidensH5291 of BoazH1162 to gleanH3950 untoH5704 the endH3615 of barleyH8184 harvestH7105 and of wheatH2406 harvest;H7105 and dweltH3427 withH854 her mother in law.H2545",
+                    "segments": [
+                        {
+                            "text": "So she kept fastH1692 by the maidensH5291 of BoazH1162 to gleanH3950 untoH5704 the endH3615 of barleyH8184 harvestH7105 and of wheatH2406 harvest;H7105 and dweltH3427 withH854 her mother in law.H2545",
+                            "redLetter": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Then NaomiH5281 her mother in lawH2545 saidH559 unto her, My daughter,H1323 shall I notH3808 seekH1245 restH4494 for thee, thatH834 it may be wellH3190 with thee?",
+                    "segments": [
+                        {
+                            "text": "Then NaomiH5281 her mother in lawH2545 saidH559 unto her, My daughter,H1323 shall I notH3808 seekH1245 restH4494 for thee, thatH834 it may be wellH3190 with thee?",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "And nowH6258 is notH3808 BoazH1162 of our kindred,H4130 withH854 whoseH834 maidensH5291 thou wast?H1961 Behold,H2009 heH1931 winnowethH2219 barleyH8184 to nightH3915 in(H853) the threshingfloor.H1637",
+                    "segments": [
+                        {
+                            "text": "And nowH6258 is notH3808 BoazH1162 of our kindred,H4130 withH854 whoseH834 maidensH5291 thou wast?H1961 Behold,H2009 heH1931 winnowethH2219 barleyH8184 to nightH3915 in(H853) the threshingfloor.H1637",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "WashH7364 thyself therefore, and anointH5480 thee, and putH7760 thy raimentH8071 uponH5921 thee, and get thee downH3381 to the floor:H1637 but make not thyself knownH3045 unto the man,H376 untilH5704 he shall have doneH3615 eatingH398 and drinking.H8354",
+                    "segments": [
+                        {
+                            "text": "WashH7364 thyself therefore, and anointH5480 thee, and putH7760 thy raimentH8071 uponH5921 thee, and get thee downH3381 to the floor:H1637 but make not thyself knownH3045 unto the man,H376 untilH5704 he shall have doneH3615 eatingH398 and drinking.H8354",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "And it shall be,H1961 when he lieth down,H7901 that thou shalt markH3045 the placeH4725 whereH834 he shall lie,H7901 and thou shalt go in,H935 and uncoverH1540 his feet,H4772 and lay thee down;H7901 and heH1931 will tellH5046 thee(H853) whatH834 thou shalt do.H6213",
+                    "segments": [
+                        {
+                            "text": "And it shall be,H1961 when he lieth down,H7901 that thou shalt markH3045 the placeH4725 whereH834 he shall lie,H7901 and thou shalt go in,H935 and uncoverH1540 his feet,H4772 and lay thee down;H7901 and heH1931 will tellH5046 thee(H853) whatH834 thou shalt do.H6213",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "And she saidH559 untoH413 her, AllH3605 thatH834 thou sayestH559 untoH413 me I will do.H6213",
+                    "segments": [
+                        {
+                            "text": "And she saidH559 untoH413 her, AllH3605 thatH834 thou sayestH559 untoH413 me I will do.H6213",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "And she went downH3381 unto the floor,H1637 and didH6213 according to allH3605 thatH834 her mother in lawH2545 badeH6680 her.",
+                    "segments": [
+                        {
+                            "text": "And she went downH3381 unto the floor,H1637 and didH6213 according to allH3605 thatH834 her mother in lawH2545 badeH6680 her.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "And when BoazH1162 had eatenH398 and drunk,H8354 and his heartH3820 was merry,H3190 he wentH935 to lie downH7901 at the endH7097 of the heap of corn:H6194 and she cameH935 softly,H3909 and uncoveredH1540 his feet,H4772 and laid her down.H7901",
+                    "segments": [
+                        {
+                            "text": "And when BoazH1162 had eatenH398 and drunk,H8354 and his heartH3820 was merry,H3190 he wentH935 to lie downH7901 at the endH7097 of the heap of corn:H6194 and she cameH935 softly,H3909 and uncoveredH1540 his feet,H4772 and laid her down.H7901",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "And it came to passH1961 at midnight,H2677 that the manH376 was afraid,H2729 and turned himself:H3943 and, behold,H2009 a womanH802 layH7901 at his feet.H4772",
+                    "segments": [
+                        {
+                            "text": "And it came to passH1961 at midnight,H2677 that the manH376 was afraid,H2729 and turned himself:H3943 and, behold,H2009 a womanH802 layH7901 at his feet.H4772",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "And he said,H559 WhoH4310 art thou?H859 And she answered,H559 IH595 am RuthH7327 thine handmaid:H519 spreadH6566 therefore thy skirtH3671 overH5921 thine handmaid;H519 forH3588 thouH859 art a near kinsman.H1350",
+                    "segments": [
+                        {
+                            "text": "And he said,H559 WhoH4310 art thou?H859 And she answered,H559 IH595 am RuthH7327 thine handmaid:H519 spreadH6566 therefore thy skirtH3671 overH5921 thine handmaid;H519 forH3588 thouH859 art a near kinsman.H1350",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "And he said,H559 BlessedH1288 be thouH859 of the LORD,H3068 my daughter:H1323 for thou hast shewed moreH3190 kindnessH2617 in the latter endH314 thanH4480 at the beginning,H7223 inasmuch as thou followedstH1980 notH1115 young men,H970 whetherH518 poorH1800 orH518 rich.H6223",
+                    "segments": [
+                        {
+                            "text": "And he said,H559 BlessedH1288 be thouH859 of the LORD,H3068 my daughter:H1323 for thou hast shewed moreH3190 kindnessH2617 in the latter endH314 thanH4480 at the beginning,H7223 inasmuch as thou followedstH1980 notH1115 young men,H970 whetherH518 poorH1800 orH518 rich.H6223",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "And now,H6258 my daughter,H1323 fearH3372 not;H408 I will doH6213 to thee allH3605 thatH834 thou requirest:H559 forH3588 allH3605 the cityH8179 of my peopleH5971 doth knowH3045 thatH3588 thou art a virtuousH2428 woman.H802",
+                    "segments": [
+                        {
+                            "text": "And now,H6258 my daughter,H1323 fearH3372 not;H408 I will doH6213 to thee allH3605 thatH834 thou requirest:H559 forH3588 allH3605 the cityH8179 of my peopleH5971 doth knowH3045 thatH3588 thou art a virtuousH2428 woman.H802",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "And nowH6258 it is trueH551 thatH3588 IH595 am thy near kinsman:H1350 howbeitH1571 there isH3426 a kinsmanH1350 nearerH7138 thanH4480 I.",
+                    "segments": [
+                        {
+                            "text": "And nowH6258 it is trueH551 thatH3588 IH595 am thy near kinsman:H1350 howbeitH1571 there isH3426 a kinsmanH1350 nearerH7138 thanH4480 I.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "TarryH3885 this night,H3915 and it shall beH1961 in the morning,H1242 that ifH518 he will perform unto thee the part of a kinsman,H1350 well;H2896 let him do the kinsman's part:H1350 but ifH518 he willH2654 notH3808 do the part of a kinsmanH1350 to thee, then will IH595 do the part of a kinsmanH1350 to thee, as the LORDH3068 liveth:H2416 lie downH7901 untilH5704 the morning.H1242",
+                    "segments": [
+                        {
+                            "text": "TarryH3885 this night,H3915 and it shall beH1961 in the morning,H1242 that ifH518 he will perform unto thee the part of a kinsman,H1350 well;H2896 let him do the kinsman's part:H1350 but ifH518 he willH2654 notH3808 do the part of a kinsmanH1350 to thee, then will IH595 do the part of a kinsmanH1350 to thee, as the LORDH3068 liveth:H2416 lie downH7901 untilH5704 the morning.H1242",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "And she layH7901 at his feetH4772 untilH5704 the morning:H1242 and she rose upH6965 beforeH2958 oneH376 could knowH5234 another.H7453 And he said,H559 Let it notH408 be knownH3045 thatH3588 a womanH802 cameH935 into the floor.H1637",
+                    "segments": [
+                        {
+                            "text": "And she layH7901 at his feetH4772 untilH5704 the morning:H1242 and she rose upH6965 beforeH2958 oneH376 could knowH5234 another.H7453 And he said,H559 Let it notH408 be knownH3045 thatH3588 a womanH802 cameH935 into the floor.H1637",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "Also he said,H559 BringH3051 the vailH4304 thatH834 thou hast uponH5921 thee, and holdH270 it. And when she heldH270 it, he measuredH4058 sixH8337 measures of barley,H8184 and laidH7896 it onH5921 her: and she went intoH935 the city.H5892",
+                    "segments": [
+                        {
+                            "text": "Also he said,H559 BringH3051 the vailH4304 thatH834 thou hast uponH5921 thee, and holdH270 it. And when she heldH270 it, he measuredH4058 sixH8337 measures of barley,H8184 and laidH7896 it onH5921 her: and she went intoH935 the city.H5892",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "And when she cameH935 toH413 her mother in law,H2545 she said,H559 WhoH4310 art thou,H859 my daughter?H1323 And she toldH5046 her(H853) allH3605 thatH834 the manH376 had doneH6213 to her.",
+                    "segments": [
+                        {
+                            "text": "And when she cameH935 toH413 her mother in law,H2545 she said,H559 WhoH4310 art thou,H859 my daughter?H1323 And she toldH5046 her(H853) allH3605 thatH834 the manH376 had doneH6213 to her.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 17,
+                    "text": "And she said,H559 TheseH428 sixH8337 measures of barleyH8184 gaveH5414 he me; forH3588 he saidH559 toH413 me, GoH935 notH408 emptyH7387 untoH413 thy mother in law.H2545",
+                    "segments": [
+                        {
+                            "text": "And she said,H559 TheseH428 sixH8337 measures of barleyH8184 gaveH5414 he me; forH3588 he saidH559 toH413 me, GoH935 notH408 emptyH7387 untoH413 thy mother in law.H2545",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 18,
+                    "text": "Then saidH559 she, Sit still,H3427 my daughter,H1323 untilH5704 thou knowH3045 howH349 the matterH1697 will fall:H5307 forH3588 the manH376 will notH3808 be in rest,H8252 untilH3588 he have finishedH3615 the thingH1697 this day.H3117",
+                    "segments": [
+                        {
+                            "text": "Then saidH559 she, Sit still,H3427 my daughter,H1323 untilH5704 thou knowH3045 howH349 the matterH1697 will fall:H5307 forH3588 the manH376 will notH3808 be in rest,H8252 untilH3588 he have finishedH3615 the thingH1697 this day.H3117",
+                            "redLetter": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Then went Boaz upH5927 to the gate,H8179 and sat him downH3427 there:H8033 and, behold,H2009 the kinsmanH1350 of whom BoazH1162 spakeH1696 came by;H5674 unto whomH834 he said,H559 Ho, suchH6423 a one!H492 turn aside,H5493 sit downH3427 here.H6311 And he turned aside,H5493 and sat down.H3427",
+                    "segments": [
+                        {
+                            "text": "Then went Boaz upH5927 to the gate,H8179 and sat him downH3427 there:H8033 and, behold,H2009 the kinsmanH1350 of whom BoazH1162 spakeH1696 came by;H5674 unto whomH834 he said,H559 Ho, suchH6423 a one!H492 turn aside,H5493 sit downH3427 here.H6311 And he turned aside,H5493 and sat down.H3427",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "And he tookH3947 tenH6235 menH376 of the eldersH4480 of the city,H5892 and said,H559 Sit ye downH3427 here.H6311 And they sat down.H3427",
+                    "segments": [
+                        {
+                            "text": "And he tookH3947 tenH6235 menH376 of the eldersH4480 of the city,H5892 and said,H559 Sit ye downH3427 here.H6311 And they sat down.H3427",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "And he saidH559 unto the kinsman,H1350 Naomi,H5281 that is come againH7725 out of the countryH4480 of Moab,H4124 sellethH4376 a parcelH2513 of land,H7704 whichH834 was our brotherH251 Elimelech's:H458",
+                    "segments": [
+                        {
+                            "text": "And he saidH559 unto the kinsman,H1350 Naomi,H5281 that is come againH7725 out of the countryH4480 of Moab,H4124 sellethH4376 a parcelH2513 of land,H7704 whichH834 was our brotherH251 Elimelech's:H458",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "And IH589 thoughtH559 to advertiseH1540 thee, saying,H559 BuyH7069 it beforeH5048 the inhabitants,H3427 and beforeH5048 the eldersH2205 of my people.H5971 IfH518 thou wilt redeemH1350 it, redeemH1350 it: but ifH518 thou wilt notH3808 redeemH1350 it, then tellH5046 me, that I may know:H3045 forH3588 there is noneH369 to redeemH1350 it besideH2108 thee; and IH595 am afterH310 thee. And he said,H559 IH595 will redeemH1350 it.",
+                    "segments": [
+                        {
+                            "text": "And IH589 thoughtH559 to advertiseH1540 thee, saying,H559 BuyH7069 it beforeH5048 the inhabitants,H3427 and beforeH5048 the eldersH2205 of my people.H5971 IfH518 thou wilt redeemH1350 it, redeemH1350 it: but ifH518 thou wilt notH3808 redeemH1350 it, then tellH5046 me, that I may know:H3045 forH3588 there is noneH369 to redeemH1350 it besideH2108 thee; and IH595 am afterH310 thee. And he said,H559 IH595 will redeemH1350 it.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "Then saidH559 Boaz,H1162 What dayH3117 thou buyestH7069 the fieldH7704 of the handH4480 of Naomi,H5281 thou must buyH7069 it also ofH4480 RuthH7327 the Moabitess,H4125 the wifeH802 of the dead,H4191 to raise upH6965 the nameH8034 of the deadH4191 uponH5921 his inheritance.H5159",
+                    "segments": [
+                        {
+                            "text": "Then saidH559 Boaz,H1162 What dayH3117 thou buyestH7069 the fieldH7704 of the handH4480 of Naomi,H5281 thou must buyH7069 it also ofH4480 RuthH7327 the Moabitess,H4125 the wifeH802 of the dead,H4191 to raise upH6965 the nameH8034 of the deadH4191 uponH5921 his inheritance.H5159",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "And the kinsmanH1350 said,H559 I cannotH3808 redeemH1350 it for myself, lestH6435 I marH7843 mine own inheritance:H5159 redeemH1350 thouH859 my rightH1353 to thyself; forH3588 I cannotH3808 redeemH1350 it.",
+                    "segments": [
+                        {
+                            "text": "And the kinsmanH1350 said,H559 I cannotH3808 redeemH1350 it for myself, lestH6435 I marH7843 mine own inheritance:H5159 redeemH1350 thouH859 my rightH1353 to thyself; forH3588 I cannotH3808 redeemH1350 it.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "Now thisH2063 was the manner in former timeH6440 in IsraelH3478 concerningH5921 redeemingH1353 and concerningH5921 changing,H8545 for to confirmH6965 allH3605 things;H1697 a manH376 plucked offH8025 his shoe,H5275 and gaveH5414 it to his neighbour:H7453 and thisH2063 was a testimonyH8584 in Israel.H3478",
+                    "segments": [
+                        {
+                            "text": "Now thisH2063 was the manner in former timeH6440 in IsraelH3478 concerningH5921 redeemingH1353 and concerningH5921 changing,H8545 for to confirmH6965 allH3605 things;H1697 a manH376 plucked offH8025 his shoe,H5275 and gaveH5414 it to his neighbour:H7453 and thisH2063 was a testimonyH8584 in Israel.H3478",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "Therefore the kinsmanH1350 saidH559 unto Boaz,H1162 BuyH7069 it for thee. So he drew offH8025 his shoe.H5275",
+                    "segments": [
+                        {
+                            "text": "Therefore the kinsmanH1350 saidH559 unto Boaz,H1162 BuyH7069 it for thee. So he drew offH8025 his shoe.H5275",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "And BoazH1162 saidH559 unto the elders,H2205 and unto allH3605 the people,H5971 YeH859 are witnessesH5707 this day,H3117 thatH3588 I have boughtH7069 allH3605 thatH834 was Elimelech's,H458 and allH3605 thatH834 was Chilion'sH3630 and Mahlon's,H4248 of the handH4480 of Naomi.H5281",
+                    "segments": [
+                        {
+                            "text": "And BoazH1162 saidH559 unto the elders,H2205 and unto allH3605 the people,H5971 YeH859 are witnessesH5707 this day,H3117 thatH3588 I have boughtH7069 allH3605 thatH834 was Elimelech's,H458 and allH3605 thatH834 was Chilion'sH3630 and Mahlon's,H4248 of the handH4480 of Naomi.H5281",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "MoreoverH1571 RuthH7327 the Moabitess,H4125 the wifeH802 of Mahlon,H4248 have I purchasedH7069 to be my wife,H802 to raise upH6965 the nameH8034 of the deadH4191 uponH5921 his inheritance,H5159 that the nameH8034 of the deadH4191 be notH3808 cut offH3772 from amongH4480 his brethren,H251 and from the gateH4480 of his place:H4725 yeH859 are witnessesH5707 this day.H3117",
+                    "segments": [
+                        {
+                            "text": "MoreoverH1571 RuthH7327 the Moabitess,H4125 the wifeH802 of Mahlon,H4248 have I purchasedH7069 to be my wife,H802 to raise upH6965 the nameH8034 of the deadH4191 uponH5921 his inheritance,H5159 that the nameH8034 of the deadH4191 be notH3808 cut offH3772 from amongH4480 his brethren,H251 and from the gateH4480 of his place:H4725 yeH859 are witnessesH5707 this day.H3117",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "And allH3605 the peopleH5971 thatH834 were in the gate,H8179 and the elders,H2205 said,H559 We are witnesses.H5707 The LORDH3068 makeH5414 the womanH802 that is comeH935 intoH413 thine houseH1004 like RachelH7354 and like Leah,H3812 whichH834 twoH8147 did buildH1129 the houseH1004 of Israel:H3478 and doH6213 thou worthilyH2428 in Ephratah,H672 and be famousH7121 in Bethlehem:H1035",
+                    "segments": [
+                        {
+                            "text": "And allH3605 the peopleH5971 thatH834 were in the gate,H8179 and the elders,H2205 said,H559 We are witnesses.H5707 The LORDH3068 makeH5414 the womanH802 that is comeH935 intoH413 thine houseH1004 like RachelH7354 and like Leah,H3812 whichH834 twoH8147 did buildH1129 the houseH1004 of Israel:H3478 and doH6213 thou worthilyH2428 in Ephratah,H672 and be famousH7121 in Bethlehem:H1035",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "And let thy houseH1004 beH1961 like the houseH1004 of Pharez,H6557 whomH834 TamarH8559 bareH3205 unto Judah,H3063 ofH4480 the seedH2233 whichH834 the LORDH3068 shall giveH5414 thee ofH4480 thisH2063 young woman.H5291",
+                    "segments": [
+                        {
+                            "text": "And let thy houseH1004 beH1961 like the houseH1004 of Pharez,H6557 whomH834 TamarH8559 bareH3205 unto Judah,H3063 ofH4480 the seedH2233 whichH834 the LORDH3068 shall giveH5414 thee ofH4480 thisH2063 young woman.H5291",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "So BoazH1162 tookH3947 Ruth,H7327 and she wasH1961 his wife:H802 and when he wentH935 in untoH413 her, the LORDH3068 gaveH5414 her conception,H2032 and she bareH3205 a son.H1121",
+                    "segments": [
+                        {
+                            "text": "So BoazH1162 tookH3947 Ruth,H7327 and she wasH1961 his wife:H802 and when he wentH935 in untoH413 her, the LORDH3068 gaveH5414 her conception,H2032 and she bareH3205 a son.H1121",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "And the womenH802 saidH559 untoH413 Naomi,H5281 BlessedH1288 be the LORD,H3068 whichH834 hath notH3808 leftH7673 thee this dayH3117 without a kinsman,H1350 that his nameH8034 may be famousH7121 in Israel.H3478",
+                    "segments": [
+                        {
+                            "text": "And the womenH802 saidH559 untoH413 Naomi,H5281 BlessedH1288 be the LORD,H3068 whichH834 hath notH3808 leftH7673 thee this dayH3117 without a kinsman,H1350 that his nameH8034 may be famousH7121 in Israel.H3478",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "And he shall beH1961 unto thee a restorerH7725 of thy life,H5315 and a nourisherH3557 of(H853) thine old age:H7872 forH3588 thy daughter in law,H3618 whichH834 lovethH157 thee, whichH834 is betterH2896 to thee than sevenH4480 sons,H1121 hath bornH3205 him.",
+                    "segments": [
+                        {
+                            "text": "And he shall beH1961 unto thee a restorerH7725 of thy life,H5315 and a nourisherH3557 of(H853) thine old age:H7872 forH3588 thy daughter in law,H3618 whichH834 lovethH157 thee, whichH834 is betterH2896 to thee than sevenH4480 sons,H1121 hath bornH3205 him.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "And NaomiH5281 tookH3947 the child,H3206 and laidH7896 it in her bosom,H2436 and becameH1961 nurseH539 unto it.",
+                    "segments": [
+                        {
+                            "text": "And NaomiH5281 tookH3947 the child,H3206 and laidH7896 it in her bosom,H2436 and becameH1961 nurseH539 unto it.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 17,
+                    "text": "And the women her neighboursH7934 gaveH7121 it a name,H8034 saying,H559 There is a sonH1121 bornH3205 to Naomi;H5281 and they calledH7121 his nameH8034 Obed:H5744 heH1931 is the fatherH1 of Jesse,H3448 the fatherH1 of David.H1732",
+                    "segments": [
+                        {
+                            "text": "And the women her neighboursH7934 gaveH7121 it a name,H8034 saying,H559 There is a sonH1121 bornH3205 to Naomi;H5281 and they calledH7121 his nameH8034 Obed:H5744 heH1931 is the fatherH1 of Jesse,H3448 the fatherH1 of David.H1732",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 18,
+                    "text": "Now theseH428 are the generationsH8435 of Pharez:H6557 PharezH6557 begatH3205 Hezron,H2696",
+                    "segments": [
+                        {
+                            "text": "Now theseH428 are the generationsH8435 of Pharez:H6557 PharezH6557 begatH3205 Hezron,H2696",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 19,
+                    "text": "And HezronH2696 begatH3205 Ram,H7410 and RamH7410 begatH3205 Amminadab,H5992",
+                    "segments": [
+                        {
+                            "text": "And HezronH2696 begatH3205 Ram,H7410 and RamH7410 begatH3205 Amminadab,H5992",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 20,
+                    "text": "And AmminadabH5992 begatH3205 Nahshon,H5177 and NahshonH5177 begatH3205 Salmon,H8009",
+                    "segments": [
+                        {
+                            "text": "And AmminadabH5992 begatH3205 Nahshon,H5177 and NahshonH5177 begatH3205 Salmon,H8009",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 21,
+                    "text": "And SalmonH8012 begatH3205 Boaz,H1162 and BoazH1162 begatH3205 Obed,H5744",
+                    "segments": [
+                        {
+                            "text": "And SalmonH8012 begatH3205 Boaz,H1162 and BoazH1162 begatH3205 Obed,H5744",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 22,
+                    "text": "And ObedH5744 begatH3205 Jesse,H3448 and JesseH3448 begatH3205 David.H1732",
+                    "segments": [
+                        {
+                            "text": "And ObedH5744 begatH3205 Jesse,H3448 and JesseH3448 begatH3205 David.H1732",
+                            "redLetter": false
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

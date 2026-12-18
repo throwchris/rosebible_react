@@ -165,9 +165,11 @@ function App() {
     function handleChapterSelect(index) {
 
         setChapterIndex(index);
-
+    
+        setTargetVerse(null);
+    
         setChapterModalOpen(false);
-
+    
     }
 
     function handleSearchSelect(result) {
