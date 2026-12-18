@@ -18,6 +18,8 @@ import joel from './joel.json';
 import ruth from './ruth.json';
 import titus from './titus.json';
 import secondThessalonians from './2thessalonians.json';
+import secondPeter from './2peter.json';
+import colossians from './colossians.json';
 
 export const bibleData = {
 
@@ -35,10 +37,12 @@ export const bibleData = {
     Mark: mark,
     Luke: luke,
     John: john,
+    Colossians: colossians,
     "2 Thessalonians": secondThessalonians,
     Titus: titus,
     Philemon: philemon,
     James: james,
+    "2 Peter": secondPeter,
     "2 John": secondJohn,
     "3 John": thirdJohn,
     Jude: jude
