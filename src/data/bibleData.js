@@ -20,6 +20,9 @@ import titus from './titus.json';
 import secondThessalonians from './2thessalonians.json';
 import secondPeter from './2peter.json';
 import colossians from './colossians.json';
+import philippians from './philippians.json';
+import secondTimothy from './2timothy.json';
+import firstThessalonians from './1thessalonians.json';
 
 export const bibleData = {
 
@@ -37,8 +40,11 @@ export const bibleData = {
     Mark: mark,
     Luke: luke,
     John: john,
+    Philippians: philippians,
     Colossians: colossians,
+    "1 Thessalonians": firstThessalonians,
     "2 Thessalonians": secondThessalonians,
+    "2 Timothy": secondTimothy,
     Titus: titus,
     Philemon: philemon,
     James: james,

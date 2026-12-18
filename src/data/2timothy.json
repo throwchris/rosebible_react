@@ -1,0 +1,855 @@
+{
+    "book": "2 Timothy",
+    "chapters": [
+        {
+            "chapter": 1,
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "Paul,G3972 an apostleG652 of JesusG2424 ChristG5547 byG1223 the willG2307 of God,G2316 accordingG2596 to the promiseG1860 of lifeG2222 whichG3588 is inG1722 ChristG5547 Jesus,G2424",
+                    "segments": [
+                        {
+                            "text": "Paul,G3972 an apostleG652 of JesusG2424 ChristG5547 byG1223 the willG2307 of God,G2316 accordingG2596 to the promiseG1860 of lifeG2222 whichG3588 is inG1722 ChristG5547 Jesus,G2424",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "To Timothy,G5095 my dearly belovedG27 son:G5043 Grace,G5485 mercy,G1656 and peace,G1515 fromG575 GodG2316 the FatherG3962 andG2532 ChristG5547 JesusG2424 ourG2257 Lord.G2962",
+                    "segments": [
+                        {
+                            "text": "To Timothy,G5095 my dearly belovedG27 son:G5043 Grace,G5485 mercy,G1656 and peace,G1515 fromG575 GodG2316 the FatherG3962 andG2532 ChristG5547 JesusG2424 ourG2257 Lord.G2962",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "I thankG2192 God,G2316 whomG3739 I serveG3000 fromG575 my forefathersG4269 withG1722 pureG2513 conscience,G4893 thatG5613 without ceasingG88 I haveG2192 remembranceG3417 ofG4012 theeG4675 inG1722 myG3450 prayersG1162 nightG3571 andG2532 day;G2250",
+                    "segments": [
+                        {
+                            "text": "I thankG2192 God,G2316 whomG3739 I serveG3000 fromG575 my forefathersG4269 withG1722 pureG2513 conscience,G4893 thatG5613 without ceasingG88 I haveG2192 remembranceG3417 ofG4012 theeG4675 inG1722 myG3450 prayersG1162 nightG3571 andG2532 day;G2250",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "Greatly desiringG1971 to seeG1492 thee,G4571 being mindfulG3415 of thyG4675 tears,G1144 thatG2443 I may be filledG4137 with joy;G5479",
+                    "segments": [
+                        {
+                            "text": "Greatly desiringG1971 to seeG1492 thee,G4571 being mindfulG3415 of thyG4675 tears,G1144 thatG2443 I may be filledG4137 with joy;G5479",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "When I callG2983 to remembranceG5280 theG3588 unfeignedG505 faithG4102 thatG3588 is inG1722 thee,G4671 whichG3748 dweltG1774 firstG4412 inG1722 thyG4675 grandmotherG3125 Lois,G3090 andG2532 thyG4675 motherG3384 Eunice;G2131 andG1161 I am persuadedG3982 thatG3754 inG1722 theeG4671 also.G2532",
+                    "segments": [
+                        {
+                            "text": "When I callG2983 to remembranceG5280 theG3588 unfeignedG505 faithG4102 thatG3588 is inG1722 thee,G4671 whichG3748 dweltG1774 firstG4412 inG1722 thyG4675 grandmotherG3125 Lois,G3090 andG2532 thyG4675 motherG3384 Eunice;G2131 andG1161 I am persuadedG3982 thatG3754 inG1722 theeG4671 also.G2532",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "WhereforeG1223 I put thee in remembranceG363 that thou stir upG329 theG3588 giftG5486 of God,G2316 whichG3739 isG2076 inG1722 theeG4671 byG1223 theG3588 putting onG1936 of myG3450 hands.G5495",
+                    "segments": [
+                        {
+                            "text": "WhereforeG1223 I put thee in remembranceG363 that thou stir upG329 theG3588 giftG5486 of God,G2316 whichG3739 isG2076 inG1722 theeG4671 byG1223 theG3588 putting onG1936 of myG3450 hands.G5495",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "ForG1063 GodG2316 hath notG3756 givenG1325 usG2254 the spiritG4151 of fear;G1167 butG235 of power,G1411 andG2532 of love,G26 andG2532 of a sound mind.G4995",
+                    "segments": [
+                        {
+                            "text": "ForG1063 GodG2316 hath notG3756 givenG1325 usG2254 the spiritG4151 of fear;G1167 butG235 of power,G1411 andG2532 of love,G26 andG2532 of a sound mind.G4995",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "Be notG3361 thou thereforeG3767 ashamedG1870 of theG3588 testimonyG3142 of ourG2257 Lord,G2962 norG3366 of meG1691 hisG846 prisoner:G1198 butG235 be thou partaker of the afflictionsG4777 of theG3588 gospelG2098 accordingG2596 to the powerG1411 of God;G2316",
+                    "segments": [
+                        {
+                            "text": "Be notG3361 thou thereforeG3767 ashamedG1870 of theG3588 testimonyG3142 of ourG2257 Lord,G2962 norG3366 of meG1691 hisG846 prisoner:G1198 butG235 be thou partaker of the afflictionsG4777 of theG3588 gospelG2098 accordingG2596 to the powerG1411 of God;G2316",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "Who hath savedG4982 us,G2248 andG2532 calledG2564 us with an holyG40 calling,G2821 notG3756 accordingG2596 to ourG2257 works,G2041 butG235 accordingG2596 to his ownG2398 purposeG4286 andG2532 grace,G5485 which was givenG1325 usG2254 inG1722 ChristG5547 JesusG2424 beforeG4253 the world began,G5550 ",
+                    "segments": [
+                        {
+                            "text": "Who hath savedG4982 us,G2248 andG2532 calledG2564 us with an holyG40 calling,G2821 notG3756 accordingG2596 to ourG2257 works,G2041 butG235 accordingG2596 to his ownG2398 purposeG4286 andG2532 grace,G5485 which was givenG1325 usG2254 inG1722 ChristG5547 JesusG2424 beforeG4253 the world began,G5550 ",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "ButG1161 is nowG3568 made manifestG5319 byG1223 theG3588 appearingG2015 of ourG2257 SaviourG4990 JesusG2424 Christ,G5547 who hath abolishedG2673 death,G2288 andG1161 hath brought life and immortality to lightG5461 throughG1223 theG3588 gospel:G2098",
+                    "segments": [
+                        {
+                            "text": "ButG1161 is nowG3568 made manifestG5319 byG1223 theG3588 appearingG2015 of ourG2257 SaviourG4990 JesusG2424 Christ,G5547 who hath abolishedG2673 death,G2288 andG1161 hath brought life and immortality to lightG5461 throughG1223 theG3588 gospel:G2098",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "WhereuntoG1519 IG1473 am appointedG5087 a preacher,G2783 andG2532 an apostle,G652 andG2532 a teacherG1320 of the Gentiles.G1484",
+                    "segments": [
+                        {
+                            "text": "WhereuntoG1519 IG1473 am appointedG5087 a preacher,G2783 andG2532 an apostle,G652 andG2532 a teacherG1320 of the Gentiles.G1484",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "ForG1223 the whichG3739 causeG156 I alsoG2532 sufferG3958 these things:G5023 neverthelessG235 I am notG3756 ashamed:G1870 forG1063 I knowG1492 whomG3739 I have believed,G4100 andG2532 am persuadedG3982 thatG3754 he isG2076 ableG1415 to keepG5442 that which I have committed unto himG3866 againstG1519 thatG1565 day.G2250",
+                    "segments": [
+                        {
+                            "text": "ForG1223 the whichG3739 causeG156 I alsoG2532 sufferG3958 these things:G5023 neverthelessG235 I am notG3756 ashamed:G1870 forG1063 I knowG1492 whomG3739 I have believed,G4100 andG2532 am persuadedG3982 thatG3754 he isG2076 ableG1415 to keepG5442 that which I have committed unto himG3866 againstG1519 thatG1565 day.G2250",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "Hold fastG2192 the formG5296 of soundG5198 words,G3056 whichG3739 thou hast heardG191 ofG3844 me,G1700 inG1722 faithG4102 andG2532 loveG26 whichG3588 is inG1722 ChristG5547 Jesus.G2424",
+                    "segments": [
+                        {
+                            "text": "Hold fastG2192 the formG5296 of soundG5198 words,G3056 whichG3739 thou hast heardG191 ofG3844 me,G1700 inG1722 faithG4102 andG2532 loveG26 whichG3588 is inG1722 ChristG5547 Jesus.G2424",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "That good thingG2570 which was committed unto theeG3872 keepG5442 byG1223 the HolyG40 GhostG4151 which dwellethG1774 inG1722 us.G2254",
+                    "segments": [
+                        {
+                            "text": "That good thingG2570 which was committed unto theeG3872 keepG5442 byG1223 the HolyG40 GhostG4151 which dwellethG1774 inG1722 us.G2254",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "ThisG5124 thou knowest,G1492 thatG3754 allG3956 they whichG3588 are inG1722 AsiaG773 be turned away fromG654 me;G3165 of whomG3739 areG2076 PhygellusG5436 andG2532 Hermogenes.G2061",
+                    "segments": [
+                        {
+                            "text": "ThisG5124 thou knowest,G1492 thatG3754 allG3956 they whichG3588 are inG1722 AsiaG773 be turned away fromG654 me;G3165 of whomG3739 areG2076 PhygellusG5436 andG2532 Hermogenes.G2061",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "TheG3588 LordG2962 giveG1325 mercyG1656 unto theG3588 houseG3624 of Onesiphorus;G3683 forG3754 he oftG4178 refreshedG404 me,G3165 andG2532 was notG3756 ashamedG1870 of myG3450 chain:G254",
+                    "segments": [
+                        {
+                            "text": "TheG3588 LordG2962 giveG1325 mercyG1656 unto theG3588 houseG3624 of Onesiphorus;G3683 forG3754 he oftG4178 refreshedG404 me,G3165 andG2532 was notG3756 ashamedG1870 of myG3450 chain:G254",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 17,
+                    "text": "But,G235 when he wasG1096 inG1722 Rome,G4516 he sought me outG2212 very diligently,G4706 andG2532 foundG2147 me.",
+                    "segments": [
+                        {
+                            "text": "But,G235 when he wasG1096 inG1722 Rome,G4516 he sought me outG2212 very diligently,G4706 andG2532 foundG2147 me.",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 18,
+                    "text": "TheG3588 LordG2962 grantG1325 unto himG846 that he may findG2147 mercyG1656 ofG3844 the LordG2962 inG1722 thatG1565 day:G2250 andG2532 in how many thingsG3745 he ministered untoG1247 me atG1722 Ephesus,G2181 thouG4771 knowestG1097 very well.G957",
+                    "segments": [
+                        {
+                            "text": "TheG3588 LordG2962 grantG1325 unto himG846 that he may findG2147 mercyG1656 ofG3844 the LordG2962 inG1722 thatG1565 day:G2250 andG2532 in how many thingsG3745 he ministered untoG1247 me atG1722 Ephesus,G2181 thouG4771 knowestG1097 very well.G957",
+                            "redLetter": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "chapter": 2,
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "ThouG4771 therefore,G3767 myG3450 son,G5043 be strongG1743 inG1722 theG3588 graceG5485 thatG3588 is inG1722 ChristG5547 Jesus.G2424",
+                    "segments": [
+                        {
+                            "text": "ThouG4771 therefore,G3767 myG3450 son,G5043 be strongG1743 inG1722 theG3588 graceG5485 thatG3588 is inG1722 ChristG5547 Jesus.G2424",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "AndG2532 the things thatG3739 thou hast heardG191 ofG3844 meG1700 amongG1223 manyG4183 witnesses,G3144 the sameG5023 commitG3908 thou to faithfulG4103 men,G444 whoG3748 shall beG2071 ableG2425 to teachG1321 othersG2087 also.G2532",
+                    "segments": [
+                        {
+                            "text": "AndG2532 the things thatG3739 thou hast heardG191 ofG3844 meG1700 amongG1223 manyG4183 witnesses,G3144 the sameG5023 commitG3908 thou to faithfulG4103 men,G444 whoG3748 shall beG2071 ableG2425 to teachG1321 othersG2087 also.G2532",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "ThouG4771 thereforeG3767 endure hardness,G2553 asG5613 a goodG2570 soldierG4757 of JesusG2424 Christ.G5547",
+                    "segments": [
+                        {
+                            "text": "ThouG4771 thereforeG3767 endure hardness,G2553 asG5613 a goodG2570 soldierG4757 of JesusG2424 Christ.G5547",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "No manG3762 that warrethG4754 entangleth himself withG1707 theG3588 affairsG4230 of this life;G979 thatG2443 he may pleaseG700 him who hath chosen him to be a soldier.G4758",
+                    "segments": [
+                        {
+                            "text": "No manG3762 that warrethG4754 entangleth himself withG1707 theG3588 affairsG4230 of this life;G979 thatG2443 he may pleaseG700 him who hath chosen him to be a soldier.G4758",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "AndG1161 ifG1437 a manG5100 alsoG2532 strive for masteries,G118 yet is he notG3756 crowned,G4737 exceptG3362 he striveG118 lawfully.G3545",
+                    "segments": [
+                        {
+                            "text": "AndG1161 ifG1437 a manG5100 alsoG2532 strive for masteries,G118 yet is he notG3756 crowned,G4737 exceptG3362 he striveG118 lawfully.G3545",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "The husbandmanG1092 that labourethG2872 mustG1163 be first partakerG3335 of theG3588 fruits.G2590",
+                    "segments": [
+                        {
+                            "text": "The husbandmanG1092 that labourethG2872 mustG1163 be first partakerG3335 of theG3588 fruits.G2590",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "ConsiderG3539 whatG3739 I say;G3004 andG1063 theG3588 LordG2962 giveG1325 theeG4671 understandingG4907 inG1722 all things.G3956",
+                    "segments": [
+                        {
+                            "text": "ConsiderG3539 whatG3739 I say;G3004 andG1063 theG3588 LordG2962 giveG1325 theeG4671 understandingG4907 inG1722 all things.G3956",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "RememberG3421 that JesusG2424 ChristG5547 ofG1537 the seedG4690 of DavidG1138 was raisedG1453 fromG1537 the deadG3498 accordingG2596 to myG3450 gospel:G2098",
+                    "segments": [
+                        {
+                            "text": "RememberG3421 that JesusG2424 ChristG5547 ofG1537 the seedG4690 of DavidG1138 was raisedG1453 fromG1537 the deadG3498 accordingG2596 to myG3450 gospel:G2098",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "WhereinG1722 I suffer trouble,G2553 asG5613 an evil doer,G2557 even untoG3360 bonds;G1199 butG235 theG3588 wordG3056 of GodG2316 is notG3756 bound.G1210",
+                    "segments": [
+                        {
+                            "text": "WhereinG1722 I suffer trouble,G2553 asG5613 an evil doer,G2557 even untoG3360 bonds;G1199 butG235 theG3588 wordG3056 of GodG2316 is notG3756 bound.G1210",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "ThereforeG1223 I endureG5278 all thingsG3956 for the elect's sakes,G1223 thatG2443 theyG846 may alsoG2532 obtainG5177 the salvationG4991 whichG3588 is inG1722 ChristG5547 JesusG2424 withG3326 eternalG166 glory.G1391",
+                    "segments": [
+                        {
+                            "text": "ThereforeG1223 I endureG5278 all thingsG3956 for the elect's sakes,G1223 thatG2443 theyG846 may alsoG2532 obtainG5177 the salvationG4991 whichG3588 is inG1722 ChristG5547 JesusG2424 withG3326 eternalG166 glory.G1391",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "It is a faithfulG4103 saying:G3056 ForG1063 ifG1487 we be dead withG4880 him, we shall alsoG2532 live withG4800 him:",
+                    "segments": [
+                        {
+                            "text": "It is a faithfulG4103 saying:G3056 ForG1063 ifG1487 we be dead withG4880 him, we shall alsoG2532 live withG4800 him:",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "IfG1487 we suffer,G5278 we shall alsoG2532 reign withG4821 him: ifG1487 we denyG720 him, he alsoG2548 will denyG720 us:G2248",
+                    "segments": [
+                        {
+                            "text": "IfG1487 we suffer,G5278 we shall alsoG2532 reign withG4821 him: ifG1487 we denyG720 him, he alsoG2548 will denyG720 us:G2248",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "IfG1487 we believe not,G569 yet heG1565 abidethG3306 faithful:G4103 he cannotG1410 denyG720 himself.G1438",
+                    "segments": [
+                        {
+                            "text": "IfG1487 we believe not,G569 yet heG1565 abidethG3306 faithful:G4103 he cannotG1410 denyG720 himself.G1438",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "Of these thingsG5023 put them in remembrance,G5279 chargingG1263 them beforeG1799 theG3588 LordG2962 that they strive not about wordsG3054 to no profit,G1519 but toG1909 the subvertingG2692 of theG3588 hearers.G191",
+                    "segments": [
+                        {
+                            "text": "Of these thingsG5023 put them in remembrance,G5279 chargingG1263 them beforeG1799 theG3588 LordG2962 that they strive not about wordsG3054 to no profit,G1519 but toG1909 the subvertingG2692 of theG3588 hearers.G191",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "StudyG4704 to shewG3936 thyselfG4572 approvedG1384 unto God,G2316 a workmanG2040 that needeth not to be ashamed,G422 rightly dividingG3718 theG3588 wordG3056 of truth.G225",
+                    "segments": [
+                        {
+                            "text": "StudyG4704 to shewG3936 thyselfG4572 approvedG1384 unto God,G2316 a workmanG2040 that needeth not to be ashamed,G422 rightly dividingG3718 theG3588 wordG3056 of truth.G225",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "ButG1161 shunG4026 profaneG952 and vain babblings:G2757 forG1063 they will increaseG4298 untoG1909 moreG4119 ungodliness.G763",
+                    "segments": [
+                        {
+                            "text": "ButG1161 shunG4026 profaneG952 and vain babblings:G2757 forG1063 they will increaseG4298 untoG1909 moreG4119 ungodliness.G763",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 17,
+                    "text": "AndG2532 theirG846 wordG3056 will eatG2192 asG5613 doth a canker:G1044 of whomG3739 isG2076 HymenaeusG5211 andG2532 Philetus;G5372",
+                    "segments": [
+                        {
+                            "text": "AndG2532 theirG846 wordG3056 will eatG2192 asG5613 doth a canker:G1044 of whomG3739 isG2076 HymenaeusG5211 andG2532 Philetus;G5372",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 18,
+                    "text": "WhoG3748 concerningG4012 theG3588 truthG225 have erred,G795 sayingG3004 that theG3588 resurrectionG386 is pastG1096 already;G2235 andG2532 overthrowG396 theG3588 faithG4102 of some.G5100",
+                    "segments": [
+                        {
+                            "text": "WhoG3748 concerningG4012 theG3588 truthG225 have erred,G795 sayingG3004 that theG3588 resurrectionG386 is pastG1096 already;G2235 andG2532 overthrowG396 theG3588 faithG4102 of some.G5100",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 19,
+                    "text": "NeverthelessG3305 the foundationG2310 of GodG2316 standethG2476 sure,G4731 havingG2192 thisG5026 seal,G4973 The LordG2962 knowethG1097 them that areG5607 his.G848 And,G2532 Let every oneG3956 that namethG3687 theG3588 nameG3686 of ChristG5547 departG868 fromG575 iniquity.G93",
+                    "segments": [
+                        {
+                            "text": "NeverthelessG3305 the foundationG2310 of GodG2316 standethG2476 sure,G4731 havingG2192 thisG5026 seal,G4973 The LordG2962 knowethG1097 them that areG5607 his.G848 And,G2532 Let every oneG3956 that namethG3687 theG3588 nameG3686 of ChristG5547 departG868 fromG575 iniquity.G93",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 20,
+                    "text": "ButG1161 inG1722 a greatG3173 houseG3614 there areG2076 notG3756 onlyG3440 vesselsG4632 of goldG5552 andG2532 of silver,G693 butG235 alsoG2532 of woodG3585 andG2532 of earth;G3749 andG2532 someG3739 toG1519 honour,G5092 andG1161 someG3739 toG1519 dishonour.G819",
+                    "segments": [
+                        {
+                            "text": "ButG1161 inG1722 a greatG3173 houseG3614 there areG2076 notG3756 onlyG3440 vesselsG4632 of goldG5552 andG2532 of silver,G693 butG235 alsoG2532 of woodG3585 andG2532 of earth;G3749 andG2532 someG3739 toG1519 honour,G5092 andG1161 someG3739 toG1519 dishonour.G819",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 21,
+                    "text": "IfG1437 a manG5100 thereforeG3767 purgeG1571 himselfG1438 fromG575 these,G5130 he shall beG2071 a vesselG4632 untoG1519 honour,G5092 sanctified,G37 andG2532 meet for the master's use,G2173 and preparedG2090 untoG1519 everyG3956 goodG18 work.G2041",
+                    "segments": [
+                        {
+                            "text": "IfG1437 a manG5100 thereforeG3767 purgeG1571 himselfG1438 fromG575 these,G5130 he shall beG2071 a vesselG4632 untoG1519 honour,G5092 sanctified,G37 andG2532 meet for the master's use,G2173 and preparedG2090 untoG1519 everyG3956 goodG18 work.G2041",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 22,
+                    "text": "FleeG5343 alsoG1161 youthfulG3512 lusts:G1939 butG1161 followG1377 righteousness,G1343 faith,G4102 charity,G26 peace,G1515 withG3326 them that call onG1941 theG3588 LordG2962 out ofG1537 a pureG2513 heart.G2588",
+                    "segments": [
+                        {
+                            "text": "FleeG5343 alsoG1161 youthfulG3512 lusts:G1939 butG1161 followG1377 righteousness,G1343 faith,G4102 charity,G26 peace,G1515 withG3326 them that call onG1941 theG3588 LordG2962 out ofG1537 a pureG2513 heart.G2588",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 23,
+                    "text": "ButG1161 foolishG3474 andG2532 unlearnedG521 questionsG2214 avoid,G3868 knowingG1492 thatG3754 they do genderG1080 strifes.G3163",
+                    "segments": [
+                        {
+                            "text": "ButG1161 foolishG3474 andG2532 unlearnedG521 questionsG2214 avoid,G3868 knowingG1492 thatG3754 they do genderG1080 strifes.G3163",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 24,
+                    "text": "AndG1161 the servantG1401 of the LordG2962 mustG1163 notG3756 strive;G3164 butG235 beG1511 gentleG2261 untoG4314 allG3956 men, apt to teach,G1317 patient,G420",
+                    "segments": [
+                        {
+                            "text": "AndG1161 the servantG1401 of the LordG2962 mustG1163 notG3756 strive;G3164 butG235 beG1511 gentleG2261 untoG4314 allG3956 men, apt to teach,G1317 patient,G420",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 25,
+                    "text": "InG1722 meeknessG4236 instructingG3811 those that oppose themselves;G475 if God peradventureG3379 will giveG1325 themG846 repentanceG3341 toG1519 the acknowledgingG1922 of the truth;G225",
+                    "segments": [
+                        {
+                            "text": "InG1722 meeknessG4236 instructingG3811 those that oppose themselves;G475 if God peradventureG3379 will giveG1325 themG846 repentanceG3341 toG1519 the acknowledgingG1922 of the truth;G225",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 26,
+                    "text": "AndG2532 that they may recover themselvesG366 out ofG1537 theG3588 snareG3803 of theG3588 devil,G1228 who are taken captiveG2221 byG5259 himG846 atG1519 hisG1565 will.G2307",
+                    "segments": [
+                        {
+                            "text": "AndG2532 that they may recover themselvesG366 out ofG1537 theG3588 snareG3803 of theG3588 devil,G1228 who are taken captiveG2221 byG5259 himG846 atG1519 hisG1565 will.G2307",
+                            "redLetter": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "chapter": 3,
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "ThisG5124 knowG1097 also,G1161 thatG3754 inG1722 the lastG2078 daysG2250 perilousG5467 timesG2540 shall come.G1764",
+                    "segments": [
+                        {
+                            "text": "ThisG5124 knowG1097 also,G1161 thatG3754 inG1722 the lastG2078 daysG2250 perilousG5467 timesG2540 shall come.G1764",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "ForG1063 menG444 shall beG2071 lovers of their own selves,G5367 covetous,G5366 boasters,G213 proud,G5244 blasphemers,G989 disobedientG545 to parents,G1118 unthankful,G884 unholy,G462",
+                    "segments": [
+                        {
+                            "text": "ForG1063 menG444 shall beG2071 lovers of their own selves,G5367 covetous,G5366 boasters,G213 proud,G5244 blasphemers,G989 disobedientG545 to parents,G1118 unthankful,G884 unholy,G462",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "Without natural affection,G794 trucebreakers,G786 false accusers,G1228 incontinent,G193 fierce,G434 despisers of those that are good,G865",
+                    "segments": [
+                        {
+                            "text": "Without natural affection,G794 trucebreakers,G786 false accusers,G1228 incontinent,G193 fierce,G434 despisers of those that are good,G865",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "Traitors,G4273 heady,G4312 highminded,G5187 lovers of pleasuresG5369 moreG3123 thanG2228 lovers of God;G5377",
+                    "segments": [
+                        {
+                            "text": "Traitors,G4273 heady,G4312 highminded,G5187 lovers of pleasuresG5369 moreG3123 thanG2228 lovers of God;G5377",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "HavingG2192 a formG3446 of godliness,G2150 butG1161 denyingG720 theG3588 powerG1411 thereof:G846 from such turn away.G665 ",
+                    "segments": [
+                        {
+                            "text": "HavingG2192 a formG3446 of godliness,G2150 butG1161 denyingG720 theG3588 powerG1411 thereof:G846 from such turn away.G665 ",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "ForG1063 ofG1537 this sortG5130 areG1526 they which creepG1744 intoG1519 houses,G3614 andG2532 lead captiveG162 silly womenG1133 ladenG4987 with sins,G266 led awayG71 with diversG4164 lusts,G1939",
+                    "segments": [
+                        {
+                            "text": "ForG1063 ofG1537 this sortG5130 areG1526 they which creepG1744 intoG1519 houses,G3614 andG2532 lead captiveG162 silly womenG1133 ladenG4987 with sins,G266 led awayG71 with diversG4164 lusts,G1939",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "EverG3842 learning,G3129 andG2532 neverG3368 ableG1410 to comeG2064 toG1519 the knowledgeG1922 of the truth.G225",
+                    "segments": [
+                        {
+                            "text": "EverG3842 learning,G3129 andG2532 neverG3368 ableG1410 to comeG2064 toG1519 the knowledgeG1922 of the truth.G225",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "NowG1161 asG3739 JannesG2389 andG2532 JambresG2387 withstoodG436 Moses,G3475 soG3779 do theseG3778 alsoG2532 resistG436 theG3588 truth:G225 menG444 of corruptG2704 minds,G3563 reprobateG96 concerningG4012 theG3588 faith.G4102",
+                    "segments": [
+                        {
+                            "text": "NowG1161 asG3739 JannesG2389 andG2532 JambresG2387 withstoodG436 Moses,G3475 soG3779 do theseG3778 alsoG2532 resistG436 theG3588 truth:G225 menG444 of corruptG2704 minds,G3563 reprobateG96 concerningG4012 theG3588 faith.G4102",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "ButG235 they shall proceedG4298 noG3756 further:G1909 forG1063 theirG846 follyG454 shall beG2071 manifestG1552 unto allG3956 men, asG5613 theirsG1565 alsoG2532 was.G1096",
+                    "segments": [
+                        {
+                            "text": "ButG235 they shall proceedG4298 noG3756 further:G1909 forG1063 theirG846 follyG454 shall beG2071 manifestG1552 unto allG3956 men, asG5613 theirsG1565 alsoG2532 was.G1096",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "ButG1161 thouG4771 hast fully knownG3877 myG3450 doctrine,G1319 manner of life,G72 purpose,G4286 faith,G4102 longsuffering,G3115 charity,G26 patience,G5281",
+                    "segments": [
+                        {
+                            "text": "ButG1161 thouG4771 hast fully knownG3877 myG3450 doctrine,G1319 manner of life,G72 purpose,G4286 faith,G4102 longsuffering,G3115 charity,G26 patience,G5281",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "Persecutions,G1375 afflictions,G3804 whichG3634 cameG1096 unto meG3427 atG1722 Antioch,G490 atG1722 Iconium,G2430 atG1722 Lystra;G3082 whatG3634 persecutionsG1375 I endured:G5297 butG2532 out ofG1537 them allG3956 theG3588 LordG2962 deliveredG4506 me.G3165",
+                    "segments": [
+                        {
+                            "text": "Persecutions,G1375 afflictions,G3804 whichG3634 cameG1096 unto meG3427 atG1722 Antioch,G490 atG1722 Iconium,G2430 atG1722 Lystra;G3082 whatG3634 persecutionsG1375 I endured:G5297 butG2532 out ofG1537 them allG3956 theG3588 LordG2962 deliveredG4506 me.G3165",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "Yea,G1161 andG2532 allG3956 that willG2309 liveG2198 godlyG2153 inG1722 ChristG5547 JesusG2424 shall suffer persecution.G1377",
+                    "segments": [
+                        {
+                            "text": "Yea,G1161 andG2532 allG3956 that willG2309 liveG2198 godlyG2153 inG1722 ChristG5547 JesusG2424 shall suffer persecution.G1377",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "ButG1161 evilG4190 menG444 andG2532 seducersG1114 shall wax worse and worse,G4298 deceiving,G4105 andG2532 being deceived.G4105",
+                    "segments": [
+                        {
+                            "text": "ButG1161 evilG4190 menG444 andG2532 seducersG1114 shall wax worse and worse,G4298 deceiving,G4105 andG2532 being deceived.G4105",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "ButG1161 continueG3306 thouG4771 inG1722 the things whichG3739 thou hast learnedG3129 andG2532 hast been assured of,G4104 knowingG1492 ofG3844 whomG5101 thou hast learnedG3129 them;",
+                    "segments": [
+                        {
+                            "text": "ButG1161 continueG3306 thouG4771 inG1722 the things whichG3739 thou hast learnedG3129 andG2532 hast been assured of,G4104 knowingG1492 ofG3844 whomG5101 thou hast learnedG3129 them;",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "AndG2532 thatG3754 fromG575 a childG1025 thou hast knownG1492 theG3588 holyG2413 scriptures,G1121 which are ableG1410 to make thee wiseG4679 untoG1519 salvationG4991 throughG1223 faithG4102 whichG3588 is inG1722 ChristG5547 Jesus.G2424",
+                    "segments": [
+                        {
+                            "text": "AndG2532 thatG3754 fromG575 a childG1025 thou hast knownG1492 theG3588 holyG2413 scriptures,G1121 which are ableG1410 to make thee wiseG4679 untoG1519 salvationG4991 throughG1223 faithG4102 whichG3588 is inG1722 ChristG5547 Jesus.G2424",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "AllG3956 scriptureG1124 is given by inspiration of God,G2315 andG2532 is profitableG5624 forG4314 doctrine,G1319 forG4314 reproof,G1650 forG4314 correction,G1882 forG4314 instructionG3809 inG1722 righteousness:G1343",
+                    "segments": [
+                        {
+                            "text": "AllG3956 scriptureG1124 is given by inspiration of God,G2315 andG2532 is profitableG5624 forG4314 doctrine,G1319 forG4314 reproof,G1650 forG4314 correction,G1882 forG4314 instructionG3809 inG1722 righteousness:G1343",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 17,
+                    "text": "ThatG2443 theG3588 manG444 of GodG2316 may beG5600 perfect,G739 throughly furnishedG1822 untoG4314 allG3956 goodG18 works.G2041",
+                    "segments": [
+                        {
+                            "text": "ThatG2443 theG3588 manG444 of GodG2316 may beG5600 perfect,G739 throughly furnishedG1822 untoG4314 allG3956 goodG18 works.G2041",
+                            "redLetter": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "chapter": 4,
+            "verses": [
+                {
+                    "verse": 1,
+                    "text": "IG1473 chargeG1263 thee thereforeG3767 beforeG1799 God,G2316 andG2532 theG3588 LordG2962 JesusG2424 Christ,G5547 who shallG3195 judgeG2919 the quickG2198 andG2532 the deadG3498 atG2596 hisG848 appearingG2015 andG2532 hisG848 kingdom;G932",
+                    "segments": [
+                        {
+                            "text": "IG1473 chargeG1263 thee thereforeG3767 beforeG1799 God,G2316 andG2532 theG3588 LordG2962 JesusG2424 Christ,G5547 who shallG3195 judgeG2919 the quickG2198 andG2532 the deadG3498 atG2596 hisG848 appearingG2015 andG2532 hisG848 kingdom;G932",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 2,
+                    "text": "PreachG2784 theG3588 word;G3056 be instantG2186 in season,G2122 out of season;G171 reprove,G1651 rebuke,G2008 exhortG3870 withG1722 allG3956 longsufferingG3115 andG2532 doctrine.G1322",
+                    "segments": [
+                        {
+                            "text": "PreachG2784 theG3588 word;G3056 be instantG2186 in season,G2122 out of season;G171 reprove,G1651 rebuke,G2008 exhortG3870 withG1722 allG3956 longsufferingG3115 andG2532 doctrine.G1322",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 3,
+                    "text": "ForG1063 the timeG2540 will comeG2071 whenG3753 they will notG3756 endureG430 soundG5198 doctrine;G1319 butG235 afterG2596 their ownG2398 lustsG1939 shall they heapG2002 to themselvesG1438 teachers,G1320 having itchingG2833 ears;G189",
+                    "segments": [
+                        {
+                            "text": "ForG1063 the timeG2540 will comeG2071 whenG3753 they will notG3756 endureG430 soundG5198 doctrine;G1319 butG235 afterG2596 their ownG2398 lustsG1939 shall they heapG2002 to themselvesG1438 teachers,G1320 having itchingG2833 ears;G189",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 4,
+                    "text": "AndG2532 they shall turn awayG654 their earsG189 fromG575 theG3588 truth,G225 andG1161 shall be turnedG1624 untoG1909 fables.G3454",
+                    "segments": [
+                        {
+                            "text": "AndG2532 they shall turn awayG654 their earsG189 fromG575 theG3588 truth,G225 andG1161 shall be turnedG1624 untoG1909 fables.G3454",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 5,
+                    "text": "ButG1161 watchG3525 thouG4771 inG1722 all things,G3956 endure afflictions,G2553 doG4160 the workG2041 of an evangelist,G2099 make full proofG4135 of thyG4675 ministry.G1248",
+                    "segments": [
+                        {
+                            "text": "ButG1161 watchG3525 thouG4771 inG1722 all things,G3956 endure afflictions,G2553 doG4160 the workG2041 of an evangelist,G2099 make full proofG4135 of thyG4675 ministry.G1248",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 6,
+                    "text": "ForG1063 IG1473 am now ready to be offered,G4689 andG2532 theG3588 timeG2540 of myG1699 departureG359 is at hand.G2186",
+                    "segments": [
+                        {
+                            "text": "ForG1063 IG1473 am now ready to be offered,G4689 andG2532 theG3588 timeG2540 of myG1699 departureG359 is at hand.G2186",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 7,
+                    "text": "I have foughtG75 a goodG2570 fight,G73 I have finishedG5055 my course,G1408 I have keptG5083 theG3588 faith:G4102",
+                    "segments": [
+                        {
+                            "text": "I have foughtG75 a goodG2570 fight,G73 I have finishedG5055 my course,G1408 I have keptG5083 theG3588 faith:G4102",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 8,
+                    "text": "HenceforthG3063 there is laid upG606 for meG3427 a crownG4735 of righteousness,G1343 whichG3739 theG3588 Lord,G2962 theG3588 righteousG1342 judge,G2923 shall giveG591 meG3427 atG1722 thatG1565 day:G2250 andG1161 notG3756 to meG1698 only,G3440 butG235 unto allG3956 them also that loveG25 hisG846 appearing.G2015",
+                    "segments": [
+                        {
+                            "text": "HenceforthG3063 there is laid upG606 for meG3427 a crownG4735 of righteousness,G1343 whichG3739 theG3588 Lord,G2962 theG3588 righteousG1342 judge,G2923 shall giveG591 meG3427 atG1722 thatG1565 day:G2250 andG1161 notG3756 to meG1698 only,G3440 butG235 unto allG3956 them also that loveG25 hisG846 appearing.G2015",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 9,
+                    "text": "Do thy diligenceG4704 to comeG2064 shortlyG5030 untoG4314 me:G3165",
+                    "segments": [
+                        {
+                            "text": "Do thy diligenceG4704 to comeG2064 shortlyG5030 untoG4314 me:G3165",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 10,
+                    "text": "ForG1063 DemasG1214 hath forsakenG1459 me,G3165 having lovedG25 this presentG3568 world,G165 andG2532 is departedG4198 untoG1519 Thessalonica;G2332 CrescensG2913 toG1519 Galatia,G1053 TitusG5103 untoG1519 Dalmatia.G1149",
+                    "segments": [
+                        {
+                            "text": "ForG1063 DemasG1214 hath forsakenG1459 me,G3165 having lovedG25 this presentG3568 world,G165 andG2532 is departedG4198 untoG1519 Thessalonica;G2332 CrescensG2913 toG1519 Galatia,G1053 TitusG5103 untoG1519 Dalmatia.G1149",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 11,
+                    "text": "OnlyG3441 LukeG3065 isG2076 withG3326 me.G1700 TakeG353 Mark,G3138 and bringG71 him withG3326 thee:G4572 forG1063 he isG2076 profitableG2173 to meG3427 forG1519 the ministry.G1248",
+                    "segments": [
+                        {
+                            "text": "OnlyG3441 LukeG3065 isG2076 withG3326 me.G1700 TakeG353 Mark,G3138 and bringG71 him withG3326 thee:G4572 forG1063 he isG2076 profitableG2173 to meG3427 forG1519 the ministry.G1248",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 12,
+                    "text": "AndG1161 TychicusG5190 have I sentG649 toG1519 Ephesus.G2181",
+                    "segments": [
+                        {
+                            "text": "AndG1161 TychicusG5190 have I sentG649 toG1519 Ephesus.G2181",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 13,
+                    "text": "TheG3588 clokeG5341 thatG3739 I leftG620 atG1722 TroasG5174 withG3844 Carpus,G2591 when thou comest,G2064 bringG5342 with thee, andG2532 theG3588 books,G975 but especiallyG3122 theG3588 parchments.G3200",
+                    "segments": [
+                        {
+                            "text": "TheG3588 clokeG5341 thatG3739 I leftG620 atG1722 TroasG5174 withG3844 Carpus,G2591 when thou comest,G2064 bringG5342 with thee, andG2532 theG3588 books,G975 but especiallyG3122 theG3588 parchments.G3200",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 14,
+                    "text": "AlexanderG223 theG3588 coppersmithG5471 didG1731 meG3427 muchG4183 evil:G2556 theG3588 LordG2962 rewardG591 himG846 accordingG2596 to hisG846 works:G2041",
+                    "segments": [
+                        {
+                            "text": "AlexanderG223 theG3588 coppersmithG5471 didG1731 meG3427 muchG4183 evil:G2556 theG3588 LordG2962 rewardG591 himG846 accordingG2596 to hisG846 works:G2041",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 15,
+                    "text": "Of whomG3739 be thou wareG5442 also;G2532 forG1063 he hath greatlyG3029 withstoodG436 ourG2251 words.G3056",
+                    "segments": [
+                        {
+                            "text": "Of whomG3739 be thou wareG5442 also;G2532 forG1063 he hath greatlyG3029 withstoodG436 ourG2251 words.G3056",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 16,
+                    "text": "AtG1722 myG3450 firstG4413 answerG627 no manG3762 stood withG4836 me,G3427 butG235 allG3956 men forsookG1459 me:G3165 I pray God that it may notG3361 be laid to their charge.G3049 ",
+                    "segments": [
+                        {
+                            "text": "AtG1722 myG3450 firstG4413 answerG627 no manG3762 stood withG4836 me,G3427 butG235 allG3956 men forsookG1459 me:G3165 I pray God that it may notG3361 be laid to their charge.G3049 ",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 17,
+                    "text": "NotwithstandingG1161 theG3588 LordG2962 stood withG3936 me,G3427 andG2532 strengthenedG1743 me;G3165 thatG2443 byG1223 meG1700 theG3588 preachingG2782 might be fully known,G4135 andG2532 that allG3956 theG3588 GentilesG1484 might hear:G191 andG2532 I was deliveredG4506 out ofG1537 the mouthG4750 of the lion.G3023",
+                    "segments": [
+                        {
+                            "text": "NotwithstandingG1161 theG3588 LordG2962 stood withG3936 me,G3427 andG2532 strengthenedG1743 me;G3165 thatG2443 byG1223 meG1700 theG3588 preachingG2782 might be fully known,G4135 andG2532 that allG3956 theG3588 GentilesG1484 might hear:G191 andG2532 I was deliveredG4506 out ofG1537 the mouthG4750 of the lion.G3023",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 18,
+                    "text": "AndG2532 theG3588 LordG2962 shall deliverG4506 meG3165 fromG575 everyG3956 evilG4190 work,G2041 andG2532 will preserveG4982 me untoG1519 hisG848 heavenlyG2032 kingdom:G932 to whomG3739 be gloryG1391 for ever and ever.G1519 Amen.G281",
+                    "segments": [
+                        {
+                            "text": "AndG2532 theG3588 LordG2962 shall deliverG4506 meG3165 fromG575 everyG3956 evilG4190 work,G2041 andG2532 will preserveG4982 me untoG1519 hisG848 heavenlyG2032 kingdom:G932 to whomG3739 be gloryG1391 for ever and ever.G1519 Amen.G281",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 19,
+                    "text": "SaluteG782 PriscaG4251 andG2532 Aquila,G207 andG2532 theG3588 householdG3624 of Onesiphorus.G3683",
+                    "segments": [
+                        {
+                            "text": "SaluteG782 PriscaG4251 andG2532 Aquila,G207 andG2532 theG3588 householdG3624 of Onesiphorus.G3683",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 20,
+                    "text": "ErastusG2037 abodeG3306 atG1722 Corinth:G2882 butG1161 TrophimusG5161 have I leftG620 atG1722 MiletumG3399 sick.G770",
+                    "segments": [
+                        {
+                            "text": "ErastusG2037 abodeG3306 atG1722 Corinth:G2882 butG1161 TrophimusG5161 have I leftG620 atG1722 MiletumG3399 sick.G770",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 21,
+                    "text": "Do thy diligenceG4704 to comeG2064 beforeG4253 winter.G5494 EubulusG2103 greetethG782 thee,G4571 andG2532 Pudens,G4227 andG2532 Linus,G3044 andG2532 Claudia,G2803 andG2532 allG3956 theG3588 brethren.G80",
+                    "segments": [
+                        {
+                            "text": "Do thy diligenceG4704 to comeG2064 beforeG4253 winter.G5494 EubulusG2103 greetethG782 thee,G4571 andG2532 Pudens,G4227 andG2532 Linus,G3044 andG2532 Claudia,G2803 andG2532 allG3956 theG3588 brethren.G80",
+                            "redLetter": false
+                        }
+                    ]
+                },
+                {
+                    "verse": 22,
+                    "text": "TheG3588 LordG2962 JesusG2424 ChristG5547 be withG3326 thyG4675 spirit.G4151 GraceG5485 be withG3326 you.G5216 Amen.G281",
+                    "segments": [
+                        {
+                            "text": "TheG3588 LordG2962 JesusG2424 ChristG5547 be withG3326 thyG4675 spirit.G4151 GraceG5485 be withG3326 you.G5216 Amen.G281",
+                            "redLetter": false
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
