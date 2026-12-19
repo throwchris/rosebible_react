@@ -1,3 +1,4 @@
+import AmbientEffects from './components/AmbientEffects';
 import { getBookTitle } from './utils/bookTitles';
 import { bibleData } from './data/bibleData';
 import SearchModal from './components/SearchModal';
@@ -207,8 +208,9 @@ function App() {
                 '--seasonal-background':
                     `url("${import.meta.env.BASE_URL}images/${season}.jpg")`
             }}
+            
         >
-
+            <AmbientEffects />
 
             <div className="bible-header">
 
