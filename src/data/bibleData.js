@@ -28,6 +28,7 @@ import firstPeter from './1peter.json';
 import firstTimothy from './1timothy.json';
 import galatians from './galatians.json';
 import ephesians from './ephesians.json';
+import firstCorinthians from './1corinthians.json';
 
 export const bibleData = {
 
@@ -45,6 +46,7 @@ export const bibleData = {
     Mark: mark,
     Luke: luke,
     John: john,
+    "1 Corinthians": firstCorinthians,
     Galatians: galatians,
     Ephesians: ephesians,
     Philippians: philippians,
