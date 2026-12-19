@@ -30,6 +30,7 @@ import galatians from './galatians.json';
 import ephesians from './ephesians.json';
 import firstCorinthians from './1corinthians.json';
 import secondCorinthians from './2corinthians.json';
+import hebrews from './hebrews.json';
 
 export const bibleData = {
 
@@ -59,6 +60,7 @@ export const bibleData = {
     "2 Timothy": secondTimothy,
     Titus: titus,
     Philemon: philemon,
+    Hebrews: hebrews,
     James: james,
     "1 Peter": firstPeter,
     "2 Peter": secondPeter,
