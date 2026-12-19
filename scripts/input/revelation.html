@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>rev</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<script src="https://kit.fontawesome.com/d1a6249b79.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia&effect=fire">
+
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: "Lato", sans-serif}
+.w3-bar,h1,button {font-family: "Montserrat", sans-serif}
+.fa-anchor,.fa-coffee {font-size:200px}
+</style>
+</head>
+<body>
+
+    <audio id="myAudio" src="" preload="auto">
+    </audio>
+
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar w3-card w3-left-align w3-large" style="background-image: url(redrock.png); background-size: cover;">
+    <a class="w3-bar-item w3-button w3-hover-opacity w3-right w3-padding-large w3-large" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu"><i class="fa fa-bars"></i></a>
+    
+   
+    <a href="#"><i class=" w3-btn w3-bar-item w3-margin-center material-icons w3-text-white"style="font-size:36px" >home</i></a>
+    <!--<a><i class=" w3-btn w3-bar-item w3-margin-center w3-right material-icons" style="font-size:36px" onClick="togglePlay()">headset</i></a> -->
+    <span class="w3-btn w3-bar-item w3-right w3-text-white"
+      style="font-weight:bold; font-size:26px;"
+      onclick="myFunction4()"
+      title="Toggle Upper / Lower Case">
+  Aa
+</span>
+    <i class="w3-btn w3-bar-item w3-margin-center w3-right material-icons w3-text-white" style="font-size:36px" onclick="myFunction2()">brightness_6</i>
+    <i class="w3-btn w3-bar-item w3-margin-center w3-right material-icons w3-text-white" style="font-size:36px" onclick="toggleParagraphMode()">format_align_left</i>
+    
+    
+     
+    
+  </div>
+
+  <!-- Navbar on small screens -->
+  <div id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium w3-large">
+    <a href="" class="w3-bar-item w3-button w3-padding-large"></a>
+    <a href="" class="w3-bar-item w3-button w3-padding-large"></a>
+    <a href="#" class="w3-bar-item w3-button w3-padding-large"></a>
+    <a href="#" class="w3-bar-item w3-button w3-padding-large"></a>
+  </div>
+  
+</div>
+
+<!-- Header -->
+<header class="w3-container w3-center" style="padding:128px 16px; background-image: url(redrock.png); background-size: cover;">
+  <h1 class="w3-margin w3-jumbo" style="font-family: Sofia, sans-serif;">rev</h1>
+  
+  <!-- <button class="w3-button w3-black w3-padding-large w3-large w3-margin-top">Get Started</button> -->
+</header>
+
+<!-- First Grid -->
+<div id="content">
+<div id="font" class="w3-container w3-content w3-center w3-padding-64" style="max-width:800px; font-size: 16px; " id="band">
+   
+    <p class="w3-opacity"><i></i></p>
+    <p class="w3-opacity"><i></i></p>
+    <p class="w3-opacity"><i></i></p>
+    <span class="w3-text-red"></span>
+      
+    <p class="w3-xxxlarge ">Chapter 1</p><br>
+
+    <p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>The RevelationG602 of JesusG2424 Christ,G5547 whichG3739 GodG2316 gaveG1325 unto him,G846 to shewG1166 unto hisG848 servantsG1401 things whichG3739 mustG1163 shortlyG1722 G5034 come to pass;G1096 andG2532 he sentG649 and signifiedG4591 it byG1223 hisG848 angelG32 unto hisG848 servantG1401 John:G2491</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>WhoG3739 bare recordG3140 of theG3588 wordG3056 of God,G2316 andG2532 of theG3588 testimonyG3141 of JesusG2424 Christ,G5547 andG5037 of all things thatG3745 he saw.G1492</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>BlessedG3107 is he that readeth,G314 andG2532 they that hearG191 theG3588 wordsG3056 of this prophecy,G4394 andG2532 keepG5083 those things which are writtenG1125 therein:G1722 G846 forG1063 theG3588 timeG2540 is at hand.G1451</span></p>        
+    <p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>JohnG2491 to theG3588 sevenG2033 churchesG1577 whichG3588 are inG1722 Asia:G773 GraceG5485 be unto you,G5213 andG2532 peace,G1515 fromG575 him which is, and which was, and which is to come;G3801 andG2532 fromG575 theG3588 sevenG2033 SpiritsG4151 whichG3739 areG2076 beforeG1799 hisG848 throne;G2362</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 fromG575 JesusG2424 Christ,G5547 who is theG3588 faithfulG4103 witness,G3144 and theG3588 first begottenG4416 ofG1537 theG3588 dead,G3498 andG2532 theG3588 princeG758 of theG3588 kingsG935 of theG3588 earth.G1093 Unto him that lovedG25 us,G2248 andG2532 washedG3068 usG2248 fromG575 ourG2257 sinsG266 inG1722 his ownG848 blood,G129</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 hath madeG4160 usG2248 kingsG935 andG2532 priestsG2409 unto GodG2316 andG2532 hisG848 Father;G3962 to himG846 be gloryG1391 andG2532 dominionG2904 for ever and ever.G1519 G165 G165 Amen.G281</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>Behold,G2400 he comethG2064 withG3326 clouds;G3507 andG2532 everyG3956 eyeG3788 shall seeG3700 him,G846 andG2532 they also whichG3748 piercedG1574 him:G846 andG2532 allG3956 kindredsG5443 of theG3588 earthG1093 shall wailG2875 because ofG1909 him.G846 Even so,G3483 Amen.G281</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span><span class="w3-text-red">IG1473 amG1510 AlphaG1 andG2532 Omega,G5598 the beginningG746 andG2532 the ending,G5056</span> saithG3004 theG3588 Lord,G2962 which is, and which was, and which is to come,G3801 theG3588 Almighty.G3841</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>IG1473 John,G2491 who alsoG2532 am yourG5216 brother,G80 andG2532 companionG4791 inG1722 tribulation,G2347 andG2532 inG1722 theG3588 kingdomG932 andG2532 patienceG5281 of JesusG2424 Christ,G5547 wasG1096 inG1722 theG3588 isleG3520 that is calledG2564 Patmos,G3963 forG1223 theG3588 wordG3056 of God,G2316 andG2532 forG1223 theG3588 testimonyG3141 of JesusG2424 Christ.G5547</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>I wasG1096 inG1722 the SpiritG4151 onG1722 theG3588 Lord'sG2960 day,G2250 andG2532 heardG191 behindG3694 meG3450 a greatG3173 voice,G5456 asG5613 of a trumpet,G4536</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>Saying,G3004 <span class="w3-text-red">IG1473 amG1510 AlphaG1 andG2532 Omega,G5598 theG3588 firstG4413 andG2532 theG3588 last:G2078 and,G2532 WhatG3739 thou seest,G991 writeG1125 inG1519 a book,G975 andG2532 sendG3992 it unto theG3588 sevenG2033 churchesG1577 whichG3588 are inG1722 Asia;G773 untoG1519 Ephesus,G2181 andG2532 untoG1519 Smyrna,G4667 andG2532 untoG1519 Pergamos,G4010 andG2532 untoG1519 Thyatira,G2363 andG2532 untoG1519 Sardis,G4554 andG2532 untoG1519 Philadelphia,G5359 andG2532 untoG1519 Laodicea.G2993</span></span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>AndG2532 I turnedG1994 to seeG991 theG3588 voiceG5456 thatG3748 spakeG2980 withG3326 me.G1700 AndG2532 being turned,G1994 I sawG1492 sevenG2033 goldenG5552 candlesticks;G3087</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 inG1722 the midstG3319 of theG3588 sevenG2033 candlesticksG3087 one like untoG3664 the SonG5207 of man,G444 clothed withG1746 a garment down to the foot,G4158 andG2532 girt aboutG4024 (G4314) theG3588 papsG3149 with a goldenG5552 girdle.G2223</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>HisG848 headG2776 andG2532 his hairsG2359 were whiteG3022 likeG5616 wool,G2053 as whiteG3022 asG5613 snow;G5510 andG2532 hisG848 eyesG3788 were asG5613 a flameG5395 of fire;G4442</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 hisG848 feetG4228 like untoG3664 fine brass,G5474 asG5613 if they burnedG4448 inG1722 a furnace;G2575 andG2532 hisG848 voiceG5456 asG5613 the soundG5456 of manyG4183 waters.G5204</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 he hadG2192 inG1722 hisG848 rightG1188 handG5495 sevenG2033 stars:G792 andG2532 out ofG1537 hisG848 mouthG4750 wentG1607 a sharpG3691 twoedgedG1366 sword:G4501 andG2532 hisG848 countenanceG3799 was asG5613 theG3588 sunG2246 shinethG5316 inG1722 hisG848 strength.G1411</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>AndG2532 whenG3753 I sawG1492 him,G846 I fellG4098 atG4314 hisG848 feetG4228 asG5613 dead.G3498 AndG2532 he laidG2007 hisG848 rightG1188 handG5495 uponG1909 me,G1691 sayingG3004 unto me,G3427 <span class="w3-text-red">FearG5399 not;G3361 IG1473 amG1510 theG3588 firstG4413 andG2532 theG3588 last:G2078</span></span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span><span class="w3-text-red">I am he that liveth,G2198 andG2532 wasG1096 dead;G3498 and,G2532 behold,G2400 I amG1510 aliveG2198 for evermore,G1519 G165 G165 Amen;G281 andG2532 haveG2192 theG3588 keysG2807 of hellG86 andG2532 of death.G2288</span></span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span><span class="w3-text-red">WriteG1125 the things whichG3739 thou hast seen,G1492 andG2532 the things whichG3739 are,G1526 andG2532 the things whichG3739 shallG3195 beG1096 hereafter;G3326 G5023</span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small">20</span> <span><span class="w3-text-red">TheG3588 mysteryG3466 of theG3588 sevenG2033 starsG792 whichG3739 thou sawestG1492 inG1909 myG3450 right hand,G1188 andG2532 theG3588 sevenG2033 goldenG5552 candlesticks.G3087 TheG3588 sevenG2033 starsG792 areG1526 the angelsG32 of theG3588 sevenG2033 churches:G1577 andG2532 theG3588 sevenG2033 candlesticksG3087 whichG3739 thou sawestG1492 areG1526 the sevenG2033 churches.G1577</span></span></p>
+
+    <div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+    <span class="w3-text-red"></span>
+    <p class="w3-xxxlarge ">Chapter 2</p><br>
+
+    <p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span class="w3-text-red">Unto theG3588 angelG32 of theG3588 churchG1577 of EphesusG2179 write;G1125 These thingsG3592 saithG3004 he that holdethG2902 theG3588 sevenG2033 starsG792 inG1722 hisG848 right hand,G1188 who walkethG4043 inG1722 the midstG3319 of theG3588 sevenG2033 goldenG5552 candlesticks;G3087</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span class="w3-text-red">I knowG1492 thyG4675 works,G2041 andG2532 thyG4675 labour,G2873 andG2532 thyG4675 patience,G5281 andG2532 howG3754 thou canstG1410 notG3756 bearG941 them which are evil:G2556 andG2532 thou hast triedG3985 them which sayG5335 they areG1511 apostles,G652 andG2532 areG1526 not,G3756 andG2532 hast foundG2147 themG846 liars:G5571</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span class="w3-text-red">AndG2532 hast borne,G941 andG2532 hastG2192 patience,G5281 andG2532 for my name's sakeG1223 G3450 G3686 hast laboured,G2872 andG2532 hast notG3756 fainted.G2577</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span class="w3-text-red">NeverthelessG235 I haveG2192 somewhat againstG2596 thee,G4675 becauseG3754 thou hast leftG863 thyG4675 firstG4413 love.G26</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span class="w3-text-red">RememberG3421 thereforeG3767 from whenceG4159 thou art fallen,G1601 andG2532 repent,G3340 andG2532 doG4160 theG3588 firstG4413 works;G2041 or elseG1490 I will comeG2064 unto theeG4671 quickly,G5034 andG2532 will removeG2795 thyG4675 candlestickG3087 out ofG1537 hisG848 place,G5117 exceptG3362 thou repent.G3340</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span class="w3-text-red">ButG235 thisG5124 thou hast,G2192 thatG3754 thou hatestG3404 theG3588 deedsG2041 of theG3588 Nicolaitans,G3531 whichG3739 I alsoG2504 hate.G3404</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span class="w3-text-red">He that hathG2192 an ear,G3775 let him hearG191 whatG5101 theG3588 SpiritG4151 saithG3004 unto theG3588 churches;G1577 To himG846 that overcomethG3528 will I giveG1325 to eatG5315 ofG1537 theG3588 treeG3586 of life,G2222 whichG3739 isG2076 inG1722 the midstG3319 of theG3588 paradiseG3857 of God.G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span class="w3-text-red">AndG2532 unto theG3588 angelG32 of theG3588 churchG1577 in SmyrnaG4668 write;G1125 These thingsG3592 saithG3004 theG3588 firstG4413 andG2532 theG3588 last,G2078 whichG3739 wasG1096 dead,G3498 andG2532 is alive;G2198</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span class="w3-text-red">I knowG1492 thyG4675 works,G2041 andG2532 tribulation,G2347 andG2532 poverty,G4432 (butG1161 thou artG1488 rich)G4145 andG2532 I know theG3588 blasphemyG988 of them which sayG3004 theyG1438 areG1511 Jews,G2453 andG2532 areG1526 not,G3756 butG235 are the synagogueG4864 of Satan.G4567</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span class="w3-text-red">FearG5399 noneG3367 of those things whichG3739 thou shaltG3195 suffer:G3958 behold,G2400 theG3588 devilG1228 shallG3195 castG906 some ofG1537 youG5216 intoG1519 prison,G5438 thatG2443 ye may be tried;G3985 andG2532 ye shall haveG2192 tribulationG2347 tenG1176 days:G2250 beG1096 thou faithfulG4103 untoG891 death,G2288 andG2532 I will giveG1325 theeG4671 a crownG4735 of life.G2222</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span class="w3-text-red">He that hathG2192 an ear,G3775 let him hearG191 whatG5101 theG3588 SpiritG4151 saithG3004 unto theG3588 churches;G1577 He that overcomethG3528 shall notG3364 be hurtG91 ofG1537 theG3588 secondG1208 death.G2288</span></p>    
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span class="w3-text-red">AndG2532 to theG3588 angelG32 of theG3588 churchG1577 inG1722 PergamosG4010 write;G1125 These thingsG3592 saithG3004 he which hathG2192 theG3588 sharpG3691 swordG4501 with two edges;G1366</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span class="w3-text-red">I knowG1492 thyG4675 works,G2041 andG2532 whereG4226 thou dwellest,G2730 even whereG3699 Satan'sG4567 seatG2362 is: andG2532 thou holdest fastG2902 myG3450 name,G3686 andG2532 hast notG3756 deniedG720 myG3450 faith,G4102 evenG2532 inG1722 those daysG2250 whereinG1722 G3739 AntipasG493 was myG3450 faithfulG4103 martyr,G3144 whoG3739 was slainG615 amongG3844 you,G5213 whereG3699 SatanG4567 dwelleth.G2730</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span class="w3-text-red">ButG235 I haveG2192 a few thingsG3641 againstG2596 thee,G4675 becauseG3754 thou hastG2192 thereG1563 them that holdG2902 theG3588 doctrineG1322 of Balaam,G903 whoG3739 taughtG1321 BalacG904 to castG906 a stumblingblockG4625 beforeG1799 theG3588 childrenG5207 of Israel,G2474 to eatG5315 things sacrificed unto idols,G1494 andG2532 to commit fornication.G4203</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span class="w3-text-red">SoG3779 hastG2192 thouG4771 alsoG2532 them that holdG2902 theG3588 doctrineG1322 of theG3588 Nicolaitans,G3531 which thingG3739 I hate.G3404</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span class="w3-text-red">Repent;G3340 or elseG1490 I will comeG2064 unto theeG4671 quickly,G5035 andG2532 will fightG4170 againstG3326 themG846 withG1722 theG3588 swordG4501 of myG3450 mouth.G4750</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span class="w3-text-red">He that hathG2192 an ear,G3775 let him hearG191 whatG5101 theG3588 SpiritG4151 saithG3004 unto theG3588 churches;G1577 To himG846 that overcomethG3528 will I giveG1325 to eatG5315 ofG575 theG3588 hiddenG2928 (G3588) manna,G3131 andG2532 will giveG1325 himG846 a whiteG3022 stone,G5586 andG2532 inG1909 theG3588 stoneG5586 a newG2537 nameG3686 written,G1125 whichG3739 no manG3762 knowethG1097 savingG1508 he that receivethG2983 it.</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span class="w3-text-red">AndG2532 unto theG3588 angelG32 of theG3588 churchG1577 inG1722 ThyatiraG2363 write;G1125 These thingsG3592 saithG3004 theG3588 SonG5207 of God,G2316 who hathG2192 hisG848 eyesG3788 like untoG5613 a flameG5395 of fire,G4442 andG2532 hisG848 feetG4228 are likeG3664 fine brass;G5474</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span class="w3-text-red">I knowG1492 thyG4675 works,G2041 andG2532 charity,G26 andG2532 service,G1248 andG2532 faith,G4102 andG2532 thyG4675 patience,G5281 andG2532 thyG4675 works;G2041 andG2532 theG3588 lastG2078 to be moreG4119 than theG3588 first.G4413</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">20</span> <span class="w3-text-red">NotwithstandingG235 I haveG2192 a few thingsG3641 againstG2596 thee,G4675 becauseG3754 thou sufferestG1439 that womanG1135 Jezebel,G2403 which callethG3004 herselfG1438 a prophetess,G4398 to teachG1321 andG2532 to seduceG4105 myG1699 servantsG1401 to commit fornication,G4203 andG2532 to eatG5315 things sacrificed unto idols.G1494</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">21</span> <span class="w3-text-red">AndG2532 I gaveG1325 herG846 spaceG5550 toG2443 repentG3340 ofG1537 herG848 fornication;G4202 andG2532 she repentedG3340 not.G3756</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">22</span> <span class="w3-text-red">Behold,G2400 IG1473 will castG906 herG846 intoG1519 a bed,G2825 andG2532 them that commit adulteryG3431 withG3326 herG846 intoG1519 greatG3173 tribulation,G2347 exceptG3362 they repentG3340 ofG1537 theirG848 deeds.G2041</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">23</span> <span class="w3-text-red">AndG2532 I will killG615 herG848 childrenG5043 withG1722 death;G2288 andG2532 allG3956 theG3588 churchesG1577 shall knowG1097 thatG3754 IG1473 amG1510 he which searchethG2045 the reinsG3510 andG2532 hearts:G2588 andG2532 I will giveG1325 unto every oneG1538 of youG5213 accordingG2596 to yourG5216 works.G2041</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">24</span> <span class="w3-text-red">ButG1161 unto youG5213 I say,G3004 andG2532 unto the restG3062 inG1722 Thyatira,G2363 as many asG3745 haveG2192 notG3756 thisG5026 doctrine,G1322 andG2532 whichG3748 have notG3756 knownG1097 theG3588 depthsG899 of Satan,G4567 asG5613 they speak;G3004 I will putG906 uponG1909 youG5209 noneG3756 otherG243 burden.G922</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">25</span> <span class="w3-text-red">ButG4133 that whichG3739 ye haveG2192 already hold fastG2902 tillG891 G3757 I come.G2240 G302</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">26</span> <span class="w3-text-red">AndG2532 he that overcometh,G3528 andG2532 keepethG5083 myG3450 worksG2041 untoG891 the end,G5056 to himG846 will I giveG1325 powerG1849 overG1909 theG3588 nations:G1484</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">27</span> <span class="w3-text-red">AndG2532 he shall ruleG4165 themG846 withG1722 a rodG4464 of iron;G4603 asG5613 theG3588 vesselsG4632 of a potterG2764 shall they be broken to shivers:G4937 even asG5613 IG2504 receivedG2983 ofG3844 myG3450 Father.G3962</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">28</span> <span class="w3-text-red">AndG2532 I will giveG1325 himG846 theG3588 morningG4407 star.G792</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">29</span> <span class="w3-text-red">He that hathG2192 an ear,G3775 let him hearG191 whatG5101 theG3588 SpiritG4151 saithG3004 unto theG3588 churches.G1577</span></p>
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<span class="w3-text-red"></span>
+    <p class="w3-xxxlarge ">Chapter 3</p><br>
+
+    <p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span class="w3-text-red">AndG2532 unto theG3588 angelG32 of theG3588 churchG1577 inG1722 SardisG4554 write;G1125 These thingsG3592 saithG3004 he that hathG2192 theG3588 sevenG2033 SpiritsG4151 of God,G2316 andG2532 theG3588 sevenG2033 stars;G792 I knowG1492 thyG4675 works,G2041 thatG3754 thou hastG2192 a nameG3686 thatG3754 thou livest,G2198 andG2532 artG1488 dead.G3498</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span class="w3-text-red">BeG1096 watchful,G1127 andG2532 strengthenG4741 the things which remain,G3062 thatG3739 are readyG3195 to die:G599 forG1063 I have notG3756 foundG2147 thyG4675 worksG2041 perfectG4137 beforeG1799 God.G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span class="w3-text-red">RememberG3421 thereforeG3767 howG4459 thou hast receivedG2983 andG2532 heard,G191 andG2532 hold fast,G5083 andG2532 repent.G3340 IfG1437 thereforeG3767 thou shalt notG3361 watch,G1127 I will comeG2240 onG1909 theeG4571 asG5613 a thief,G2812 andG2532 thou shalt notG3364 knowG1097 whatG4169 hourG5610 I will comeG2240 uponG1909 thee.G4571</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span class="w3-text-red">Thou hastG2192 a fewG3641 namesG3686 evenG2532 inG1722 SardisG4554 whichG3739 have notG3756 defiledG3435 theirG848 garments;G2440 andG2532 they shall walkG4043 withG3326 meG1700 inG1722 white:G3022 forG3754 they areG1526 worthy.G514</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span class="w3-text-red">He that overcometh,G3528 the sameG3778 shall be clothedG4016 inG1722 whiteG3022 raiment;G2440 andG2532 I will notG3364 blot outG1813 hisG848 nameG3686 outG1537 of theG3588 bookG976 of life,G2222 butG2532 I will confessG1843 hisG848 nameG3686 beforeG1799 myG3450 Father,G3962 andG2532 beforeG1799 hisG848 angels.G32</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span class="w3-text-red">He that hathG2192 an ear,G3775 let him hearG191 whatG5101 theG3588 SpiritG4151 saithG3004 unto theG3588 churches.G1577</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span class="w3-text-red">AndG2532 to theG3588 angelG32 of theG3588 churchG1577 inG1722 PhiladelphiaG5359 write;G1125 These thingsG3592 saithG3004 he that is holy,G40 he that is true,G228 he that hathG2192 theG3588 keyG2807 of David,G1138 he that openeth,G455 andG2532 no manG3762 shutteth;G2808 andG2532 shutteth,G2808 andG2532 no manG3762 openeth;G455</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span class="w3-text-red">I knowG1492 thyG4675 works:G2041 behold,G2400 I have setG1325 beforeG1799 theeG4675 an openG455 door,G2374 andG2532 no manG3762 canG1410 shutG2808 it:G846 forG3754 thou hastG2192 a littleG3398 strength,G1411 andG2532 hast keptG5083 myG3450 word,G3056 andG2532 hast notG3756 deniedG720 myG3450 name.G3686</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span class="w3-text-red">Behold,G2400 I will makeG1325 themG3588 ofG1537 theG3588 synagogueG4864 of Satan,G4567 which sayG3004 theyG1438 areG1511 Jews,G2453 andG2532 areG1526 not,G3756 butG235 do lie;G5574 behold,G2400 I will makeG4160 themG846 toG2443 comeG2240 andG2532 worshipG4352 beforeG1799 thyG4675 feet,G4228 andG2532 to knowG1097 thatG3754 IG1473 have lovedG25 thee.G4571</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span class="w3-text-red">BecauseG3754 thou hast keptG5083 theG3588 wordG3056 of myG3450 patience,G5281 I alsoG2504 will keepG5083 theeG4571 fromG1537 theG3588 hourG5610 of temptation,G3986 which shallG3195 comeG2064 uponG1909 allG3650 theG3588 world,G3625 to tryG3985 themG3588 that dwellG2730 uponG1909 theG3588 earth.G1093</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span class="w3-text-red">Behold,G2400 I comeG2064 quickly:G5035 hold that fastG2902 whichG3739 thou hast,G2192 thatG2443 no manG3367 takeG2983 thyG4675 crown.G4735</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span class="w3-text-red">HimG846 that overcomethG3528 will I makeG4160 a pillarG4769 inG1722 theG3588 templeG3485 of myG3450 God,G2316 andG2532 he shall goG1831 noG3364 moreG2089 out:G1854 andG2532 I will writeG1125 uponG1909 himG846 theG3588 nameG3686 of myG3450 God,G2316 andG2532 theG3588 nameG3686 of theG3588 cityG4172 of myG3450 God,G2316 which is newG2537 Jerusalem,G2419 whichG3739 cometh downG2597 out ofG1537 heavenG3772 fromG575 myG3450 God:G2316 andG2532 I will write upon him myG3450 newG2537 name.G3686</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span class="w3-text-red">He that hathG2192 an ear,G3775 let him hearG191 whatG5101 theG3588 SpiritG4151 saithG3004 unto theG3588 churches.G1577</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span class="w3-text-red">AndG2532 unto theG3588 angelG32 of theG3588 churchG1577 of the LaodiceansG2994 write;G1125 These thingsG3592 saithG3004 theG3588 Amen,G281 theG3588 faithfulG4103 andG2532 trueG228 witness,G3144 theG3588 beginningG746 of theG3588 creationG2937 of God;G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span class="w3-text-red">I knowG1492 thyG4675 works,G2041 thatG3754 thou artG1488 neitherG3777 coldG5593 norG3777 hot:G2200 I wouldG3785 thou wertG1498 coldG5593 orG2228 hot.G2200</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span class="w3-text-red">So thenG3779 becauseG3754 thou artG1488 lukewarm,G5513 andG2532 neitherG3777 coldG5593 norG3777 hot,G2200 I willG3195 spueG1692 theeG4571 out ofG1537 myG3450 mouth.G4750</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span class="w3-text-red">BecauseG3754 thou sayest,G3004 I amG1510 rich,G4145 andG2532 increased with goods,G4147 andG2532 haveG2192 needG5532 of nothing;G3762 andG2532 knowestG1492 notG3756 thatG3754 thouG4771 artG1488 wretched,G5005 andG2532 miserable,G1652 andG2532 poor,G4434 andG2532 blind,G5185 andG2532 naked:G1131</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span class="w3-text-red">I counselG4823 theeG4671 to buyG59 ofG3844 meG1700 goldG5553 triedG4448 inG1537 the fire,G4442 thatG2443 thou mayest be rich;G4147 andG2532 whiteG3022 raiment,G2440 thatG2443 thou mayest be clothed,G4016 andG2532 that theG3588 shameG152 of thyG4675 nakednessG1132 do notG3361 appear;G5319 andG2532 anointG1472 thineG4675 eyesG3788 with eyesalve,G2854 thatG2443 thou mayest see.G991</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span class="w3-text-red">As many asG3745 (G1437) IG1473 love,G5368 I rebukeG1651 andG2532 chasten:G3811 be zealousG2206 therefore,G3767 andG2532 repent.G3340</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">20</span> <span class="w3-text-red">Behold,G2400 I standG2476 atG1909 theG3588 door,G2374 andG2532 knock:G2925 ifG1437 any manG5100 hearG191 myG3450 voice,G5456 andG2532 openG455 theG3588 door,G2374 I will come inG1525 toG4314 him,G846 andG2532 will supG1172 withG3326 him,G846 andG2532 heG846 withG3326 me.G1700</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">21</span> <span class="w3-text-red">To himG846 that overcomethG3528 will I grantG1325 to sitG2523 withG3326 meG1700 inG1722 myG3450 throne,G2362 even asG5613 I alsoG2504 overcame,G3528 andG2532 am set downG2523 withG3326 myG3450 FatherG3962 inG1722 hisG848 throne.G2362</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">22</span> <span class="w3-text-red">He that hathG2192 an ear,G3775 let him hearG191 whatG5101 theG3588 SpiritG4151 saithG3004 unto theG3588 churches.G1577</span></p>
+
+
+        <div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+    
+        <p class="w3-xxxlarge ">Chapter 4</p><br>
+
+        <p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AfterG3326 thisG5023 I looked,G1492 and,G2532 behold,G2400 a doorG2374 was openedG455 inG1722 heaven:G3772 andG2532 theG3588 firstG4413 voiceG5456 whichG3739 I heardG191 was as it wereG5613 of a trumpetG4536 talkingG2980 withG3326 me;G1700 which said,G3004 Come upG305 hither,G5602 andG2532 I will shewG1166 theeG4671 things whichG3739 mustG1163 beG1096 hereafter.G3326 G5023</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 immediatelyG2112 I wasG1096 inG1722 the spirit:G4151 and,G2532 behold,G2400 a throneG2362 was setG2749 inG1722 heaven,G3772 andG2532 one satG2521 onG1909 theG3588 throne.G2362</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 he that satG2521 wasG2258 to look uponG3706 likeG3664 a jasperG2393 andG2532 a sardineG4555 stone:G3037 andG2532 there was a rainbowG2463 round aboutG2943 theG3588 throne,G2362 in sightG3706 like untoG3664 an emerald.G4664</span></p>   
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 round aboutG2943 theG3588 throneG2362 were four and twentyG5064 G2532 G1501 seats:G2362 andG2532 uponG1909 theG3588 seatsG2362 I sawG1492 four and twentyG5064 G2532 G1501 eldersG4245 sitting,G2521 clothedG4016 inG1722 whiteG3022 raiment;G2440 andG2532 they hadG2192 onG1909 theirG848 headsG2776 crownsG4735 of gold.G5552</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 outG1537 of theG3588 throneG2362 proceededG1607 lightningsG796 andG2532 thunderingsG1027 andG2532 voices:G5456 andG2532 there were sevenG2033 lampsG2985 of fireG4442 burningG2545 beforeG1799 theG3588 throne,G2362 whichG3739 areG1526 theG3588 sevenG2033 SpiritsG4151 of God.G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 beforeG1799 theG3588 throneG2362 there was a seaG2281 of glassG5193 like untoG3664 crystal:G2930 andG2532 inG1722 the midstG3319 of theG3588 throne,G2362 andG2532 round aboutG2945 theG3588 throne,G2362 were fourG5064 beastsG2226 fullG1073 of eyesG3788 beforeG1715 andG2532 behind.G3693</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 theG3588 firstG4413 beastG2226 was likeG3664 a lion,G3023 andG2532 theG3588 secondG1208 beastG2226 likeG3664 a calf,G3448 andG2532 theG3588 thirdG5154 beastG2226 hadG2192 a faceG4383 asG5613 a man,G444 andG2532 theG3588 fourthG5067 beastG2226 was likeG3664 a flyingG4072 eagle.G105</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 the fourG5064 beastsG2226 hadG2192 each of themG303 G1520 G2596 G1438 sixG1803 wingsG4420 aboutG2943 him; andG2532 they were fullG1073 of eyesG3788 within:G2081 andG2532 they restG2192 G372 notG3756 dayG2250 andG2532 night,G3571 saying,G3004 Holy,G40 holy,G40 holy,G40 LordG2962 GodG2316 Almighty,G3841 which was, and is, and is to come.G3801</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 whenG3752 those beastsG2226 giveG1325 gloryG1391 andG2532 honourG5092 andG2532 thanksG2169 to him that satG2521 onG1909 theG3588 throne,G2362 who livethG2198 for ever and ever,G1519 G165 G165</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>TheG3588 four and twentyG5064 G2532 G1501 eldersG4245 fall downG4098 beforeG1799 him that satG2521 onG1909 theG3588 throne,G2362 andG2532 worshipG4352 him that livethG2198 for ever and ever,G1519 G165 G165 andG2532 castG906 theirG848 crownsG4735 beforeG1799 theG3588 throne,G2362 saying,G3004</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>Thou artG1488 worthy,G514 O Lord,G2962 to receiveG2983 gloryG1391 andG2532 honourG5092 andG2532 power:G1411 forG3754 thouG4771 hast createdG2936 all things,G3956 andG2532 forG1223 thyG4675 pleasureG2307 they areG1526 andG2532 were created.G2936</span></p>
+
+
+        <div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+    
+        <p class="w3-xxxlarge ">Chapter 5</p><br>
+
+        <p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 I sawG1492 inG1909 theG3588 right handG1188 of him that satG2521 onG1909 theG3588 throneG2362 a bookG975 writtenG1125 withinG2081 andG2532 on the backside,G3693 sealedG2696 with sevenG2033 seals.G4973</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 I sawG1492 a strongG2478 angelG32 proclaimingG2784 with a loudG3173 voice,G5456 WhoG5101 isG2076 worthyG514 to openG455 theG3588 book,G975 andG2532 to looseG3089 theG3588 sealsG4973 thereof?G848</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 no manG3762 inG1722 heaven,G3772 norG3761 inG1909 earth,G1093 neitherG3761 underG5270 theG3588 earth,G1093 was ableG1410 to openG455 theG3588 book,G975 neitherG3761 to lookG991 thereon.G846</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 IG1473 weptG2799 much,G4183 becauseG3754 no manG3762 was foundG2147 worthyG514 to openG455 andG2532 to readG314 theG3588 book,G975 neitherG3777 to lookG991 thereon.G846</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 oneG1520 ofG1537 theG3588 eldersG4245 saithG3004 unto me,G3427 WeepG2799 not:G3361 behold,G2400 theG3588 LionG3023 (G5607) ofG1537 theG3588 tribeG5443 of Juda,G2455 theG3588 RootG4491 of David,G1138 hath prevailedG3528 to openG455 theG3588 book,G975 andG2532 to looseG3089 theG3588 sevenG2033 sealsG4973 thereof.G848</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 I beheld,G1492 and,G2532 lo,G2400 inG1722 the midstG3319 of theG3588 throneG2362 andG2532 of theG3588 fourG5064 beasts,G2226 andG2532 inG1722 the midstG3319 of theG3588 elders,G4245 stoodG2476 a LambG721 asG5613 it had been slain,G4969 havingG2192 sevenG2033 hornsG2768 andG2532 sevenG2033 eyes,G3788 whichG3739 areG1526 theG3588 sevenG2033 SpiritsG4151 of GodG2316 sent forthG649 intoG1519 allG3956 theG3588 earth.G1093</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 he cameG2064 andG2532 tookG2983 theG3588 bookG975 out ofG1537 theG3588 right handG1188 of him that satG2521 uponG1909 theG3588 throne.G2362</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 whenG3753 he had takenG2983 theG3588 book,G975 theG3588 fourG5064 beastsG2226 andG2532 four and twentyG1501 G5064 eldersG4245 fell downG4098 beforeG1799 theG3588 Lamb,G721 havingG2192 every one of themG1538 harps,G2788 andG2532 goldenG5552 vialsG5357 fullG1073 of odours,G2368 whichG3739 areG1526 theG3588 prayersG4335 of saints.G40</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 they sungG103 a newG2537 song,G5603 saying,G3004 Thou artG1488 worthyG514 to takeG2983 theG3588 book,G975 andG2532 to openG455 theG3588 sealsG4973 thereof:G848 forG3754 thou wast slain,G4969 andG2532 hast redeemedG59 usG2248 to GodG2316 byG1722 thyG4675 bloodG129 out ofG1537 everyG3956 kindred,G5443 andG2532 tongue,G1100 andG2532 people,G2992 andG2532 nation;G1484</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 hast madeG4160 usG2248 unto ourG2257 GodG2316 kingsG935 andG2532 priests:G2409 andG2532 we shall reignG936 onG1909 theG3588 earth.G1093</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 I beheld,G1492 andG2532 I heardG191 the voiceG5456 of manyG4183 angelsG32 round aboutG2943 theG3588 throneG2362 andG2532 theG3588 beastsG2226 andG2532 theG3588 elders:G4245 andG2532 theG3588 numberG706 of themG846 wasG2258 ten thousand times ten thousand,G3461 G3461 andG2532 thousands of thousands;G5505 G5505</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>SayingG3004 with a loudG3173 voice,G5456 WorthyG514 isG2076 theG3588 LambG721 that was slainG4969 to receiveG2983 power,G1411 andG2532 riches,G4149 andG2532 wisdom,G4678 andG2532 strength,G2479 andG2532 honour,G5092 andG2532 glory,G1391 andG2532 blessing.G2129</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 everyG3956 creatureG2938 whichG3739 isG2076 inG1722 heaven,G3772 andG2532 onG1722 theG3588 earth,G1093 andG2532 underG5270 theG3588 earth,G1093 andG2532 such asG3739 areG2076 inG1909 theG3588 sea,G2281 andG2532 allG3956 thatG3588 are inG1722 them,G846 heardG191 I saying,G3004 Blessing,G2129 andG2532 honour,G5092 andG2532 glory,G1391 andG2532 power,G2904 be unto him that sittethG2521 uponG1909 theG3588 throne,G2362 andG2532 unto theG3588 LambG721 for ever and ever.G1519 G165 G165</span></p>
+        <p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>AndG2532 theG3588 fourG5064 beastsG2226 said,G3004 Amen.G281 AndG2532 theG3588 four and twentyG1501 G5064 eldersG4245 fell downG4098 andG2532 worshippedG4352 him that livethG2198 for ever and ever.G1519</span></p>
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+    
+<p class="w3-xxxlarge ">Chapter 6</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 I sawG1492 whenG3753 theG3588 LambG721 openedG455 oneG3391 ofG1537 theG3588 seals,G4973 andG2532 I heard,G191 as it wereG5613 the noiseG5456 of thunder,G1027 oneG1520 ofG1537 theG3588 fourG5064 beastsG2226 saying,G3004 ComeG2064 andG2532 see.G991</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 I saw,G1492 andG2532 beholdG2400 a whiteG3022 horse:G2462 andG2532 he that satG2521 onG1909 himG846 hadG2192 a bow;G5115 andG2532 a crownG4735 was givenG1325 unto him:G846 andG2532 he went forthG1831 conquering,G3528 andG2532 toG2443 conquer.G3528</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 whenG3753 he had openedG455 theG3588 secondG1208 seal,G4973 I heardG191 theG3588 secondG1208 beastG2226 say,G3004 ComeG2064 andG2532 see.G991</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 there went outG1831 anotherG243 horseG2462 that was red:G4450 andG2532 power was givenG1325 to himG846 that satG2521 thereonG1909 G846 to takeG2983 peaceG1515 fromG575 theG3588 earth,G1093 andG2532 thatG2443 they should killG4969 one another:G240 andG2532 there was givenG1325 unto himG846 a greatG3173 sword.G3162</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 whenG3753 he had openedG455 theG3588 thirdG5154 seal,G4973 I heardG191 theG3588 thirdG5154 beastG2226 say,G3004 ComeG2064 andG2532 see.G991 AndG2532 I beheld,G1492 andG2532 loG2400 a blackG3189 horse;G2462 andG2532 he that satG2521 onG1909 himG846 hadG2192 a pair of balancesG2218 inG1722 hisG848 hand.G5495</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 I heardG191 a voiceG5456 inG1722 the midstG3319 of theG3588 fourG5064 beastsG2226 say,G3004 A measureG5518 of wheatG4621 for a penny,G1220 andG2532 threeG5140 measuresG5518 of barleyG2915 for a penny;G1220 andG2532 see thou hurtG91 notG3361 theG3588 oilG1637 andG2532 theG3588 wine.G3631</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 whenG3753 he had openedG455 theG3588 fourthG5067 seal,G4973 I heardG191 the voiceG5456 of theG3588 fourthG5067 beastG2226 say,G3004 ComeG2064 andG2532 see.G991</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 I looked,G1492 andG2532 beholdG2400 a paleG5515 horse:G2462 andG2532 hisG846 nameG3686 that satG2521 onG1883 himG846 was Death,G2288 andG2532 HellG86 followedG190 withG3326 him.G846 AndG2532 powerG1849 was givenG1325 unto themG846 overG1909 theG3588 fourth partG5067 of theG3588 earth,G1093 to killG615 withG1722 sword,G4501 andG2532 withG1722 hunger,G3042 andG2532 withG1722 death,G2288 andG2532 withG5259 theG3588 beastsG2342 of theG3588 earth.G1093</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 whenG3753 he had openedG455 theG3588 fifthG3991 seal,G4973 I sawG1492 underG5270 theG3588 altarG2379 theG3588 soulsG5590 of them that were slainG4969 forG1223 theG3588 wordG3056 of God,G2316 andG2532 forG1223 theG3588 testimonyG3141 whichG3739 they held:G2192</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 they criedG2896 with a loudG3173 voice,G5456 saying,G3004 How long,G2193 G4219 O Lord,G1203 holyG40 andG2532 true,G228 dost thou notG3756 judgeG2919 andG2532 avengeG1556 ourG2257 bloodG129 onG575 them that dwellG2730 onG1909 theG3588 earth?G1093</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 whiteG3022 robesG4749 were givenG1325 unto every one of them;G1538 andG2532 it was saidG4483 unto them,G846 thatG2443 they should restG373 yetG2089 for a littleG3398 season,G5550 untilG2193 G3757 theirG848 fellowservantsG4889 alsoG2532 andG2532 theirG848 brethren,G80 that shouldG3195 be killedG615 asG5613 they were,(G2532) G848 should be fulfilled.G4137</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>AndG2532 I beheldG1492 whenG3753 he had openedG455 theG3588 sixthG1623 seal,G4973 and,G2532 lo,G2400 there wasG1096 a greatG3173 earthquake;G4578 andG2532 theG3588 sunG2246 becameG1096 blackG3189 asG5613 sackclothG4526 of hair,G5155 andG2532 theG3588 moonG4582 becameG1096 asG5613 blood;G129</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 theG3588 starsG792 of heavenG3772 fellG4098 untoG1519 theG3588 earth,G1093 even asG5613 a fig treeG4808 castethG906 herG848 untimely figs,G3653 when she is shakenG4579 ofG5259 a mightyG3173 wind.G417</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>AndG2532 the heavenG3772 departedG673 asG5613 a scrollG975 when it is rolled together;G1507 andG2532 everyG3956 mountainG3735 andG2532 islandG3520 were movedG2795 out ofG1537 theirG848 places.G5117</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 theG3588 kingsG935 of theG3588 earth,G1093 andG2532 theG3588 great men,G3175 andG2532 theG3588 rich men,G4145 andG2532 theG3588 chief captains,G5506 andG2532 theG3588 mighty men,G1415 andG2532 everyG3956 bondman,G1401 andG2532 everyG3956 free man,G1658 hidG2928 themselvesG1438 inG1519 theG3588 densG4693 andG2532 inG1519 theG3588 rocksG4073 of theG3588 mountains;G3735</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 saidG3004 to theG3588 mountainsG3735 andG2532 rocks,G4073 FallG4098 onG1909 us,G2248 andG2532 hideG2928 usG2248 fromG575 the faceG4383 of him that sittethG2521 onG1909 theG3588 throne,G2362 andG2532 fromG575 theG3588 wrathG3709 of theG3588 Lamb:G721</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>ForG3754 theG3588 greatG3173 dayG2250 of hisG848 wrathG3709 is come;G2064 andG2532 whoG5101 shall be ableG1410 to stand?G2476</span></p>
+
+
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<p class="w3-xxxlarge ">Chapter 7</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 afterG3326 these thingsG5023 I sawG1492 fourG5064 angelsG32 standingG2476 onG1909 theG3588 fourG5064 cornersG1137 of theG3588 earth,G1093 holdingG2902 theG3588 fourG5064 windsG417 of theG3588 earth,G1093 thatG2443 the windG417 should notG3361 blowG4154 onG1909 theG3588 earth,G1093 norG3383 onG1909 theG3588 sea,G2281 norG3383 onG1909 anyG3956 tree.G1186</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 I sawG1492 anotherG243 angelG32 ascendingG305 fromG575 the east,G395 G2246 havingG2192 the sealG4973 of the livingG2198 God:G2316 andG2532 he criedG2896 with a loudG3173 voiceG5456 to theG3588 fourG5064 angels,G32 to whomG3739 it was givenG1325 to(G846) hurtG91 theG3588 earthG1093 andG2532 theG3588 sea,G2281</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>Saying,G3004 HurtG91 notG3361 theG3588 earth,G1093 neitherG3383 theG3588 sea,G2281 norG3383 theG3588 trees,G1186 tillG891 G3757 we have sealedG4972 theG3588 servantsG1401 of ourG2257 GodG2316 inG1909 theirG848 foreheads.G3359</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 I heardG191 theG3588 numberG706 of them which were sealed:G4972 and there were sealedG4972 an hundred and forty and four thousandG1540 G5062 G5064 G5505 ofG1537 allG3956 the tribesG5443 of the childrenG5207 of Israel.G2474</span></p>   
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>OfG1537 the tribeG5443 of JudaG2455 were sealedG4972 twelveG1427 thousand.G5505 OfG1537 the tribeG5443 of ReubenG4502 were sealedG4972 twelveG1427 thousand.G5505 OfG1537 the tribeG5443 of GadG1045 were sealedG4972 twelveG1427 thousand.G5505</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>OfG1537 the tribeG5443 of AserG768 were sealedG4972 twelveG1427 thousand.G5505 OfG1537 the tribeG5443 of NepthalimG3508 were sealedG4972 twelveG1427 thousand.G5505 OfG1537 the tribeG5443 of ManassesG3128 were sealedG4972 twelveG1427 thousand.G5505</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>OfG1537 the tribeG5443 of SimeonG4826 were sealedG4972 twelveG1427 thousand.G5505 OfG1537 the tribeG5443 of LeviG3017 were sealedG4972 twelveG1427 thousand.G5505 OfG1537 the tribeG5443 of IssacharG2466 were sealedG4972 twelveG1427 thousand.G5505</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>OfG1537 the tribeG5443 of ZabulonG2194 were sealedG4972 twelveG1427 thousand.G5505 OfG1537 the tribeG5443 of JosephG2501 were sealedG4972 twelveG1427 thousand.G5505 OfG1537 the tribeG5443 of BenjaminG958 were sealedG4972 twelveG1427 thousand.G5505</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AfterG3326 thisG5023 I beheld,G1492 and,G2532 lo,G2400 a greatG4183 multitude,G3793 whichG3739 no manG3762 couldG1410 number,G705 (G846) ofG1537 allG3956 nations,G1484 andG2532 kindreds,G5443 andG2532 people,G2992 andG2532 tongues,G1100 stoodG2476 beforeG1799 theG3588 throne,G2362 andG2532 beforeG1799 theG3588 Lamb,G721 clothedG4016 with whiteG3022 robes,G4749 andG2532 palmsG5404 inG1722 theirG848 hands;G5495</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 criedG2896 with a loudG3173 voice,G5456 saying,G3004 SalvationG4991 to ourG2257 GodG2316 which sittethG2521 uponG1909 theG3588 throne,G2362 andG2532 unto theG3588 Lamb.G721</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 allG3956 theG3588 angelsG32 stoodG2476 round aboutG2945 theG3588 throne,G2362 andG2532 about theG3588 eldersG4245 andG2532 theG3588 fourG5064 beasts,G2226 andG2532 fellG4098 beforeG1799 theG3588 throneG2362 onG1909 theirG848 faces,G4383 andG2532 worshippedG4352 God,G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>Saying,G3004 Amen:G281 Blessing,G2129 andG2532 glory,G1391 andG2532 wisdom,G4678 andG2532 thanksgiving,G2169 andG2532 honour,G5092 andG2532 power,G1411 andG2532 might,G2479 be unto ourG2257 GodG2316 for ever and ever.G1519 G165 G165 Amen.G281</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 oneG1520 ofG1537 theG3588 eldersG4245 answered,G611 sayingG3004 unto me,G3427 WhatG5101 areG1526 theseG3778 which are arrayedG4016 in whiteG3022 robes?G4749 andG2532 whenceG4159 cameG2064 they?</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>AndG2532 I saidG2046 unto him,G846 Sir,G2962 thouG4771 knowest.G1492 AndG2532 he saidG2036 to me,G3427 TheseG3778 areG1526 they which cameG2064 out ofG1537 greatG3173 tribulation,G2347 andG2532 have washedG4150 theirG848 robes,G4749 andG2532 made them whiteG3021 G848 inG1722 theG3588 bloodG129 of theG3588 Lamb.G721</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>ThereforeG1223 G5124 areG1526 they beforeG1799 theG3588 throneG2362 of God,G2316 andG2532 serveG3000 himG846 dayG2250 andG2532 nightG3571 inG1722 hisG848 temple:G3485 andG2532 he that sittethG2521 onG1909 theG3588 throneG2362 shall dwellG4637 amongG1909 them.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>They shall hungerG3983 noG3756 more,G2089 neitherG3761 thirstG1372 any more;G2089 neitherG3761 G3361 shall theG3588 sunG2246 lightG4098 onG1909 them,G846 norG3761 anyG3956 heat.G2738</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>ForG3754 theG3588 LambG721 whichG3588 is inG303 the midstG3319 of theG3588 throneG2362 shall feedG4165 them,G846 andG2532 shall leadG3594 themG846 untoG1909 livingG2198 fountainsG4077 of waters:G5204 andG2532 GodG2316 shall wipe awayG1813 allG3956 tearsG1144 fromG575 theirG848 eyes.G3788</span></p>
+
+
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<p class="w3-xxxlarge ">Chapter 8</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 whenG3753 he had openedG455 theG3588 seventhG1442 seal,G4973 there wasG1096 silenceG4602 inG1722 heavenG3772 aboutG5613 the space of half an hour.G2256</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 I sawG1492 theG3588 sevenG2033 angelsG32 whichG3739 stoodG2476 beforeG1799 God;G2316 andG2532 to themG846 were givenG1325 sevenG2033 trumpets.G4536</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 anotherG243 angelG32 cameG2064 andG2532 stoodG2476 atG1909 theG3588 altar,G2379 havingG2192 a goldenG5552 censer;G3031 andG2532 there was givenG1325 unto himG846 muchG4183 incense,G2368 thatG2443 he should offerG1325 it with theG3588 prayersG4335 of allG3956 saintsG40 uponG1909 theG3588 goldenG5552 altarG2379 whichG3588 was beforeG1799 theG3588 throne.G2362</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 theG3588 smokeG2586 of theG3588 incense,G2368 which came with theG3588 prayersG4335 of theG3588 saints,G40 ascended upG305 beforeG1799 GodG2316 out ofG1537 theG3588 angel'sG32 hand.G5495</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 theG3588 angelG32 tookG2983 theG3588 censer,G3031 andG2532 filledG1072 itG846 withG1537 fireG4442 of theG3588 altar,G2379 andG2532 castG906 it intoG1519 theG3588 earth:G1093 andG2532 there wereG1096 voices,G5456 andG2532 thunderings,G1027 andG2532 lightnings,G796 andG2532 an earthquake.G4578</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 theG3588 sevenG2033 angelsG32 which hadG2192 theG3588 sevenG2033 trumpetsG4536 preparedG2090 themselvesG1438 toG2443 sound.G4537</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>(G2532) TheG3588 firstG4413 angelG32 sounded,G4537 andG2532 there followedG1096 hailG5464 andG2532 fireG4442 mingledG3396 with blood,G129 andG2532 they were castG906 uponG1519 theG3588 earth:G1093 andG2532 theG3588 third partG5154 of treesG1186 was burnt up,G2618 andG2532 allG3956 greenG5515 grassG5528 was burnt up.G2618</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 theG3588 secondG1208 angelG32 sounded,G4537 andG2532 as it wereG5613 a greatG3173 mountainG3735 burningG2545 with fireG4442 was castG906 intoG1519 theG3588 sea:G2281 andG2532 theG3588 third partG5154 of theG3588 seaG2281 becameG1096 blood;G129</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 theG3588 third partG5154 of theG3588 creaturesG2938 whichG3588 were inG1722 theG3588 sea,G2281 andG2532 hadG2192 life,G5590 died;G599 andG2532 theG3588 third partG5154 of theG3588 shipsG4143 were destroyed.G1311</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 theG3588 thirdG5154 angelG32 sounded,G4537 andG2532 there fellG4098 a greatG3173 starG792 fromG1537 heaven,G3772 burningG2545 as it wereG5613 a lamp,G2985 andG2532 it fellG4098 uponG1909 theG3588 third partG5154 of theG3588 rivers,G4215 andG2532 uponG1909 theG3588 fountainsG4077 of waters;G5204</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 theG3588 nameG3686 of theG3588 starG792 is calledG3004 Wormwood:G894 andG2532 theG3588 third partG5154 of theG3588 watersG5204 becameG1096 wormwood;(G1519) G894 andG2532 manyG4183 menG444 diedG599 ofG1537 theG3588 waters,G5204 becauseG3754 they were made bitter.G4087</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>AndG2532 theG3588 fourthG5067 angelG32 sounded,G4537 andG2532 theG3588 third partG5154 of theG3588 sunG2246 was smitten,G4141 andG2532 theG3588 third partG5154 of theG3588 moon,G4582 andG2532 theG3588 third partG5154 of theG3588 stars;G792 so asG2443 theG3588 third partG5154 of themG846 was darkened,G4654 andG2532 theG3588 dayG2250 shoneG5316 notG3361 for a third partG5154 of it,G848 andG2532 theG3588 nightG3571 likewise.G3668</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 I beheld,G1492 andG2532 heardG191 anG1520 angelG32 flyingG4072 throughG1722 the midst of heaven,G3321 sayingG3004 with a loudG3173 voice,G5456 Woe,G3759 woe,G3759 woe,G3759 to theG3588 inhabitersG2730 ofG1909 theG3588 earthG1093 by reason ofG1537 theG3588 otherG3062 voicesG5456 of theG3588 trumpetG4536 of theG3588 threeG5140 angels,G32 which are yetG3195 to sound!G4537</span></p>
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<p class="w3-xxxlarge ">Chapter 9</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 theG3588 fifthG3991 angelG32 sounded,G4537 andG2532 I sawG1492 a starG792 fallG4098 fromG1537 heavenG3772 untoG1519 theG3588 earth:G1093 andG2532 to himG846 was givenG1325 theG3588 keyG2807 of theG3588 bottomlessG12 pit.G5421</span></p><p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 he openedG455 theG3588 bottomlessG12 pit;G5421 andG2532 there aroseG305 a smokeG2586 out ofG1537 theG3588 pit,G5421 asG5613 the smokeG2586 of a greatG3173 furnace;G2575 andG2532 theG3588 sunG2246 andG2532 theG3588 airG109 were darkenedG4654 by reason ofG1537 theG3588 smokeG2586 of theG3588 pit.G5421</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 there cameG1831 out ofG1537 theG3588 smokeG2586 locustsG200 uponG1519 theG3588 earth:G1093 andG2532 unto themG846 was givenG1325 power,G1849 asG5613 theG3588 scorpionsG4651 of theG3588 earthG1093 haveG2192 power.G1849</span></p>        
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 it was commandedG4483 themG846 thatG2443 they should notG3361 hurtG91 theG3588 grassG5528 of theG3588 earth,G1093 neitherG3761 anyG3956 green thing,G5515 neitherG3761 anyG3956 tree;G1186 butG1508 onlyG3441 those menG444 whichG3748 haveG2192 notG3756 theG3588 sealG4973 of GodG2316 inG1909 theirG848 foreheads.G3359</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 to themG846 it was givenG1325 thatG2443 they should notG3361 killG615 them,G846 butG235 thatG2443 they should be tormentedG928 fiveG4002 months:G3376 andG2532 theirG848 tormentG929 was as the tormentG929 of a scorpion,G4651 whenG3752 he strikethG3817 a man.G444</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 inG1722 thoseG1565 daysG2250 shall menG444 seekG2212 death,G2288 andG2532 shall notG3756 findG2147 it;G846 andG2532 shall desireG1937 to die,G599 andG2532 deathG2288 shall fleeG5343 fromG575 them.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 theG3588 shapesG3667 of theG3588 locustsG200 were like untoG3664 horsesG2462 preparedG2090 untoG1519 battle;G4171 andG2532 onG1909 theirG848 headsG2776 were as it wereG5613 crownsG4735 likeG3664 gold,G5557 andG2532 theirG848 facesG4383 were asG5613 the facesG4383 of men.G444</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 they hadG2192 hairG2359 asG5613 the hairG2359 of women,G1135 andG2532 theirG848 teethG3599 wereG2258 asG5613 the teeth of lions.G3023</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 they hadG2192 breastplates,G2382 as it wereG5613 breastplatesG2382 of iron;G4603 andG2532 theG3588 soundG5456 of theirG848 wingsG4420 was asG5613 the soundG5456 of chariotsG716 of manyG4183 horsesG2462 runningG5143 toG1519 battle.G4171</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 they hadG2192 tailsG3769 like untoG3664 scorpions,G4651 andG2532 there wereG2258 stingsG2759 inG1722 theirG848 tails:G3769 andG2532 theirG848 powerG1849 was to hurtG91 menG444 fiveG4002 months.G3376</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 they hadG2192 a kingG935 overG1909 them,G846 which is theG3588 angelG32 of theG3588 bottomless pit,G12 whoseG846 nameG3686 in the Hebrew tongueG1447 is Abaddon,G3 butG2532 inG1722 theG3588 Greek tongueG1673 hathG2192 his nameG3686 Apollyon.G623</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>OneG3391 woeG3759 is past;G565 and, behold,G2400 there comeG2064 twoG1417 woesG3759 moreG2089 hereafter.G3326 G5023</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 theG3588 sixthG1623 angelG32 sounded,G4537 andG2532 I heardG191 aG3391 voiceG5456 fromG1537 theG3588 fourG5064 hornsG2768 of theG3588 goldenG5552 altarG2379 whichG3588 is beforeG1799 God,G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>SayingG3004 to theG3588 sixthG1623 angelG32 whichG3739 hadG2192 theG3588 trumpet,G4536 LooseG3089 theG3588 fourG5064 angelsG32 which are boundG1210 inG1909 theG3588 greatG3173 riverG4215 Euphrates.G2166</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 theG3588 fourG5064 angelsG32 were loosed,G3089 which were preparedG2090 forG1519 an hour,G5610 andG2532 a day,G2250 andG2532 a month,G3376 andG2532 a year,G1763 for toG2443 slayG615 theG3588 third partG5154 of men.G444</span></p>      
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 theG3588 numberG706 of the armyG4753 of theG3588 horsemenG2461 were two hundred thousand thousand:G1417 G3461 G3461 andG2532 I heardG191 theG3588 numberG706 of them.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>AndG2532 thusG3779 I sawG1492 theG3588 horsesG2462 inG1722 theG3588 vision,G3706 andG2532 them that satG2521 onG1909 them,G846 havingG2192 breastplatesG2382 of fire,G4447 andG2532 of jacinth,G5191 andG2532 brimstone:G2306 andG2532 theG3588 headsG2776 of theG3588 horsesG2462 were asG5613 the headsG2776 of lions;G3023 andG2532 out ofG1537 theirG848 mouthsG4750 issuedG1607 fireG4442 andG2532 smokeG2586 andG2532 brimstone.G2303</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span>ByG5259 theseG5130 threeG5140 was theG3588 third partG5154 of menG444 killed,G615 byG1537 theG3588 fire,G4442 andG2532 byG1537 theG3588 smoke,G2586 andG2532 byG1537 theG3588 brimstone,G2303 which issuedG1607 out ofG1537 theirG848 mouths.G4750</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span>ForG1063 theirG848 powerG1849 isG1526 inG1722 theirG848 mouth,G4750 andG2532 inG1722 theirG848 tails:G3769 forG1063 theirG848 tailsG3769 were like untoG3664 serpents,G3789 and hadG2192 heads,G2776 andG2532 withG1722 themG846 they do hurt.G91</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">20</span> <span>AndG2532 theG3588 restG3062 of theG3588 menG444 whichG3739 were notG3756 killedG615 byG1722 theseG5025 plaguesG4127 yet repented notG3777 G3340 ofG1537 theG3588 worksG2041 of theirG848 hands,G5495 thatG2443 they should notG3361 worshipG4352 devils,G1140 andG2532 idolsG1497 of gold,G5552 andG2532 silver,G693 andG2532 brass,G5470 andG2532 stone,G3035 andG2532 of wood:G3585 whichG3739 neitherG3777 canG1410 see,G991 norG3777 hear,G191 norG3777 walk:G4043</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">21</span> <span>NeitherG2532 G3756 repentedG3340 they ofG1537 theirG848 murders,G5408 norG3777 ofG1537 theirG848 sorceries,G5331 norG3777 ofG1537 theirG848 fornication,G4202 norG3777 ofG1537 theirG848 thefts.G2809</span></p>
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<p class="w3-xxxlarge ">Chapter 10</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 I sawG1492 anotherG243 mightyG2478 angelG32 come downG2597 fromG1537 heaven,G3772 clothed withG4016 a cloud:G3507 andG2532 a rainbowG2463 was uponG1909 his head,G2776 andG2532 hisG848 faceG4383 was as it wereG5613 theG3588 sun,G2246 andG2532 hisG848 feetG4228 asG5613 pillarsG4769 of fire:G4442</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 he hadG2192 inG1722 hisG848 handG5495 a little bookG974 open:G455 andG2532 he setG5087 hisG848 rightG1188 footG4228 uponG1909 theG3588 sea,G2281 andG1161 his leftG2176 foot onG1909 theG3588 earth,G1093</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 criedG2896 with a loudG3173 voice,G5456 asG5618 when a lionG3023 roareth:G3455 andG2532 whenG3753 he had cried,G2896 sevenG2033 thundersG1027 utteredG2980 theirG1438 voices.G5456</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 whenG3753 theG3588 sevenG2033 thundersG1027 had utteredG2980 theirG1438 voices,G5456 I was aboutG3195 to write:G1125 andG2532 I heardG191 a voiceG5456 fromG1537 heavenG3772 sayingG3004 unto me,G3427 Seal upG4972 those things whichG3739 theG3588 sevenG2033 thundersG1027 uttered,G2980 andG2532 writeG1125 themG5023 not.G3361</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 theG3588 angelG32 whichG3739 I sawG1492 standG2476 uponG1909 theG3588 seaG2281 andG2532 uponG1909 theG3588 earthG1093 lifted upG142 hisG848 handG5495 toG1519 heaven,G3772</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 swareG3660 byG1722 him that livethG2198 for ever and ever,G1519 G165 G165 whoG3739 createdG2936 heaven,G3772 andG2532 the thingsG3588 that thereinG1722 G846 are, andG2532 theG3588 earth,G1093 andG2532 the thingsG3588 that thereinG1722 G846 are, andG2532 theG3588 sea,G2281 andG2532 the thingsG3588 which are therein,G1722 G846 thatG3754 there should beG2071 timeG5550 noG3756 longer:G2089</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>ButG235 inG1722 theG3588 daysG2250 of theG3588 voiceG5456 of theG3588 seventhG1442 angel,G32 whenG3752 he shall beginG3195 to sound,G4537 theG3588 mysteryG3466 of GodG2316 should be finished,G5055 asG5613 he hath declaredG2097 to hisG1438 servantsG1401 theG3588 prophets.G4396</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 theG3588 voiceG5456 whichG3739 I heardG191 fromG1537 heavenG3772 spakeG2980 untoG3326 meG1700 again,G3825 andG2532 said,G3004 GoG5217 and takeG2983 theG3588 little bookG974 which is openG455 inG1722 theG3588 handG5495 of the angelG32 which standethG2476 uponG1909 theG3588 seaG2281 andG2532 uponG1909 theG3588 earth.G1093</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 I wentG565 untoG4314 theG3588 angel,G32 and saidG3004 unto him,G846 GiveG1325 meG3427 theG3588 little book.G974 AndG2532 he saidG3004 unto me,G3427 TakeG2983 it, andG2532 eat it up;G2719 G846 andG2532 it shall make thy belly bitter,G4087 G4675 G2836 butG235 it shall beG2071 inG1722 thyG4675 mouthG4750 sweetG1099 asG5613 honey.G3192</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 I tookG2983 theG3588 little bookG974 out ofG1537 theG3588 angel'sG32 hand,G5495 andG2532 ate it up;G2719 G846 andG2532 it wasG2258 inG1722 myG3450 mouthG4750 sweetG1099 asG5613 honey:G3192 andG2532 as soon asG3753 I had eatenG5315 it,G846 myG3450 bellyG2836 was bitter.G4087</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 he saidG3004 unto me,G3427 ThouG4571 mustG1163 prophesyG4395 againG3825 beforeG1909 manyG4183 peoples,G2992 andG2532 nations,G1484 andG2532 tongues,G1100 andG2532 kings.G935</span></p>
+
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<p class="w3-xxxlarge ">Chapter 11</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 there was givenG1325 meG3427 a reedG2563 like untoG3664 a rod:G4464 andG2532 theG3588 angelG32 stood,G2476 saying,G3004 Rise,G1453 andG2532 measureG3354 theG3588 templeG3485 of God,G2316 andG2532 theG3588 altar,G2379 andG2532 them that worshipG4352 therein.G1722 G846</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>ButG2532 theG3588 courtG833 which is withoutG1855 theG3588 templeG3485 leaveG1544 out,G1854 andG2532 measureG3354 itG846 not;G3361 forG3754 it is givenG1325 unto theG3588 Gentiles:G1484 andG2532 theG3588 holyG40 cityG4172 shall they tread under footG3961 forty and twoG5062 G1417 months.G3376</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 I will giveG1325 power unto myG3450 twoG1417 witnesses,G3144 andG2532 they shall prophesyG4395 a thousand two hundred and threescoreG5507 G1250 G1835 days,G2250 clothedG4016 in sackcloth.G4526</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>TheseG3778 areG1526 theG3588 twoG1417 olive trees,G1636 andG2532 theG3588 twoG1417 candlesticksG3087 standingG2476 beforeG1799 theG3588 GodG2316 of theG3588 earth.G1093</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 if any manG1536 willG2309 hurtG91 them,G846 fireG4442 proceedethG1607 out ofG1537 theirG848 mouth,G4750 andG2532 devourethG2719 theirG848 enemies:G2190 andG2532 if any manG1536 willG2309 hurtG91 them,G846 heG846 mustG1163 in this mannerG3779 be killed.G615</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>TheseG3778 haveG2192 powerG1849 to shutG2808 heaven,G3772 thatG2443 it rain notG1026 G3361 G5205 inG1722 the daysG2250 of theirG848 prophecy:G4394 andG2532 haveG2192 powerG1849 overG1909 watersG5204 to turnG4762 themG846 toG1519 blood,G129 andG2532 to smiteG3960 theG3588 earthG1093 with allG3956 plagues,G4127 as often asG3740 they will.G2309 G1437</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 whenG3752 they shall have finishedG5055 theirG848 testimony,G3141 theG3588 beastG2342 that ascendethG305 out ofG1537 theG3588 bottomless pitG12 shall makeG4160 warG4171 againstG3326 them,G846 andG2532 shall overcomeG3528 them,G846 andG2532 killG615 them.G846</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 theirG848 dead bodiesG4430 shall lie inG1909 theG3588 streetG4113 of theG3588 greatG3173 city,G4172 whichG3748 spirituallyG4153 is calledG2564 SodomG4670 andG2532 Egypt,G125 whereG3699 alsoG2532 ourG2257 LordG2962 was crucified.G4717</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 they ofG1537 theG3588 peopleG2992 andG2532 kindredsG5443 andG2532 tonguesG1100 andG2532 nationsG1484 shall seeG991 theirG848 dead bodiesG4430 threeG5140 daysG2250 andG2532 an half,G2255 andG2532 shall notG3756 sufferG863 theirG848 dead bodiesG4430 to be putG5087 inG1519 graves.G3418</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 they that dwellG2730 uponG1909 theG3588 earthG1093 shall rejoiceG5463 overG1909 them,G846 andG2532 make merry,G2165 andG2532 shall sendG3992 giftsG1435 one to another;G240 becauseG3754 theseG3778 twoG1417 prophetsG4396 tormentedG928 them that dweltG2730 onG1909 theG3588 earth.G1093</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 afterG3326 threeG5140 daysG2250 andG2532 an halfG2255 the SpiritG4151 of lifeG2222 fromG1537 GodG2316 enteredG1525 intoG1909 them,G846 andG2532 they stoodG2476 uponG1909 theirG848 feet;G4228 andG2532 greatG3173 fearG5401 fellG4098 uponG1909 them which sawG2334 them.G846</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>AndG2532 they heardG191 a greatG3173 voiceG5456 fromG1537 heavenG3772 sayingG3004 unto them,G846 Come upG305 hither.G5602 AndG2532 they ascended upG305 toG1519 heavenG3772 inG1722 a cloud;G3507 andG2532 theirG848 enemiesG2190 beheldG2334 them.G846</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 the sameG1565 hourG5610 wasG1096 there a greatG3173 earthquake,G4578 andG2532 theG3588 tenth partG1182 of theG3588 cityG4172 fell,G4098 andG2532 inG1722 theG3588 earthquakeG4578 were slainG615 of(G3686) menG444 sevenG2033 thousand:G5505 andG2532 theG3588 remnantG3062 wereG1096 affrighted,G1719 andG2532 gaveG1325 gloryG1391 to theG3588 GodG2316 of heaven.G3772</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>TheG3588 secondG1208 woe(G3759) is past;G565 and, behold,G2400 theG3588 thirdG5154 woe(G3759) comethG2064 quickly.G5035</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 theG3588 seventhG1442 angelG32 sounded;G4537 andG2532 there wereG1096 greatG3173 voicesG5456 inG1722 heaven,G3772 saying,G3004 TheG3588 kingdomsG932 of this worldG2889 are becomeG1096 the kingdoms of ourG2257 Lord,G2962 andG2532 of hisG848 Christ;G5547 andG2532 he shall reignG936 for ever and ever.G1519 G165 G165</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 theG3588 four and twentyG5064 G2532 G1501 elders,G4245 which satG2521 beforeG1799 GodG2316 onG1909 theirG848 seats,G2362 fellG4098 uponG1909 theirG848 faces,G4383 andG2532 worshippedG4352 God,G2316</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>Saying,G3004 We give thee thanks,G2168 G4671 O LordG2962 GodG2316 Almighty,G3841 which art, and wast, and art to come;G3801 becauseG3754 thou hast takenG2983 to thee thyG4675 greatG3173 power,G1411 andG2532 hast reigned.G936</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span>AndG2532 theG3588 nationsG1484 were angry,G3710 andG2532 thyG4675 wrathG3709 is come,G2064 andG2532 theG3588 timeG2540 of theG3588 dead,G3498 that they should be judged,G2919 andG2532 that thou shouldest giveG1325 rewardG3408 unto thyG4675 servantsG1401 theG3588 prophets,G4396 andG2532 to theG3588 saints,G40 andG2532 them that fearG5399 thyG4675 name,G3686 smallG3398 andG2532 great;G3173 andG2532 shouldest destroyG1311 them which destroyG1311 theG3588 earth.G1093</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span>AndG2532 theG3588 templeG3485 of GodG2316 was openedG455 inG1722 heaven,G3772 andG2532 there was seenG3700 inG1722 hisG848 templeG3485 theG3588 arkG2787 of hisG848 testament:G1242 andG2532 there wereG1096 lightnings,G796 andG2532 voices,G5456 andG2532 thunderings,G1027 andG2532 an earthquake,G4578 andG2532 greatG3173 hail.G5464</span></p>
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<p class="w3-xxxlarge ">Chapter 12</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 there appearedG3700 a greatG3173 wonderG4592 inG1722 heaven;G3772 a womanG1135 clothed withG4016 theG3588 sun,G2246 andG2532 theG3588 moonG4582 underG5270 herG848 feet,G4228 andG2532 uponG1909 herG848 headG2776 a crownG4735 of twelveG1427 stars:G792</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 she being with childG2192 G1722 G1064 cried,G2896 travailing in birth,G5605 andG2532 painedG928 to be delivered.G5088</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 there appearedG3700 anotherG243 wonderG4592 inG1722 heaven;G3772 andG2532 beholdG2400 a greatG3173 redG4450 dragon,G1404 havingG2192 sevenG2033 headsG2776 andG2532 tenG1176 horns,G2768 andG2532 sevenG2033 crownsG1238 uponG1909 hisG848 heads.G2776</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 hisG848 tailG3769 drewG4951 theG3588 third partG5154 of theG3588 starsG792 of heaven,G3772 andG2532 did castG906 themG846 toG1519 theG3588 earth:G1093 andG2532 theG3588 dragonG1404 stoodG2476 beforeG1799 theG3588 womanG1135 which was readyG3195 to be delivered,G5088 for toG2443 devourG2719 herG848 childG5043 as soon asG3752 it was born.G5088</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 she brought forthG5088 a manG730 child,G5207 whoG3739 wasG3195 to ruleG4165 allG3956 nationsG1484 withG1722 a rodG4464 of iron:G4603 andG2532 herG848 childG5043 was caught upG726 untoG4314 God,G2316 andG2532 to hisG848 throne.G2362</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 theG3588 womanG1135 fledG5343 intoG1519 theG3588 wilderness,G2048 whereG3699 she hathG2192 a placeG5117 preparedG2090 ofG575 God,G2316 thatG2443 they should feedG5142 herG846 thereG1563 a thousand two hundred and threescoreG5507 G1250 G1835 days.G2250</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 there wasG1096 warG4171 inG1722 heaven:G3772 MichaelG3413 andG2532 hisG848 angelsG32 foughtG4170 againstG2596 theG3588 dragon;G1404 andG2532 theG3588 dragonG1404 foughtG4170 andG2532 hisG848 angels,G32</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 prevailedG2480 not;G3756 neitherG3777 was theirG848 placeG5117 foundG2147 any moreG2089 inG1722 heaven.G3772</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 theG3588 greatG3173 dragonG1404 was cast out,G906 that oldG744 serpent,G3789 calledG2564 the Devil,G1228 andG2532 Satan,G4567 which deceivethG4105 theG3588 wholeG3650 world:G3625 he was cast outG906 intoG1519 theG3588 earth,G1093 andG2532 hisG848 angelsG32 were cast outG906 withG3326 him.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 I heardG191 a loudG3173 voiceG5456 sayingG3004 inG1722 heaven,G3772 NowG737 is comeG1096 salvation,G4991 andG2532 strength,G1411 andG2532 theG3588 kingdomG932 of ourG2257 God,G2316 andG2532 theG3588 powerG1849 of hisG848 Christ:G5547 forG3754 theG3588 accuserG2725 of ourG2257 brethrenG80 is cast down,G2598 which accusedG2723 themG846 beforeG1799 ourG2257 GodG2316 dayG2250 andG2532 night.G3571</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 theyG846 overcameG3528 himG846 byG1223 theG3588 bloodG129 of theG3588 Lamb,G721 andG2532 byG1223 theG3588 wordG3056 of theirG848 testimony;G3141 andG2532 they lovedG25 notG3756 theirG848 livesG5590 untoG891 the death.G2288</span></p>  
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>ThereforeG1223 G5124 rejoice,G2165 ye heavens,G3772 andG2532 ye that dwellG4637 inG1722 them.G846 WoeG3759 to theG3588 inhabitersG2730 of theG3588 earthG1093 andG2532 of theG3588 sea!G2281 forG3754 theG3588 devilG1228 is come downG2597 untoG4314 you,G5209 havingG2192 greatG3173 wrath,G2372 because he knowethG1492 thatG3754 he hathG2192 but a shortG3641 time.G2540</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 whenG3753 theG3588 dragonG1404 sawG1492 thatG3754 he was castG906 untoG1519 theG3588 earth,G1093 he persecutedG1377 theG3588 womanG1135 whichG3748 brought forthG5088 theG3588 manG730 child.</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>AndG2532 to theG3588 womanG1135 were givenG1325 twoG1417 wingsG4420 of a greatG3173 eagle,G105 thatG2443 she might flyG4072 intoG1519 theG3588 wilderness,G2048 intoG1519 herG848 place,G5117 whereG3699 she is nourishedG5142 for(G1563) a time,G2540 andG2532 times,G2540 andG2532 halfG2255 a time,G2540 fromG575 the faceG4383 of theG3588 serpent.G3789</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 theG3588 serpentG3789 castG906 out ofG1537 hisG848 mouthG4750 waterG5204 asG5613 a floodG4215 afterG3694 theG3588 woman,G1135 thatG2443 he might causeG4160 herG5026 to be carried away of the flood.G4216</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 theG3588 earthG1093 helpedG997 theG3588 woman,G1135 andG2532 theG3588 earthG1093 openedG455 herG848 mouth,G4750 andG2532 swallowed upG2666 theG3588 floodG4215 whichG3739 theG3588 dragonG1404 castG906 out ofG1537 hisG848 mouth.G4750</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>AndG2532 theG3588 dragonG1404 was wrothG3710 withG1909 theG3588 woman,G1135 andG2532 wentG565 to makeG4160 warG4171 withG3326 theG3588 remnantG3062 of herG848 seed,G4690 which keepG5083 theG3588 commandmentsG1785 of God,G2316 andG2532 haveG2192 theG3588 testimonyG3141 of JesusG2424 Christ.G5547</span></p>
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<p class="w3-xxxlarge ">Chapter 13</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 I stoodG2476 uponG1909 theG3588 sandG285 of theG3588 sea,G2281 andG2532 sawG1492 a beastG2342 rise upG305 out ofG1537 theG3588 sea,G2281 havingG2192 sevenG2033 headsG2776 andG2532 tenG1176 horns,G2768 andG2532 uponG1909 hisG848 hornsG2768 tenG1176 crowns,G1238 andG2532 uponG1909 hisG848 headsG2776 the nameG3686 of blasphemy.G988</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 theG3588 beastG2342 whichG3739 I sawG1492 wasG2258 like untoG3664 a leopard,G3917 andG2532 hisG848 feetG4228 were asG5613 the feet of a bear,G715 andG2532 hisG848 mouthG4750 asG5613 the mouthG4750 of a lion:G3023 andG2532 theG3588 dragonG1404 gaveG1325 himG846 hisG848 power,G1411 andG2532 hisG848 seat,G2362 andG2532 greatG3173 authority.G1849</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 I sawG1492 oneG3391 of hisG848 headsG2776 as it wereG5613 woundedG4969 toG1519 death;G2288 andG2532 hisG848 deadlyG2288 woundG4127 was healed:G2323 andG2532 allG3650 theG3588 worldG1093 wonderedG2296 afterG3694 theG3588 beast.G2342</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 they worshippedG4352 theG3588 dragonG1404 whichG3739 gaveG1325 powerG1849 unto theG3588 beast:G2342 andG2532 they worshippedG4352 theG3588 beast,G2342 saying,G3004 WhoG5101 is like untoG3664 theG3588 beast?G2342 whoG5101 is ableG1410 to make warG4170 withG3326 him?G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 there was givenG1325 unto himG846 a mouthG4750 speakingG2980 great thingsG3173 andG2532 blasphemies;G988 andG2532 powerG1849 was givenG1325 unto himG846 to continueG4160 forty and twoG5062 G1417 months.G3376</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 he openedG455 hisG848 mouthG4750 inG1519 blasphemyG988 againstG4314 God,G2316 to blasphemeG987 hisG848 name,G3686 andG2532 hisG848 tabernacle,G4633 andG2532 them that dwellG4637 inG1722 heaven.G3772</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 it was givenG1325 unto himG846 to makeG4160 warG4171 withG3326 theG3588 saints,G40 andG2532 to overcomeG3528 them:G846 andG2532 powerG1849 was givenG1325 himG846 overG1909 allG3956 kindreds,G5443 andG2532 tongues,G1100 andG2532 nations.G1484</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 allG3956 that dwellG2730 uponG1909 theG3588 earthG1093 shall worshipG4352 him,G846 whoseG3739 namesG3686 are notG3756 writtenG1125 inG1722 theG3588 bookG976 of lifeG2222 of theG3588 LambG721 slainG4969 fromG575 the foundationG2602 of the world.G2889</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>If any manG1536 haveG2192 an ear,G3775 let him hear.G191</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>He thatG1536 leadeth intoG4863 captivityG161 shall goG5217 intoG1519 captivity:G161 he thatG1536 killethG615 withG1722 the swordG3162 mustG1163 be(G846) killedG615 withG1722 the sword.G3162 HereG5602 isG2076 theG3588 patienceG5281 andG2532 theG3588 faithG4102 of theG3588 saints.G40</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 I beheldG1492 anotherG243 beastG2342 coming upG305 out ofG1537 theG3588 earth;G1093 andG2532 he hadG2192 twoG1417 hornsG2768 likeG3664 a lamb,G721 andG2532 he spakeG2980 asG5613 a dragon.G1404</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>AndG2532 he exercisethG4160 allG3956 theG3588 powerG1849 of theG3588 firstG4413 beastG2342 beforeG1799 him,G846 andG2532 causethG4160 theG3588 earthG1093 andG2532 them which dwellG2730 thereinG1722 G846 toG2443 worshipG4352 theG3588 firstG4413 beast,G2342 whoseG3739 deadly woundG848 G2288 G4127 was healed.G2323</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 he doethG4160 greatG3173 wonders,G4592 so thatG2443 he(G2532) makethG4160 fireG4442 come downG2597 fromG1537 heavenG3772 onG1519 theG3588 earthG1093 in the sightG1799 of men,G444</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>AndG2532 deceivethG4105 them that dwellG2730 onG1909 theG3588 earthG1093 byG1223 the means of those miraclesG4592 whichG3739 he had powerG1325 G846 to doG4160 in the sightG1799 of theG3588 beast;G2342 sayingG3004 to them that dwellG2730 onG1909 theG3588 earth,G1093 that they should makeG4160 an imageG1504 to theG3588 beast,G2342 whichG3739 hadG2192 theG3588 woundG4127 by a sword,G3162 andG2532 did live.G2198</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 he had powerG1325 G846 to giveG1325 lifeG4151 unto theG3588 imageG1504 of theG3588 beast,G2342 thatG2443 theG3588 imageG1504 of theG3588 beastG2342 should bothG2532 speak,G2980 andG2532 causeG4160 that as many asG3745 G302 would notG3361 worshipG4352 theG3588 imageG1504 of theG3588 beastG2342 should(G2443) be killed.G615</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 he causethG4160 all,G3956 both smallG3398 andG2532 great,G3173 (G2532) richG4145 andG2532 poor,G4434 (G2532) freeG1658 andG2532 bond,G1401 toG2443 receiveG1325 G846 a markG5480 inG1909 theirG848 rightG1188 hand,G5495 orG2228 inG1909 theirG848 foreheads:G3359</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>AndG2532 thatG2443 noG3361 manG5100 mightG1410 buyG59 orG2228 sell,G4453 saveG1508 he that hadG2192 theG3588 mark,G5480 orG2228 theG3588 nameG3686 of theG3588 beast,G2342 orG2228 theG3588 numberG706 of hisG848 name.G3686</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span>HereG5602 isG2076 wisdom.G4678 Let him that hathG2192 understandingG3563 countG5585 theG3588 numberG706 of theG3588 beast:G2342 forG1063 it isG2076 the numberG706 of a man;G444 andG2532 hisG848 numberG706 is Six hundred threescore and six.G5516</span></p>
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<p class="w3-xxxlarge ">Chapter 14</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 I looked,G1492 and,G2532 lo,G2400 a LambG721 stoodG2476 onG1909 theG3588 mountG3735 Sion,G4622 andG2532 withG3326 himG846 an hundred forty and four thousand,G1540 G5062 G5064 G5505 havingG2192 hisG848 Father'sG3962 nameG3686 writtenG1125 inG1909 theirG848 foreheads.G3359</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 I heardG191 a voiceG5456 fromG1537 heaven,G3772 asG5613 the voiceG5456 of manyG4183 waters,G5204 andG2532 asG5613 the voiceG5456 of a greatG3173 thunder:G1027 andG2532 I heardG191 the voiceG5456 of harpersG2790 harpingG2789 withG1722 theirG848 harps:G2788</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 they sungG103 as it wereG5613 a newG2537 songG5603 beforeG1799 theG3588 throne,G2362 andG2532 beforeG1799 theG3588 fourG5064 beasts,G2226 andG2532 theG3588 elders:G4245 andG2532 no manG3762 couldG1410 learnG3129 that songG5603 butG1508 theG3588 hundred and forty and four thousand,G1540 G5062 G5064 G5505 which were redeemedG59 fromG575 theG3588 earth.G1093</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>TheseG3778 areG1526 they whichG3739 were notG3756 defiledG3435 withG3326 women;G1135 forG1063 they areG1526 virgins.G3933 TheseG3778 areG1526 they which followG190 theG3588 LambG721 whithersoeverG3699 G302 he goeth.G5217 TheseG3778 were redeemedG59 fromG575 among men,G444 being the firstfruitsG536 unto GodG2316 andG2532 to theG3588 Lamb.G721</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 inG1722 theirG848 mouthG4750 was foundG2147 noG3756 guile:G1388 forG1063 they areG1526 without faultG299 beforeG1799 theG3588 throneG2362 of God.G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 I sawG1492 anotherG243 angelG32 flyG4072 inG1722 the midst of heaven,G3321 havingG2192 the everlastingG166 gospelG2098 to preachG2097 unto them that dwellG2730 onG1909 theG3588 earth,G1093 andG2532 to everyG3956 nation,G1484 andG2532 kindred,G5443 andG2532 tongue,G1100 andG2532 people,G2992</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>SayingG3004 withG1722 a loudG3173 voice,G5456 FearG5399 God,G2316 andG2532 giveG1325 gloryG1391 to him;G846 forG3754 theG3588 hourG5610 of hisG848 judgmentG2920 is come:G2064 andG2532 worshipG4352 him that madeG4160 heaven,G3772 andG2532 earth,G1093 andG2532 theG3588 sea,G2281 andG2532 the fountainsG4077 of waters.G5204</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 there followedG190 anotherG243 angel,G32 saying,G3004 BabylonG897 is fallen,G4098 is fallen,G4098 that greatG3173 city,G4172 becauseG3754 she made all nations drinkG4222 G1484 ofG1537 theG3588 wineG3631 of theG3588 wrathG2372 of herG848 fornication.G4202</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 the thirdG5154 angelG32 followedG190 them,G846 sayingG3004 withG1722 a loudG3173 voice,G5456 If any manG1536 worshipG4352 theG3588 beastG2342 andG2532 hisG848 image,G1504 andG2532 receiveG2983 his markG5480 inG1909 hisG848 forehead,G3359 orG2228 inG1909 hisG848 hand,G5495</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>The sameG846 shall(G2532) drinkG4095 ofG1537 theG3588 wineG3631 of theG3588 wrathG2372 of God,G2316 which is poured outG2767 without mixtureG194 intoG1722 theG3588 cupG4221 of hisG848 indignation;G3709 andG2532 he shall be tormentedG928 withG1722 fireG4442 andG2532 brimstoneG2303 in the presenceG1799 of theG3588 holyG40 angels,G32 andG2532 in the presenceG1799 of theG3588 Lamb:G721</span></p>       
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 theG3588 smokeG2586 of theirG848 tormentG929 ascendeth upG305 for ever and ever:G1519 G165 G165 andG2532 they haveG2192 noG3756 restG372 dayG2250 norG2532 night,G3571 who worshipG4352 theG3588 beastG2342 andG2532 hisG848 image,G1504 andG2532 whosoeverG1536 receivethG2983 theG3588 markG5480 of hisG848 name.G3686</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>HereG5602 isG2076 the patienceG5281 of theG3588 saints:G40 hereG5602 are they that keepG5083 theG3588 commandmentsG1785 of God,G2316 andG2532 theG3588 faithG4102 of Jesus.G2424</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 I heardG191 a voiceG5456 fromG1537 heavenG3772 sayingG3004 unto me,G3427 Write,G1125 BlessedG3107 are theG3588 deadG3498 which dieG599 inG1722 the LordG2962 from henceforth:G534 Yea,G3483 saithG3004 theG3588 Spirit,G4151 thatG2443 they may restG373 fromG1537 theirG848 labours;G2873 andG1161 theirG848 worksG2041 do followG190 (G3326) them.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>AndG2532 I looked,G1492 andG2532 beholdG2400 a whiteG3022 cloud,G3507 andG2532 uponG1909 theG3588 cloudG3507 one satG2521 like untoG3664 the SonG5207 of man,G444 havingG2192 onG1909 hisG848 headG2776 a goldenG5552 crown,G4735 andG2532 inG1722 hisG848 handG5495 a sharpG3691 sickle.G1407</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 anotherG243 angelG32 cameG1831 out ofG1537 theG3588 temple,G3485 cryingG2896 withG1722 a loudG3173 voiceG5456 to him that satG2521 onG1909 theG3588 cloud,G3507 Thrust inG3992 thyG4675 sickle,G1407 andG2532 reap:G2325 forG3754 theG3588 timeG5610 is comeG2064 for theeG4671 to reap;G2325 forG3754 theG3588 harvestG2326 of theG3588 earthG1093 is ripe.G3583</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 he that satG2521 onG1909 theG3588 cloudG3507 thrust inG906 hisG848 sickleG1407 onG1909 theG3588 earth;G1093 andG2532 theG3588 earthG1093 was reaped.G2325</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>AndG2532 anotherG243 angelG32 cameG1831 out ofG1537 theG3588 templeG3485 whichG3588 is inG1722 heaven,G3772 heG846 alsoG2532 havingG2192 a sharpG3691 sickle.G1407</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span>AndG2532 anotherG243 angelG32 cameG1831 out fromG1537 theG3588 altar,G2379 which hadG2192 powerG1849 overG1909 fire;G4442 andG2532 criedG5455 with a loudG3173 cryG2906 to him that hadG2192 theG3588 sharpG3691 sickle,G1407 saying,G3004 Thrust inG3992 thyG4675 sharpG3691 sickle,G1407 andG2532 gatherG5166 theG3588 clustersG1009 of theG3588 vineG288 of theG3588 earth;G1093 forG3754 herG848 grapesG4718 are fully ripe.G187</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span>AndG2532 theG3588 angelG32 thrust inG906 hisG848 sickleG1407 intoG1519 theG3588 earth,G1093 andG2532 gatheredG5166 theG3588 vineG288 of theG3588 earth,G1093 andG2532 castG906 it intoG1519 theG3588 greatG3173 winepressG3025 of theG3588 wrathG2372 of God.G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">20</span> <span>AndG2532 theG3588 winepressG3025 was troddenG3961 withoutG1854 theG3588 city,G4172 andG2532 bloodG129 cameG1831 out ofG1537 theG3588 winepress,G3025 even untoG891 theG3588 horseG2462 bridles,G5469 by the space ofG575 a thousand and six hundredG5507 G1812 furlongs.G4712</span></p>
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<p class="w3-xxxlarge ">Chapter 15</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 I sawG1492 anotherG243 signG4592 inG1722 heaven,G3772 greatG3173 andG2532 marvellous,G2298 sevenG2033 angelsG32 havingG2192 theG3588 sevenG2033 lastG2078 plagues;G4127 forG3754 inG1722 themG846 is filled upG5055 theG3588 wrathG2372 of God.G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 I sawG1492 as it wereG5613 a seaG2281 of glassG5193 mingledG3396 with fire:G4442 andG2532 them that had gotten the victoryG3528 overG1537 theG3588 beast,G2342 andG2532 overG1537 hisG848 image,G1504 andG2532 overG1537 hisG848 mark,G5480 and overG1537 theG3588 numberG706 of hisG848 name,G3686 standG2476 onG1909 theG3588 seaG2281 of glass,G5193 havingG2192 the harpsG2788 of God.G2316</span></p><p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 they singG103 theG3588 songG5603 of MosesG3475 theG3588 servantG1401 of God,G2316 andG2532 theG3588 songG5603 of theG3588 Lamb,G721 saying,G3004 GreatG3173 andG2532 marvellousG2298 are thyG4675 works,G2041 LordG2962 GodG2316 Almighty;G3841 justG1342 andG2532 trueG228 are thyG4675 ways,G3598 thou KingG935 of saints.G40</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>WhoG5101 shall notG3364 fearG5399 thee,G4571 O Lord,G2962 andG2532 glorifyG1392 thyG4675 name?G3686 forG3754 thou onlyG3441 art holy:G3741 forG3754 allG3956 nationsG1484 shall comeG2240 andG2532 worshipG4352 beforeG1799 thee;G4675 forG3754 thyG4675 judgmentsG1345 are made manifest.G5319</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 afterG3326 thatG5023 I looked,G1492 and,G2532 behold,G2400 theG3588 templeG3485 of theG3588 tabernacleG4633 of theG3588 testimonyG3142 inG1722 heavenG3772 was opened:G455</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 theG3588 sevenG2033 angelsG32 cameG1831 out ofG1537 theG3588 temple,G3485 havingG2192 theG3588 sevenG2033 plagues,G4127 clothedG1746 in pureG2513 andG2532 whiteG2986 linen,G3043 andG2532 having their(G4012) breastsG4738 girdedG4024 with goldenG5552 girdles.G2223</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 oneG1520 ofG1537 theG3588 fourG5064 beastsG2226 gaveG1325 unto theG3588 sevenG2033 angelsG32 sevenG2033 goldenG5552 vialsG5357 fullG1073 of theG3588 wrathG2372 of God,G2316 who livethG2198 for ever and ever.G1519 G165 G165</span></p>   
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 theG3588 templeG3485 was filledG1072 with smokeG2586 fromG1537 theG3588 gloryG1391 of God,G2316 andG2532 fromG1537 hisG848 power;G1411 andG2532 no manG3762 was ableG1410 to enterG1525 intoG1519 theG3588 temple,G3485 tillG891 theG3588 sevenG2033 plaguesG4127 of theG3588 sevenG2033 angelsG32 were fulfilled.G5055</span></p>
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<p class="w3-xxxlarge ">Chapter 16</p><br>
+  
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 I heardG191 a greatG3173 voiceG5456 out ofG1537 theG3588 templeG3485 sayingG3004 to theG3588 sevenG2033 angels,G32 Go your ways,G5217 andG2532 pour outG1632 theG3588 vialsG5357 of theG3588 wrathG2372 of GodG2316 uponG1519 theG3588 earth.G1093</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 theG3588 firstG4413 went,G565 andG2532 poured outG1632 hisG848 vialG5357 uponG1909 theG3588 earth;G1093 andG2532 there fellG1096 a noisomeG2556 andG2532 grievousG4190 soreG1668 uponG1519 theG3588 menG444 which hadG2192 theG3588 markG5480 of theG3588 beast,G2342 andG2532 upon them which worshippedG4352 hisG848 image.G1504</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 theG3588 secondG1208 angelG32 poured outG1632 hisG848 vialG5357 uponG1519 theG3588 sea;G2281 andG2532 it becameG1096 asG5613 the bloodG129 of a deadG3498 man: andG2532 everyG3956 livingG2198 soulG5590 diedG599 inG1722 theG3588 sea.G2281</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 theG3588 thirdG5154 angelG32 poured outG1632 hisG848 vialG5357 uponG1519 theG3588 riversG4215 andG2532 (G1519) fountainsG4077 of waters;G5204 andG2532 they becameG1096 blood.G129</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 I heardG191 theG3588 angelG32 of theG3588 watersG5204 say,G3004 Thou artG1488 righteous,G1342 O Lord,G2962 which art,G5607 andG2532 wast,G2258 andG2532 shalt be,G2071 becauseG3754 thou hast judgedG2919 thus.G5023</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>ForG3754 they have shedG1632 the bloodG129 of saintsG40 andG2532 prophets,G4396 andG2532 thou hast givenG1325 themG846 bloodG129 to drink;G4095 forG1063 they areG1526 worthy.G514</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 I heardG191 anotherG243 out ofG1537 theG3588 altarG2379 say,G3004 Even so,G3483 LordG2962 GodG2316 Almighty,G3841 trueG228 andG2532 righteousG1342 are thyG4675 judgments.G2920</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 theG3588 fourthG5067 angelG32 poured outG1632 hisG848 vialG5357 uponG1909 theG3588 sun;G2246 andG2532 power was givenG1325 unto himG846 to scorchG2739 menG444 withG1722 fire.G4442</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 menG444 were scorchedG2739 with greatG3173 heat,G2738 andG2532 blasphemedG987 theG3588 nameG3686 of God,G2316 which hathG2192 powerG1849 overG1909 theseG5025 plagues:G4127 andG2532 they repentedG3340 notG3756 to giveG1325 himG846 glory.G1391</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 theG3588 fifthG3991 angelG32 poured outG1632 hisG848 vialG5357 uponG1909 theG3588 seatG2362 of theG3588 beast;G2342 andG2532 hisG848 kingdomG932 wasG1096 full of darkness;G4656 andG2532 they gnawedG3145 theirG848 tonguesG1100 forG1537 pain,G4192</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 blasphemedG987 theG3588 GodG2316 of heavenG3772 because ofG1537 theirG848 painsG4192 andG2532 (G1537) theirG848 sores,G1668 andG2532 repentedG3340 notG3756 ofG1537 theirG848 deeds.G2041</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>AndG2532 theG3588 sixthG1623 angelG32 poured outG1632 hisG848 vialG5357 uponG1909 theG3588 greatG3173 riverG4215 Euphrates;G2166 andG2532 theG3588 waterG5204 thereofG848 was dried up,G3583 thatG2443 theG3588 wayG3598 of theG3588 kingsG935 ofG575 the eastG395 G2246 might be prepared.G2090</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 I sawG1492 threeG5140 uncleanG169 spiritsG4151 likeG3664 frogsG944 come out ofG1537 theG3588 mouthG4750 of theG3588 dragon,G1404 andG2532 out ofG1537 theG3588 mouthG4750 of theG3588 beast,G2342 andG2532 out ofG1537 theG3588 mouthG4750 of theG3588 false prophet.G5578</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>ForG1063 they areG1526 the spiritsG4151 of devils,G1142 workingG4160 miracles,G4592 which(G3739) go forthG1607 untoG1909 theG3588 kingsG935 of theG3588 earthG1093 andG2532 of theG3588 wholeG3650 world,G3625 to gatherG4863 themG846 toG1519 theG3588 battleG4171 of thatG1565 greatG3173 dayG2250 of GodG2316 Almighty.G3841</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span><span class="w3-text-red">Behold,G2400 I comeG2064 asG5613 a thief.G2812 BlessedG3107 is he that watcheth,G1127 andG2532 keepethG5083 hisG848 garments,G2440 lestG3363 he walkG4043 naked,G1131 andG2532 they seeG991 hisG848 shame.G808</span></span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 he gathered them togetherG4863 G846 intoG1519 a placeG5117 calledG2564 in the Hebrew tongueG1447 Armageddon.G717</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>AndG2532 theG3588 seventhG1442 angelG32 poured outG1632 hisG848 vialG5357 intoG1519 theG3588 air;G109 andG2532 there cameG1831 a greatG3173 voiceG5456 out ofG575 theG3588 templeG3485 of heaven,G3772 fromG575 theG3588 throne,G2362 saying,G3004 It is done.G1096</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span>AndG2532 there wereG1096 voices,G5456 andG2532 thunders,G1027 andG2532 lightnings;G796 andG2532 there wasG1096 a greatG3173 earthquake,G4578 such asG3634 wasG1096 notG3756 sinceG575 G3739 menG444 wereG1096 uponG1909 theG3588 earth,G1093 so mightyG5082 an earthquake,G4578 and soG3779 great.G3173</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span>AndG2532 theG3588 greatG3173 cityG4172 was dividedG1096 intoG1519 threeG5140 parts,G3313 andG2532 theG3588 citiesG4172 of theG3588 nationsG1484 fell:G4098 andG2532 greatG3173 BabylonG897 came in remembranceG3415 beforeG1799 God,G2316 to giveG1325 unto herG846 theG3588 cupG4221 of theG3588 wineG3631 of the fiercenessG2372 of hisG848 wrath.G3709</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">20</span> <span>AndG2532 everyG3956 islandG3520 fled away,G5343 andG2532 the mountainsG3735 were notG3756 found.G2147</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">21</span> <span>AndG2532 there fellG2597 uponG1909 menG444 a greatG3173 hailG5464 out ofG1537 heaven,G3772 every stone aboutG5613 the weight of a talent:G5006 andG2532 menG444 blasphemedG987 GodG2316 because ofG1537 theG3588 plagueG4127 of theG3588 hail;G5464 forG3754 theG3588 plagueG4127 thereofG848 wasG2076 exceedingG4970 great.G3173</span></p>
+
+    
+    
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+    
+<p class="w3-xxxlarge ">Chapter 17</p><br>
+
+  <p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 there cameG2064 oneG1520 ofG1537 theG3588 sevenG2033 angelsG32 which hadG2192 theG3588 sevenG2033 vials,G5357 andG2532 talkedG2980 withG3326 me,G1700 sayingG3004 unto me,G3427 Come hither;G1204 I will shewG1166 unto theeG4671 theG3588 judgmentG2917 of theG3588 greatG3173 whoreG4204 that sittethG2521 uponG1909 manyG4183 waters:G5204</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>WithG3326 whomG3739 theG3588 kingsG935 of theG3588 earthG1093 have committed fornication,G4203 andG2532 theG3588 inhabitantsG2730 of theG3588 earthG1093 have been made drunkG3184 withG1537 theG3588 wineG3631 of herG848 fornication.G4202</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>SoG2532 he carried me awayG667 G3165 inG1722 the spiritG4151 intoG1519 the wilderness:G2048 andG2532 I sawG1492 a womanG1135 sitG2521 uponG1909 a scarlet colouredG2847 beast,G2342 fullG1073 of namesG3686 of blasphemy,G988 havingG2192 sevenG2033 headsG2776 andG2532 tenG1176 horns.G2768</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 theG3588 womanG1135 wasG2258 arrayedG4016 in purpleG4209 andG2532 scarlet colour,G2847 andG2532 deckedG5558 with goldG5557 andG2532 preciousG5093 stonesG3037 andG2532 pearls,G3135 havingG2192 a goldenG5552 cupG4221 inG1722 herG848 handG5495 fullG1073 of abominationsG946 andG2532 filthinessG168 of herG848 fornication:G4202</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 uponG1909 herG848 foreheadG3359 was a nameG3686 written,G1125 MYSTERY,G3466 BABYLONG897 THEG3588 GREAT,G3173 THEG3588 MOTHERG3384 OF HARLOTSG4204 ANDG2532 ABOMINATIONSG946 OF THEG3588 EARTH.G1093</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 I sawG1492 theG3588 womanG1135 drunkenG3184 withG1537 theG3588 bloodG129 of theG3588 saints,G40 andG2532 withG1537 theG3588 bloodG129 of theG3588 martyrsG3144 of Jesus:G2424 andG2532 when I sawG1492 her,G846 I wonderedG2296 with greatG3173 admiration.G2295</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 theG3588 angelG32 saidG2036 unto me,G3427 WhereforeG1302 didst thou marvel?G2296 IG1473 will tellG2046 theeG4671 theG3588 mysteryG3466 of theG3588 woman,G1135 andG2532 of theG3588 beastG2342 that carriethG941 her,G846 which hathG2192 theG3588 sevenG2033 headsG2776 andG2532 tenG1176 horns.G2768</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>TheG3588 beastG2342 thatG3739 thou sawestG1492 was,G2258 andG2532 isG2076 not;G3756 andG2532 shallG3195 ascendG305 out ofG1537 theG3588 bottomless pit,G12 andG2532 goG5217 intoG1519 perdition:G684 andG2532 they that dwellG2730 onG1909 theG3588 earthG1093 shall wonder,G2296 whoseG3739 namesG3686 were notG3756 writtenG1125 inG1909 theG3588 bookG975 of lifeG2222 fromG575 the foundationG2602 of the world,G2889 when they beholdG991 theG3588 beastG2342 thatG3748 was,G2258 andG2532 isG2076 not,G3756 and yetG2539 is.G2076</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>And hereG5602 is theG3588 mindG3563 which hathG2192 wisdom.G4678 TheG3588 sevenG2033 headsG2776 areG1526 sevenG2033 mountains,G3735 (G3699) onG1909 whichG846 theG3588 womanG1135 sitteth.G2521</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 there areG1526 sevenG2033 kings:G935 fiveG4002 are fallen,G4098 andG2532 oneG1520 is,G2076 and theG3588 otherG243 is not yetG3768 come;G2064 andG2532 whenG3752 he cometh,G2064 heG846 mustG1163 continueG3306 a short space.G3641</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 theG3588 beastG2342 thatG3739 was,G2258 andG2532 isG2076 not,G3756 evenG2532 heG846 isG2076 the eighth,G3590 andG2532 isG2076 ofG1537 theG3588 seven,G2033 andG2532 goethG5217 intoG1519 perdition.G684</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>AndG2532 theG3588 tenG1176 hornsG2768 whichG3739 thou sawestG1492 areG1526 tenG1176 kings,G935 whichG3748 have receivedG2983 no kingdom as yet;G3768 G932 butG235 receiveG2983 powerG1849 asG5613 kingsG935 oneG3391 hourG5610 withG3326 theG3588 beast.G2342</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>TheseG3778 haveG2192 oneG3391 mind,G1106 andG2532 shall giveG1239 theirG1438 powerG1411 andG2532 strengthG1849 unto theG3588 beast.G2342</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>TheseG3778 shall make warG4170 withG3326 theG3588 Lamb,G721 andG2532 theG3588 LambG721 shall overcomeG3528 them:G846 forG3754 he isG2076 LordG2962 of lords,G2962 andG2532 KingG935 of kings:G935 andG2532 theyG3588 that are withG3326 himG846 are called,G2822 andG2532 chosen,G1588 andG2532 faithful.G4103</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 he saithG3004 unto me,G3427 TheG3588 watersG5204 whichG3739 thou sawest,G1492 whereG3757 theG3588 whoreG4204 sitteth,G2521 areG1526 peoples,G2992 andG2532 multitudes,G3793 andG2532 nations,G1484 andG2532 tongues.G1100</span></p>       
+  <p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 theG3588 tenG1176 hornsG2768 whichG3739 thou sawestG1492 uponG1909 theG3588 beast,G2342 theseG3778 shall hateG3404 theG3588 whore,G4204 andG2532 shall makeG4160 herG846 desolateG2049 andG2532 naked,G1131 andG2532 shall eatG5315 herG848 flesh,G4561 andG2532 burnG2618 herG846 withG1722 fire.G4442</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>ForG1063 GodG2316 hath putG1325 inG1519 theirG848 heartsG2588 to fulfilG4160 hisG848 will,G1106 andG2532 to agree,G4160 G3391 G1106 andG2532 giveG1325 theirG848 kingdomG932 unto theG3588 beast,G2342 untilG891 theG3588 wordsG4487 of GodG2316 shall be fulfilled.G5055</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span>AndG2532 theG3588 womanG1135 whichG3739 thou sawestG1492 isG2076 that greatG3173 city,G4172 which reignethG2192 G932 overG1909 theG3588 kingsG935 of theG3588 earth.G1093</span></p>
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+    
+<p class="w3-xxxlarge ">Chapter 18</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 afterG3326 these thingsG5023 I sawG1492 anotherG243 angelG32 come downG2597 fromG1537 heaven,G3772 havingG2192 greatG3173 power;G1849 andG2532 theG3588 earthG1093 was lightenedG5461 withG1537 hisG848 glory.G1391</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 he criedG2896 mightilyG1722 G2479 with a strongG3173 voice,G5456 saying,G3004 BabylonG897 theG3588 greatG3173 is fallen,G4098 is fallen,G4098 andG2532 is becomeG1096 the habitationG2732 of devils,G1142 andG2532 the holdG5438 of everyG3956 foulG169 spirit,G4151 andG2532 a cageG5438 of everyG3956 uncleanG169 andG2532 hatefulG3404 bird.G3732</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>ForG3754 allG3956 nationsG1484 have drunkG4095 ofG1537 theG3588 wineG3631 of theG3588 wrathG2372 of herG848 fornication,G4202 andG2532 theG3588 kingsG935 of theG3588 earthG1093 have committed fornicationG4203 withG3326 her,G846 andG2532 theG3588 merchantsG1713 of theG3588 earthG1093 are waxed richG4147 throughG1537 theG3588 abundanceG1411 of herG846 delicacies.G4764</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 I heardG191 anotherG243 voiceG5456 fromG1537 heaven,G3772 saying,G3004 ComeG1831 out ofG1537 her,G846 myG3450 people,G2992 thatG2443 ye be not partakersG4790 G3361 of herG848 sins,G266 andG2532 thatG2443 ye receiveG2983 notG3361 ofG1537 herG848 plagues.G4127</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>ForG3754 herG848 sinsG266 have reachedG190 untoG891 heaven,G3772 andG2532 GodG2316 hath rememberedG3421 herG848 iniquities.G92</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>RewardG591 herG846 evenG2532 asG5613 sheG846 rewardedG591 you,G5213 andG2532 doubleG1363 unto herG846 doubleG1362 accordingG2596 to herG848 works:G2041 inG1722 theG3588 cupG4221 whichG3739 she hath filledG2767 fillG2767 to herG846 double.G1362</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>How muchG3745 she hath glorifiedG1392 herself,G1438 andG2532 lived deliciously,G4763 so muchG5118 tormentG929 andG2532 sorrowG3997 giveG1325 her:G846 forG3754 she saithG3004 inG1722 herG848 heart,G2588 I sitG2521 a queen,G938 andG2532 amG1510 noG3756 widow,G5503 andG2532 shall seeG1492 noG3364 sorrow.G3997</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>ThereforeG1223 G5124 shall herG848 plaguesG4127 comeG2240 inG1722 oneG3391 day,G2250 death,G2288 andG2532 mourning,G3997 andG2532 famine;G3042 andG2532 she shall be utterly burnedG2618 withG1722 fire:G4442 forG3754 strongG2478 is the LordG2962 GodG2316 who judgethG2919 her.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 theG3588 kingsG935 of theG3588 earth,G1093 who have committed fornicationG4203 andG2532 lived deliciouslyG4763 withG3326 her,G846 shall bewailG2799 her,G846 andG2532 lamentG2875 forG1909 her,G846 whenG3752 they shall seeG991 theG3588 smokeG2586 of herG848 burning,G4451</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>StandingG2476 afar offG575 G3113 forG1223 theG3588 fearG5401 of herG848 torment,G929 saying,G3004 Alas,G3759 alas,G3759 that greatG3173 cityG4172 Babylon,G897 that mightyG2478 city!G4172 forG3754 inG1722 oneG3391 hourG5610 is thyG4675 judgmentG2920 come.G2064</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 theG3588 merchantsG1713 of theG3588 earthG1093 shall weepG2799 andG2532 mournG3996 overG1909 her;G846 forG3754 no manG3762 buyethG59 theirG848 merchandiseG1117 any more:G3765</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>The merchandiseG1117 of gold,G5557 andG2532 silver,G696 andG2532 preciousG5093 stones,G3037 andG2532 of pearls,G3135 andG2532 fine linen,G1040 andG2532 purple,G4209 andG2532 silk,G4596 andG2532 scarlet,G2847 andG2532 allG3956 thyineG2367 wood,G3586 andG2532 all mannerG3956 vesselsG4632 of ivory,G1661 andG2532 all mannerG3956 vesselsG4632 ofG1537 most preciousG5093 wood,G3586 andG2532 of brass,G5475 andG2532 iron,G4604 andG2532 marble,G3139</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 cinnamon,G2792 andG2532 odours,G2368 andG2532 ointments,G3464 andG2532 frankincense,G3030 andG2532 wine,G3631 andG2532 oil,G1637 andG2532 fine flour,G4585 andG2532 wheat,G4621 andG2532 beasts,G2934 andG2532 sheep,G4263 andG2532 horses,G2462 andG2532 chariots,G4480 andG2532 slaves,G4983 andG2532 soulsG5590 of men.G444</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>AndG2532 theG3588 fruitsG3703 that thyG4675 soulG5590 lusted afterG1939 are departedG565 fromG575 thee,G4675 andG2532 all thingsG3956 which were daintyG3045 andG2532 goodlyG2986 are departedG565 fromG575 thee,G4675 andG2532 thou shalt findG2147 themG846 no more at all.G3765 G3364</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>TheG3588 merchantsG1713 of these things,G5130 which were made richG4147 byG575 her,G846 shall standG2476 afar offG575 G3113 forG1223 theG3588 fearG5401 of herG848 torment,G929 weepingG2799 andG2532 wailing,G3996</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 saying,G3004 Alas,G3759 alas,G3759 that greatG3173 city,G4172 that was clothedG4016 in fine linen,G1039 andG2532 purple,G4210 andG2532 scarlet,G2847 andG2532 deckedG5558 withG1722 gold,G5557 andG2532 preciousG5093 stones,G3037 andG2532 pearls!G3135</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>ForG3754 in oneG3391 hourG5610 so greatG5118 richesG4149 is come to nought.G2049 AndG2532 everyG3956 shipmaster,G2942 andG2532 allG3956 theG3588 companyG3658 inG1909 ships,G4143 andG2532 sailors,G3492 andG2532 as many asG3745 tradeG2038 by sea,G2281 stoodG2476 afar off,G575 G3113</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span>AndG2532 criedG2896 when they sawG3708 theG3588 smokeG2586 of herG848 burning,G4451 saying,G3004 WhatG5101 city is like untoG3664 this greatG3173 city!G4172</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span>AndG2532 they castG906 dustG5522 onG1909 theirG848 heads,G2776 andG2532 cried,G2896 weepingG2799 andG2532 wailing,G3996 saying,G3004 Alas,G3759 alas,G3759 that greatG3173 city,G4172 whereinG1722 G3739 were made richG4147 allG3956 that hadG2192 shipsG4143 inG1722 theG3588 seaG2281 by reason ofG1537 herG848 costliness!G5094 forG3754 in oneG3391 hourG5610 is she made desolate.G2049</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">20</span> <span>RejoiceG2165 overG1909 her,G846 thou heaven,G3772 andG2532 ye holyG40 apostlesG652 andG2532 prophets;G4396 forG3754 GodG2316 hath avengedG2919 G2917 youG5216 onG1537 her.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">21</span> <span>AndG2532 aG1520 mightyG2478 angelG32 took upG142 a stoneG3037 likeG5613 a greatG3173 millstone,G3458 andG2532 castG906 it intoG1519 theG3588 sea,G2281 saying,G3004 ThusG3779 with violenceG3731 shall that greatG3173 cityG4172 BabylonG897 be thrown down,G906 andG2532 shall be foundG2147 no more at all.G2089 G3364</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">22</span> <span>AndG2532 the voiceG5456 of harpers,G2790 andG2532 musicians,G3451 andG2532 of pipers,G834 andG2532 trumpeters,G4538 shall be heardG191 no more at allG2089 G3364 inG1722 thee;G4671 and noG3956 craftsman,G5079 of whatsoeverG3956 craftG5078 he be, shall be foundG2147 any moreG2089 G3364 inG1722 thee;G4671 andG2532 the soundG5456 of a millstoneG3458 shall be heardG191 no more at allG2089 G3364 inG1722 thee;G4671</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">23</span> <span>AndG2532 the lightG5457 of a candleG3088 shall shineG5316 no more at allG2089 G3364 inG1722 thee;G4671 andG2532 the voiceG5456 of the bridegroomG3566 andG2532 of the brideG3565 shall be heardG191 no more at allG2089 G3364 inG1722 thee:G4671 forG3754 thyG4675 merchantsG1713 wereG2258 theG3588 great menG3175 of theG3588 earth;G1093 forG3754 byG1722 thyG4675 sorceriesG5331 were allG3956 nationsG1484 deceived.G4105</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">24</span> <span>AndG2532 inG1722 herG846 was foundG2147 the bloodG129 of prophets,G4396 andG2532 of saints,G40 andG2532 of allG3956 that were slainG4969 uponG1909 theG3588 earth.G1093</span></p>
+
+
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+    
+<p class="w3-xxxlarge ">Chapter 19</p><br>
+  
+  <p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 afterG3326 these thingsG5023 I heardG191 a greatG3173 voiceG5456 of muchG4183 peopleG3793 inG1722 heaven,G3772 saying,G3004 Alleluia;G239 Salvation,G4991 andG2532 glory,G1391 andG2532 honour,G5092 andG2532 power,G1411 unto the LordG2962 ourG2257 God:G2316</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>ForG3754 trueG228 andG2532 righteousG1342 are hisG848 judgments:G2920 forG3754 he hathjudgedG2919 theG3588 greatG3173 whore,G4204 whichG3748 did corruptG5351 theG3588 earthG1093 withG1722 herG848 fornication,G4202 andG2532 hath avengedG1556 theG3588 bloodG129 of hisG848 servantsG1401 atG1537 herG848 hand.G5495</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 againG1208 they said,G2046 Alleluia.G239 AndG2532 herG848 smokeG2586 rose upG305 for ever and ever.G1519 G165 G165</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 theG3588 four and twentyG5064 G2532 G1501 eldersG4245 andG2532 theG3588 fourG5064 beastsG2226 fell downG4098 andG2532 worshippedG4352 GodG2316 that satG2521 onG1909 theG3588 throne,G2362 saying,G3004 Amen;G281 Alleluia.G239</span></p>  
+  <p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 a voiceG5456 cameG1831 out ofG1537 theG3588 throne,G2362 saying,G3004 PraiseG134 ourG2257 God,G2316 allG3956 ye hisG848 servants,G1401 andG2532 ye that fearG5399 him,G846 bothG2532 smallG3398 andG2532 great.G3173</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 I heardG191 as it wereG5613 the voiceG5456 of a greatG4183 multitude,G3793 andG2532 asG5613 the voiceG5456 of manyG4183 waters,G5204 andG2532 asG5613 the voiceG5456 of mightyG2478 thunderings,G1027 saying,G3004 Alleluia:G239 forG3754 the LordG2962 GodG2316 omnipotentG3841 reigneth.G936</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>Let us be gladG5463 andG2532 rejoice,G21 andG2532 giveG1325 honourG1391 to him:G846 forG3754 theG3588 marriageG1062 of theG3588 LambG721 is come,G2064 andG2532 hisG848 wifeG1135 hath made herself ready.G2090 G1438</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 to herG846 was grantedG1325 thatG2443 she should be arrayedG4016 in fine linen,G1039 cleanG2513 andG2532 white:G2986 forG1063 theG3588 fine linenG1039 isG2076 theG3588 righteousnessG1345 of saints.G40</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 he saithG3004 unto me,G3427 Write,G1125 BlessedG3107 are they which are calledG2564 untoG1519 theG3588 marriageG1062 supperG1173 of theG3588 Lamb.G721 AndG2532 he saithG3004 unto me,G3427 TheseG3778 areG1526 theG3588 trueG228 sayingsG3056 of God.G2316</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 I fellG4098 atG1715 hisG848 feetG4228 to worshipG4352 him.G846 AndG2532 he saidG3004 unto me,G3427 SeeG3708 thou do it not:G3361 I amG1510 thyG4675 fellowservant,G4889 andG2532 of thyG4675 brethrenG80 that haveG2192 theG3588 testimonyG3141 of Jesus:G2424 worshipG4352 God:G2316 forG1063 theG3588 testimonyG3141 of JesusG2424 is theG3588 spiritG4151 of prophecy.G4394</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 I sawG1492 heavenG3772 opened,G455 andG2532 beholdG2400 a whiteG3022 horse;G2462 andG2532 he that satG2521 uponG1909 himG846 was calledG2564 FaithfulG4103 andG2532 True,G228 andG2532 inG1722 righteousnessG1343 he doth judgeG2919 andG2532 make war.G4170</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>(G1161) HisG848 eyesG3788 were asG5613 a flameG5395 of fire,G4442 andG2532 onG1909 hisG848 headG2776 were manyG4183 crowns;G1238 and he hadG2192 a nameG3686 written,G1125 thatG3739 no manG3762 knew,G1492 butG1508 he himself.G848</span></p>     
+  <p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 he was clothed withG4016 a vestureG2440 dippedG911 in blood:G129 andG2532 hisG848 nameG3686 is calledG2564 TheG3588 WordG3056 of God.G2316</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>AndG2532 theG3588 armiesG4753 which were inG1722 heavenG3772 followedG190 himG846 uponG1909 whiteG3022 horses,G2462 clothed inG1746 fine linen,G1039 whiteG3022 andG2532 clean.G2513</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 out ofG1537 hisG848 mouthG4750 goethG1607 a sharpG3691 sword,G4501 thatG2443 withG1722 itG846 he should smiteG3960 theG3588 nations:G1484 andG2532 heG846 shall ruleG4165 themG846 withG1722 a rodG4464 of iron:G4603 andG2532 heG846 treadethG3961 theG3588 winepressG3025 G3631 of theG3588 fiercenessG2372 andG2532 wrathG3709 of AlmightyG3841 God.G2316</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 he hathG2192 onG1909 his vestureG2440 andG2532 onG1909 hisG848 thighG3382 a nameG3686 written,G1125 KINGG935 OF KINGS,G935 ANDG2532 LORDG2962 OF LORDS.G2962</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>AndG2532 I sawG1492 anG1520 angelG32 standingG2476 inG1722 theG3588 sun;G2246 andG2532 he criedG2896 with a loudG3173 voice,G5456 sayingG3004 to allG3956 theG3588 fowlsG3732 that flyG4072 inG1722 the midst of heaven,G3321 ComeG1205 andG2532 gather yourselves togetherG4863 untoG1519 theG3588 supperG1173 of theG3588 greatG3173 God;G2316</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span>ThatG2443 ye may eatG5315 the fleshG4561 of kings,G935 andG2532 the fleshG4561 of captains,G5506 andG2532 the fleshG4561 of mighty men,G2478 andG2532 the fleshG4561 of horses,G2462 andG2532 of them that sitG2521 onG1909 them,G846 andG2532 the fleshG4561 of allG3956 men, both freeG1658 andG2532 bond,G1401 bothG2532 smallG3398 andG2532 great.G3173</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span>AndG2532 I sawG1492 theG3588 beast,G2342 andG2532 theG3588 kingsG935 of theG3588 earth,G1093 andG2532 theirG848 armies,G4753 gathered togetherG4863 to makeG4160 warG4171 againstG3326 him that satG2521 onG1909 theG3588 horse,G2462 andG2532 againstG3326 hisG848 army.G4753</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">20</span> <span>AndG2532 theG3588 beastG2342 was taken,G4084 andG2532 withG3326 himG5127 theG3588 false prophetG5578 that wroughtG4160 miraclesG4592 beforeG1799 him,G846 withG1722 whichG3739 he deceivedG4105 them that had receivedG2983 theG3588 markG5480 of theG3588 beast,G2342 andG2532 them that worshippedG4352 hisG848 image.G1504 These bothG1417 were castG906 aliveG2198 intoG1519 a lakeG3041 of fireG4442 burningG2545 withG1722 brimstone.G2303</span></p>
+  <p class="w3-justify"><span class="w3-opacity w3-small">21</span> <span>AndG2532 theG3588 remnantG3062 were slainG615 withG1722 theG3588 swordG4501 of him that satG2521 uponG1909 theG3588 horse,G2462 which sword proceededG1607 out ofG1537 hisG848 mouth:G4750 andG2532 allG3956 theG3588 fowlsG3732 were filledG5526 withG1537 theirG848 flesh.G4561</span></p>
+
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+    
+<p class="w3-xxxlarge ">Chapter 20</p><br>
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 I sawG1492 an angelG32 come downG2597 fromG1537 heaven,G3772 havingG2192 theG3588 keyG2807 of theG3588 bottomless pitG12 andG2532 a greatG3173 chainG254 inG1909 hisG848 hand.G5495</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 he laid hold onG2902 theG3588 dragon,G1404 that oldG744 serpent,G3789 whichG3739 isG2076 the Devil,G1228 andG2532 Satan,G4567 andG2532 boundG1210 himG846 a thousandG5507 years,G2094</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 castG906 himG846 intoG1519 theG3588 bottomless pit,G12 andG2532 shut him up,G2808 G846 andG2532 set a sealG4972 uponG1883 him,G846 thatG2443 he should deceiveG4105 theG3588 nationsG1484 noG3361 more,G2089 tillG891 theG3588 thousandG5507 yearsG2094 should be fulfilled:G5055 andG2532 afterG3326 thatG5023 heG846 mustG1163 be loosedG3089 a littleG3398 season.G5550</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 I sawG1492 thrones,G2362 andG2532 they satG2523 uponG1909 them,G846 andG2532 judgmentG2917 was givenG1325 unto them:G846 andG2532 I saw theG3588 soulsG5590 of them that were beheadedG3990 forG1223 theG3588 witnessG3141 of Jesus,G2424 andG2532 forG1223 theG3588 wordG3056 of God,G2316 andG2532 whichG3748 had notG3756 worshippedG4352 theG3588 beast,G2342 neitherG3777 hisG846 image,G1504 neitherG2532 G3756 had receivedG2983 his markG5480 uponG1909 theirG848 foreheads,G3359 orG2532 inG1909 theirG848 hands;G5495 andG2532 they livedG2198 andG2532 reignedG936 withG3326 ChristG5547 a thousandG5507 years.G2094</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>ButG1161 theG3588 restG3062 of theG3588 deadG3498 lived not againG326 G3756 untilG2193 theG3588 thousandG5507 yearsG2094 were finished.G5055 ThisG3778 is theG3588 firstG4413 resurrection.G386</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>BlessedG3107 andG2532 holyG40 is he that hathG2192 partG3313 inG1722 theG3588 firstG4413 resurrection:G386 onG1909 suchG5130 theG3588 secondG1208 deathG2288 hathG2192 noG3756 power,G1849 butG235 they shall beG2071 priestsG2409 of GodG2316 andG2532 of Christ,G5547 andG2532 shall reignG936 withG3326 himG846 a thousandG5507 years.G2094</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span>AndG2532 whenG3752 theG3588 thousandG5507 yearsG2094 are expired,G5055 SatanG4567 shall be loosedG3089 out ofG1537 hisG846 prison,G5438</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 shall go outG1831 to deceiveG4105 theG3588 nationsG1484 whichG3588 are inG1722 theG3588 fourG5064 quartersG1137 of theG3588 earth,G1093 GogG1136 andG2532 Magog,G3098 to gather them togetherG4863 G846 toG1519 battle:G4171 theG3588 numberG706 of whomG3739 is asG5613 theG3588 sandG285 of theG3588 sea.G2281</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 they went upG305 onG1909 theG3588 breadthG4114 of theG3588 earth,G1093 andG2532 compassed the camp of the saints about,G2944 G3588 G3925 G3588 G40 andG2532 theG3588 belovedG25 city:G4172 andG2532 fireG4442 came downG2597 fromG575 GodG2316 out ofG1537 heaven,G3772 andG2532 devouredG2719 them.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 theG3588 devilG1228 that deceivedG4105 themG846 was castG906 intoG1519 theG3588 lakeG3041 of fireG4442 andG2532 brimstone,G2303 whereG3699 theG3588 beastG2342 andG2532 theG3588 false prophetG5578 are, andG2532 shall be tormentedG928 dayG2250 andG2532 nightG3571 for ever and ever.G1519 G165 G165</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>AndG2532 I sawG1492 a greatG3173 whiteG3022 throne,G2362 andG2532 him that satG2521 onG1909 it,G846 fromG575 whoseG3739 faceG4383 theG3588 earthG1093 andG2532 theG3588 heavenG3772 fled away;G5343 andG2532 there was foundG2147 noG3756 placeG5117 for them.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>AndG2532 I sawG1492 theG3588 dead,G3498 smallG3398 andG2532 great,G3173 standG2476 beforeG1799 God;G2316 andG2532 the booksG975 were opened:G455 andG2532 anotherG243 bookG975 was opened,G455 which isG3603 the book of life:G2222 andG2532 theG3588 deadG3498 were judgedG2919 out ofG1537 those things which were writtenG1125 inG1722 theG3588 books,G975 accordingG2596 to theirG848 works.G2041</span></p>  
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>AndG2532 theG3588 seaG2281 gave upG1325 theG3588 deadG3498 which were inG1722 it;G846 andG2532 deathG2288 andG2532 hellG86 delivered upG1325 theG3588 deadG3498 which were inG1722 them:G846 andG2532 they were judgedG2919 every manG1538 accordingG2596 to theirG848 works.G2041</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>AndG2532 deathG2288 andG2532 hellG86 were castG906 intoG1519 theG3588 lakeG3041 of fire.G4442 ThisG3778 isG2076 theG3588 secondG1208 death.G2288</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 whosoeverG1536 was notG3756 foundG2147 writtenG1125 inG1722 theG3588 bookG976 of lifeG2222 was castG906 intoG1519 theG3588 lakeG3041 of fire.G4442</span></p>
+
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+    
+<p class="w3-xxxlarge ">Chapter 21</p><br>
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 I sawG1492 a newG2537 heavenG3772 andG2532 a newG2537 earth:G1093 forG1063 theG3588 firstG4413 heavenG3772 andG2532 theG3588 firstG4413 earthG1093 were passed away;G3928 andG2532 there wasG2076 noG3756 moreG2089 sea.G2281</span></p>    
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>AndG2532 IG1473 JohnG2491 sawG1492 theG3588 holyG40 city,G4172 newG2537 Jerusalem,G2419 coming downG2597 fromG575 GodG2316 out ofG1537 heaven,G3772 preparedG2090 asG5613 a brideG3565 adornedG2885 for herG848 husband.G435</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 I heardG191 a greatG3173 voiceG5456 out ofG1537 heavenG3772 saying,G3004 Behold,G2400 theG3588 tabernacleG4633 of GodG2316 is withG3326 men,G444 andG2532 he will dwellG4637 withG3326 them,G846 andG2532 theyG846 shall beG2071 hisG848 people,G2992 andG2532 GodG2316 himselfG848 shall beG2071 withG3326 them,G846 and be theirG848 God.G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 GodG2316 shall wipe awayG1813 allG3956 tearsG1144 fromG575 theirG848 eyes;G3788 andG2532 there shall beG2071 noG3756 moreG2089 death,G2288 neitherG3777 sorrow,G3997 norG3777 crying,G2906 neitherG3777 shall there beG2071 (G3756) any moreG2089 pain:G4192 forG3754 theG3588 former thingsG4413 are passed away.G565</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 he that satG2521 uponG1909 theG3588 throneG2362 said,G2036 <span class="w3-text-red">Behold,G2400 I makeG4160 all thingsG3956 new.G2537</span> AndG2532 he saidG3004 unto me,G3427 <span class="w3-text-red">Write:G1125 forG3754 theseG3778 wordsG3056 areG1526 trueG228 andG2532 faithful.G4103</span></span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 he saidG2036 unto me,G3427 <span class="w3-text-red">It is done.G1096 IG1473 amG1510 (G3588) AlphaG1 andG2532 (G3588) Omega,G5598 theG3588 beginningG746 andG2532 theG3588 end.G5056 IG1473 will giveG1325 unto him that is athirstG1372 ofG1537 theG3588 fountainG4077 of theG3588 waterG5204 of lifeG2222 freely.G1432</span></span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span><span class="w3-text-red">He that overcomethG3528 shall inheritG2816 all things;G3956 andG2532 I will beG2071 hisG848 God,G2316 andG2532 heG846 shall beG2071 myG3427 son.G5207</span></span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span><span class="w3-text-red">ButG1161 the fearful,G1169 andG2532 unbelieving,G571 andG2532 the abominable,G948 andG2532 murderers,G5406 andG2532 whoremongers,G4205 andG2532 sorcerers,G5332 andG2532 idolaters,G1496 andG2532 allG3956 liars,G5571 shall have theirG848 partG3313 inG1722 theG3588 lakeG3041 which burnethG2545 with fireG4442 andG2532 brimstone:G2303 which isG3603 the secondG1208 death.G2288</span></span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>AndG2532 there cameG2064 untoG4314 meG3165 oneG1520 of theG3588 sevenG2033 angelsG32 which hadG2192 theG3588 sevenG2033 vialsG5357 fullG1073 of theG3588 sevenG2033 lastG2078 plagues,G4127 andG2532 talkedG2980 withG3326 me,G1700 saying,G3004 Come hither,G1204 I will shewG1166 theeG4671 theG3588 bride,G3565 theG3588 Lamb'sG721 wife.G1135</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 he carried me awayG667 G3165 inG1722 the spiritG4151 toG1909 a greatG3173 andG2532 highG5308 mountain,G3735 andG2532 shewedG1166 meG3427 that greatG3173 city,G4172 theG3588 holyG40 Jerusalem,G2419 descendingG2597 out ofG1537 heavenG3772 fromG575 God,G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>HavingG2192 theG3588 gloryG1391 of God:G2316 andG2532 herG848 lightG5458 was like untoG3664 a stoneG3037 most precious,G5093 even likeG5613 a jasperG2393 stone,G3037 clear as crystal;G2929</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span>AndG5037 hadG2192 a wallG5038 greatG3173 andG2532 high,G5308 and hadG2192 twelveG1427 gates,G4440 andG2532 atG1909 theG3588 gatesG4440 twelveG1427 angels,G32 andG2532 namesG3686 written thereon,G1924 whichG3739 areG2076 the names of theG3588 twelveG1427 tribesG5443 of theG3588 childrenG5207 of Israel:G2474</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span>OnG575 the eastG395 threeG5140 gates;G4440 onG575 the northG1005 threeG5140 gates;G4440 onG575 the southG3558 threeG5140 gates;G4440 and onG575 the westG1424 threeG5140 gates.G4440</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>AndG2532 theG3588 wallG5038 of theG3588 cityG4172 hadG2192 twelveG1427 foundations,G2310 andG2532 inG1722 themG846 the namesG3686 of theG3588 twelveG1427 apostlesG652 of theG3588 Lamb.G721</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>AndG2532 he that talkedG2980 withG3326 meG1700 hadG2192 a goldenG5552 reedG2563 toG2443 measureG3354 theG3588 city,G4172 andG2532 theG3588 gatesG4440 thereof,G846 andG2532 theG3588 wallG5038 thereof.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span>AndG2532 theG3588 cityG4172 liethG2749 foursquare,G5068 andG2532 theG3588 lengthG3372 isG2076 as largeG5118 asG3745 theG3588 breadth:G4114 andG2532 he measuredG3354 theG3588 cityG4172 with theG3588 reed,G2563 twelveG1427 thousandG5505 (G1909) furlongs.G4712 TheG3588 lengthG3372 andG2532 theG3588 breadthG4114 andG2532 theG3588 heightG5311 of itG846 areG2076 equal.G2470</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>AndG2532 he measuredG3354 theG3588 wallG5038 thereof,G846 an hundred and forty and fourG1540 G5062 G5064 cubits,G4083 according to the measureG3358 of a man,G444 that is,G3603 of the angel.G32</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span>AndG2532 theG3588 buildingG1739 of theG3588 wallG5038 of itG846 wasG2258 of jasper:G2393 andG2532 theG3588 cityG4172 was pureG2513 gold,G5553 like untoG3664 clearG2513 glass.G5194</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span>AndG2532 theG3588 foundationsG2310 of theG3588 wallG5038 of theG3588 cityG4172 were garnishedG2885 with all mannerG3956 of preciousG5093 stones.G3037 TheG3588 firstG4413 foundationG2310 was jasper;G2393 theG3588 second,G1208 sapphire;G4552 theG3588 third,G5154 a chalcedony;G5472 theG3588 fourth,G5067 an emerald;G4665</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">20</span> <span>TheG3588 fifth,G3991 sardonyx;G4557 theG3588 sixth,G1623 sardius;G4556 theG3588 seventh,G1442 chrysolite;G5555 theG3588 eighth,G3590 beryl;G969 theG3588 ninth,G1766 a topaz;G5116 theG3588 tenth,G1182 a chrysoprasus;G5556 theG3588 eleventh,G1734 a jacinth;G5192 theG3588 twelfth,G1428 an amethyst.G271</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">21</span> <span>AndG2532 theG3588 twelveG1427 gatesG4440 were twelveG1427 pearls;G3135 every severalG303 G1538 G1520 gateG4440 wasG2258 ofG1537 oneG1520 pearl:G3135 andG2532 theG3588 streetG4113 of theG3588 cityG4172 was pureG2513 gold,G5553 as it wereG5613 transparentG1307 glass.G5194</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">22</span> <span>AndG2532 I sawG1492 noG3756 templeG3485 therein:G1722 G846 forG1063 theG3588 LordG2962 GodG2316 AlmightyG3841 andG2532 theG3588 LambG721 areG2076 the templeG3485 of it.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">23</span> <span>AndG2532 theG3588 cityG4172 hadG2192 noG3756 needG5532 of theG3588 sun,G2246 neitherG3761 of theG3588 moon,G4582 toG2443 shineG5316 inG1722 it:G846 forG1063 theG3588 gloryG1391 of GodG2316 did lightenG5461 it,G846 andG2532 theG3588 LambG721 is theG3588 lightG3088 thereof.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">24</span> <span>AndG2532 theG3588 nationsG1484 of them which are savedG4982 shall walkG4043 inG1722 theG3588 lightG5457 of it:G846 andG2532 theG3588 kingsG935 of theG3588 earthG1093 do bringG5342 theirG848 gloryG1391 andG2532 honourG5092 intoG1519 it.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">25</span> <span>AndG2532 theG3588 gatesG4440 of itG846 shall not be shut at allG3364 G2808 by day:G2250 forG1063 there shall beG2071 noG3756 nightG3571 there.G1563</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">26</span> <span>AndG2532 they shall bringG5342 theG3588 gloryG1391 andG2532 honourG5092 of theG3588 nationsG1484 intoG1519 it.G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">27</span> <span>AndG2532 there shall in no wiseG3364 enterG1525 intoG1519 itG846 any thingG3956 that defileth,G2840 neitherG2532 whatsoever workethG4160 abomination,G946 orG2532 maketh a lie:G5579 but they which are writtenG1125 inG1722 theG3588 Lamb'sG721 bookG975 of life.G2222</span></p>
+
+
+<div class="w3-panel w3-border w3-border-red"></div><br>    
+    
+<span class="w3-text-red"></span>
+<p class="w3-xxxlarge ">Chapter 22</p><br>
+
+<p class="w3-justify"><span class="w3-opacity w3-small">1</span> <span>AndG2532 he shewedG1166 meG3427 a pureG2513 riverG4215 of waterG5204 of life,G2222 clearG2986 asG5613 crystal,G2930 proceedingG1607 out ofG1537 theG3588 throneG2362 of GodG2316 andG2532 of theG3588 Lamb.G721</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">2</span> <span>InG1722 the midstG3319 of theG3588 streetG4113 of it,G846 andG2532 on either sideG1782 G2532 G1782 of theG3588 river,G4215 was there the treeG3586 of life,G2222 which bareG4160 twelveG1427 manner of fruits,G2590 and yieldedG591 herG848 fruitG2590 everyG2596 G1538 G1520 month:G3376 andG2532 theG3588 leavesG5444 of theG3588 treeG3586 were forG1519 the healingG2322 of theG3588 nations.G1484</span></p>  
+<p class="w3-justify"><span class="w3-opacity w3-small">3</span> <span>AndG2532 there shall beG2071 no moreG3756 G3956 G2089 curse:G2652 butG2532 theG3588 throneG2362 of GodG2316 andG2532 of theG3588 LambG721 shall beG2071 inG1722 it;G846 andG2532 hisG848 servantsG1401 shall serveG3000 him:G846</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">4</span> <span>AndG2532 they shall seeG3700 hisG846 face;G4383 andG2532 hisG846 nameG3686 shall be inG1909 theirG848 foreheads.G3359</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">5</span> <span>AndG2532 there shall beG2071 noG3756 nightG3571 there;G1563 andG2532 they needG2192 G5532 noG3756 candle,G3088 neitherG2532 lightG5457 of the sun;G2246 for the LordG2962 GodG2316 giveth them light:G5461 G846 andG2532 they shall reignG936 for ever and ever.G1519 G165 G165</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">6</span> <span>AndG2532 he saidG2036 unto me,G3427 TheseG3778 sayingsG3056 are faithfulG4103 andG2532 true:G228 andG2532 the LordG2962 GodG2316 of theG3588 holyG40 prophetsG4396 sentG649 hisG848 angelG32 to shewG1166 unto hisG848 servantsG1401 the things whichG3739 mustG1163 shortlyG1722 G5034 be done.G1096</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">7</span> <span><span class="w3-text-red">Behold,G2400 I comeG2064 quickly:G5035 blessedG3107 is he that keepethG5083 theG3588 sayingsG3056 of theG3588 prophecyG4394 of thisG5127 book.G975</span></span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">8</span> <span>AndG2532 IG1473 JohnG2491 sawG991 these things,G5023 andG2532 heardG191 them. AndG2532 whenG3753 I had heardG191 andG2532 seen,G991 I fell downG4098 to worshipG4352 beforeG1715 theG3588 feetG4228 of theG3588 angelG32 which shewedG1166 meG3427 these things.G5023</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">9</span> <span>ThenG2532 saithG3004 he unto me,G3427 SeeG3708 thou do it not:G3361 forG1063 I amG1510 thyG4675 fellowservant,G4889 andG2532 of thyG4675 brethrenG80 theG3588 prophets,G4396 andG2532 of them which keepG5083 theG3588 sayingsG3056 of thisG5127 book:G975 worshipG4352 God.G2316</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">10</span> <span>AndG2532 he saithG3004 unto me,G3427 SealG4972 notG3361 theG3588 sayingsG3056 of theG3588 prophecyG4394 of thisG5127 book:G975 forG3754 theG3588 timeG2540 isG2076 at hand.G1451</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">11</span> <span>He that is unjust,G91 let him be unjustG91 still:G2089 andG2532 he which is filthy,G4510 let him be filthyG4510 still:G2089 andG2532 he that is righteous,G1342 let him be righteousG1344 still:G2089 andG2532 he that is holy,G40 let him be holyG37 still.G2089</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">12</span> <span><span class="w3-text-red">And,G2532 behold,G2400 I comeG2064 quickly;G5035 andG2532 myG3450 rewardG3408 is withG3326 me,G1700 to giveG591 every manG1538 according asG5613 hisG848 workG2041 shall be.G2071</span></span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">13</span> <span><span class="w3-text-red">IG1473 amG1510 AlphaG1 andG2532 Omega,G5598 the beginningG746 andG2532 the end,G5056 theG3588 firstG4413 andG2532 theG3588 last.G2078</span></span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">14</span> <span>BlessedG3107 are they that doG4160 hisG848 commandments,G1785 thatG2443 theyG846 may haveG2071 rightG1849 toG1909 theG3588 treeG3586 of life,G2222 andG2532 may enter inG1525 through theG3588 gatesG4440 intoG1519 theG3588 city.G4172</span></p>  
+<p class="w3-justify"><span class="w3-opacity w3-small">15</span> <span>ForG1161 withoutG1854 are dogs,G2965 andG2532 sorcerers,G5333 andG2532 whoremongers,G4205 andG2532 murderers,G5406 andG2532 idolaters,G1496 andG2532 whosoeverG3956 lovethG5368 andG2532 makethG4160 a lie.G5579</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">16</span> <span><span class="w3-text-red">IG1473 JesusG2424 have sentG3992 mineG3450 angelG32 to testifyG3140 unto youG5213 these thingsG5023 inG1909 theG3588 churches.G1577 IG1473 amG1510 theG3588 rootG4491 andG2532 theG3588 offspringG1085 of David,G1138 and theG3588 brightG2986 andG2532 morningG3720 star.G792</span></span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">17</span> <span>AndG2532 theG3588 SpiritG4151 andG2532 theG3588 brideG3565 say,G3004 Come.G2064 AndG2532 let him that hearethG191 say,G2036 Come.G2064 AndG2532 let him that is athirstG1372 come.G2064 AndG2532 whosoeverG3588 will,G2309 let him takeG2983 theG3588 waterG5204 of lifeG2222 freely.G1432</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">18</span> <span>ForG1063 I testifyG4828 unto every manG3956 that hearethG191 theG3588 wordsG3056 of theG3588 prophecyG4394 of thisG5127 book,G975 IfG1437 any manG5100 shall addG2007 untoG4314 these things,G5023 GodG2316 shall addG2007 untoG1909 himG846 theG3588 plaguesG4127 that are writtenG1125 inG1722 thisG5129 book:G975</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">19</span> <span>AndG2532 ifG1437 any manG5100 shall take awayG851 fromG575 theG3588 wordsG3056 of the bookG976 of thisG5026 prophecy,G4394 GodG2316 shall take awayG851 hisG846 partG3313 out ofG575 the bookG976 of life,G2222 andG2532 out ofG1537 theG3588 holyG40 city,G4172 andG2532 from the things which are writtenG1125 inG1722 thisG5129 book.G975</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">20</span> <span>He which testifiethG3140 these thingsG5023 saith,G3004 <span class="w3-text-red">SurelyG3483 I comeG2064 quickly.G5035</span> Amen.G281 Even so,G3483 come,G2064 LordG2962 Jesus.G2424</span></p>
+<p class="w3-justify"><span class="w3-opacity w3-small">21</span> <span>TheG3588 graceG5485 of ourG2257 LordG2962 JesusG2424 ChristG5547 be withG3326 youG5216 all.G3956 Amen.G281</span></p>
+    
+    
+    
+    
+    
+    
+    
+    
+    <a href=""><i class="w3-btn w3-bar-item w3-margin-center w3-center material-icons w3-text-white " style="font-size:32px">arrow_back</i></a>
+    <a href="/2Pet.index.html"><i class="w3-btn w3-bar-item w3-margin-center w3-center material-icons w3-text-white " style="font-size:32px">arrow_forward</i></a>
+      
+    
+    
+    <span class="w3-text-red"></span>
+    <span class="w3-text-red"></span>   
+
+    <p class="w3-justify"><span class="w3-opacity w3-small"></span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small"></span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small"></span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small"></span></p>
+    <p class="w3-justify"><span class="w3-opacity w3-small"></span></p>
+    
+
+    <p class="w3-justify"><span class="w3-text-red"><strong></strong></span></p>   
+    
+
+    <p class="w3-justify"></p>   
+    
+
+    <p class="w3-justify"></p>
+      
+    
+    <span class="w3-text-red"></span>
+    <span class="w3-text-red"></span> 
+    <span class="w3-text-red"></span> 
+    <span class="w3-text-red"></span> 
+    
+    <p class="w3-justify"><strong></strong></p>
+        
+       
+    <p class="w3-justify"></p>   
+  
+
+    <p class="w3-justify"></p>   
+    
+
+    <p class="w3-justify"></p>   
+   
+
+    <p class="w3-justify"></p>
+
+    
+    <p class="w3-justify"></p>
+    
+    
+    <p class="w3-justify"></p>   
+    
+
+    <p class="w3-justify"></p>   
+  
+
+    <p class="w3-justify"></p>   
+    
+
+    <p class="w3-justify"></p>   
+   
+
+    <p class="w3-justify"></p>
+
+    
+    <p class="w3-justify"></p>
+    
+    
+    <p class="w3-justify"></p>   
+    
+
+    <p class="w3-justify"></p>   
+  
+
+    <p class="w3-justify"></p>   
+    
+
+    <p class="w3-justify"></p>   
+   
+
+    <p class="w3-justify"></p>
+    
+    
+
+
+
+
+</div>
+</div>
+
+<div class="w3-bottom">
+  <div class="w3-bar w3-card w3-center w3-xlarge" style="background-image: url(redrock.png); background-size: cover;">
+    
+    <audio class="w3-padding w3-xxlarge" controls style="background-image: url(redrock.png); background-size: cover;">
+      <source src="matt4.mp3" type="audio/mpeg">
+     </audio>
+   
+    
+</div>
+</div>
+    
+<!-- STRONG'S MODAL -->
+<div id="strongsModal" class="w3-modal" onclick="closeStrongsModal(event)">
+  <div class="w3-modal-content w3-animate-top w3-card-4 w3-round-xlarge strongs-modal">
+    <header class="w3-container w3-teal w3-round-top">
+      <span onclick="document.getElementById('strongsModal').style.display='none'"
+            class="w3-button w3-display-topright">&times;</span>
+      <h3 id="strongsHeader">Strong's Definition</h3>
+    </header>
+
+    <div class="w3-container w3-padding">
+      <p class="lemma" id="strongsLemma"></p>
+      <p class="translit" id="strongsTranslit"></p>
+
+      <p class="section-title">Strong's Number:</p>
+      <p id="strongsCode"></p>
+
+      <p class="section-title">Strong's Definition:</p>
+      <p id="strongsDef"></p>
+
+      <p class="section-title">KJV Definition / Usage:</p>
+      <p id="strongsKJV"></p>
+    </div>
+
+    <footer class="w3-container w3-teal w3-round-bottom">
+      <button class="w3-button w3-small w3-teal w3-text-white w3-right"
+              onclick="document.getElementById('strongsModal').style.display='none'">
+        Close
+      </button>
+    </footer>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+<!-- Second Grid 
+<div class="w3-row-padding w3-light-grey w3-padding-64 w3-container">
+  <div class="w3-content">
+    <div class="w3-third w3-center">
+      <i class="fa fa-coffee w3-padding-64 w3-text-red w3-margin-right"></i>
+    </div>
+    <div class="w3-twothird">
+      <h1>Lorem Ipsum</h1>
+      <h5 class="w3-padding-32">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</h5>
+      <p class="w3-text-grey">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint
+        occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+        laboris nisi ut aliquip ex ea commodo consequat.</p>
+    </div>
+  </div>
+</div>
+<div class="w3-container w3-black w3-center w3-opacity w3-padding-64">
+    <h1 class="w3-margin w3-xlarge">Quote of the day: live life</h1>
+</div>
+-->
+<!-- Footer 
+<footer class="w3-container w3-padding-64 w3-center w3-opacity">  
+  <div class="w3-xlarge w3-padding-32">
+    <i class="fa fa-facebook-official w3-hover-opacity"></i>
+    <i class="fa fa-instagram w3-hover-opacity"></i>
+    <i class="fa fa-snapchat w3-hover-opacity"></i>
+    <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+    <i class="fa fa-twitter w3-hover-opacity"></i>
+    <i class="fa fa-linkedin w3-hover-opacity"></i>
+ </div>
+ <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
+</footer>
+-->
+<script src="script.js"></script>
+<script>
+// Used to toggle the menu on small screens when clicking on the menu button
+function myFunction() {
+  var x = document.getElementById("navDemo");
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+}
+</script>
+
+</body>
+</html>

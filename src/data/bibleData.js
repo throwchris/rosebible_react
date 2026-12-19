@@ -32,6 +32,7 @@ import firstCorinthians from './1corinthians.json';
 import secondCorinthians from './2corinthians.json';
 import hebrews from './hebrews.json';
 import romans from './romans.json';
+import revelation from './revelation.json'
 
 export const bibleData = {
 
@@ -69,6 +70,7 @@ export const bibleData = {
     "1 John": firstJohn,
     "2 John": secondJohn,
     "3 John": thirdJohn,
-    Jude: jude
+    Jude: jude,
+    Revelation: revelation
 
 };
