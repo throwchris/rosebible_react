@@ -21,6 +21,23 @@ function BibleReader({ chapter, paragraphMode, fontSize }) {
 
     }, [chapter]);
 
+    function handleCopy(event) {
+        const selection = window.getSelection();
+
+        if (!selection || selection.isCollapsed) {
+            return;
+        }
+
+        const plainText = selection.toString();
+
+        event.clipboardData.setData(
+            'text/plain',
+            plainText
+        );
+
+        event.preventDefault();
+    }
+
 
     // DISPLAY SCRIPTURE
 
@@ -29,6 +46,7 @@ function BibleReader({ chapter, paragraphMode, fontSize }) {
         <div
             className="scripture-container"
             ref={scriptureRef}
+            onCopy={handleCopy}
             style={{ fontSize: `${fontSize}px` }}
         >
 

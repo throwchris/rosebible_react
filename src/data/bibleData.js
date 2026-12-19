@@ -29,6 +29,7 @@ import firstTimothy from './1timothy.json';
 import galatians from './galatians.json';
 import ephesians from './ephesians.json';
 import firstCorinthians from './1corinthians.json';
+import secondCorinthians from './2corinthians.json';
 
 export const bibleData = {
 
@@ -47,6 +48,7 @@ export const bibleData = {
     Luke: luke,
     John: john,
     "1 Corinthians": firstCorinthians,
+    "2 Corinthians": secondCorinthians,
     Galatians: galatians,
     Ephesians: ephesians,
     Philippians: philippians,

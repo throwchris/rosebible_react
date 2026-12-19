@@ -47,11 +47,6 @@ p {
   text-align: left;
 }
 
-.verse-number {
-  color: gray;
-  font-size: 12px;
-  margin-right: 5px;
-}
 
 .chapter-selector {
   text-align: center;
@@ -214,9 +209,10 @@ p {
 }
 
 .verse-number {
+  display: inline-block;
   color: var(--verse-number-color);
   font-size: 12px;
-  margin-right: 0;
+  margin-right: 3px;
   vertical-align: super;
 }
 
