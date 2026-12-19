@@ -23,6 +23,11 @@ import colossians from './colossians.json';
 import philippians from './philippians.json';
 import secondTimothy from './2timothy.json';
 import firstThessalonians from './1thessalonians.json';
+import firstJohn from './1john.json';
+import firstPeter from './1peter.json';
+import firstTimothy from './1timothy.json';
+import galatians from './galatians.json';
+import ephesians from './ephesians.json';
 
 export const bibleData = {
 
@@ -40,15 +45,20 @@ export const bibleData = {
     Mark: mark,
     Luke: luke,
     John: john,
+    Galatians: galatians,
+    Ephesians: ephesians,
     Philippians: philippians,
     Colossians: colossians,
     "1 Thessalonians": firstThessalonians,
     "2 Thessalonians": secondThessalonians,
+    "1 Timothy": firstTimothy,
     "2 Timothy": secondTimothy,
     Titus: titus,
     Philemon: philemon,
     James: james,
+    "1 Peter": firstPeter,
     "2 Peter": secondPeter,
+    "1 John": firstJohn,
     "2 John": secondJohn,
     "3 John": thirdJohn,
     Jude: jude
