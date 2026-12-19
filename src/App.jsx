@@ -10,6 +10,12 @@ import ChapterModal from './components/ChapterModal';
 import { saveSetting, loadSetting } from './utils/storage';
 import Toolbar from './components/Toolbar';
 import { getSeason } from './utils/seasons';
+import Footer from './components/Footer';
+import {
+    getPreviousChapter,
+    getNextChapter,
+    getChapterLabel
+} from './utils/chapterNavigation';
 
 
 const fontSizes = [16, 20, 24, 28];
@@ -72,6 +78,16 @@ function App() {
     const currentBook = bibleData[selectedBook];
 
     const chapter = currentBook.chapters[chapterIndex];
+
+    const previousChapter = getPreviousChapter(
+        selectedBook,
+        chapterIndex
+    );
+    
+    const nextChapter = getNextChapter(
+        selectedBook,
+        chapterIndex
+    );
 
     // SAVE READER PREFERENCES
 
@@ -173,6 +189,20 @@ function App() {
     
     }
 
+    function handleChapterNavigation(destination) {
+
+        if (!destination) {
+            return;
+        }
+    
+        setSelectedBook(destination.book);
+    
+        setChapterIndex(destination.chapterIndex);
+    
+        setTargetVerse(null);
+    
+    }
+
     function handleSearchSelect(result) {
 
         const book = bibleData[result.book];
@@ -251,6 +281,17 @@ function App() {
                 paragraphMode={paragraphMode}
                 fontSize={fontSizes[fontSizeIndex]}
             />
+
+<Footer
+    previousLabel={getChapterLabel(previousChapter)}
+    nextLabel={getChapterLabel(nextChapter)}
+    onPrevious={() =>
+        handleChapterNavigation(previousChapter)
+    }
+    onNext={() =>
+        handleChapterNavigation(nextChapter)
+    }
+/>
 
 
             {/* BOOK SELECTION MODAL */}

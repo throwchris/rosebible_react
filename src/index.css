@@ -862,5 +862,105 @@ body {
   }
 }
 
+/* ========================================
+   CHAPTER NAVIGATION FOOTER
+======================================== */
+
+.bible-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 80px;
+
+  flex-shrink: 0;
+
+  padding: 4px 15px;
+
+  border-top: 1px solid #a32c40;
+}
+
+/* Navigation arrows */
+
+.footer-nav-button {
+  background: transparent;
+  border: none;
+
+  color: #80caff;
+
+  font-size: 26px;
+
+  min-width: 44px;
+  min-height: 44px;
+
+  padding: 4px 12px;
+
+  cursor: pointer;
+
+  transition:
+      color 0.3s ease,
+      text-shadow 0.3s ease;
+}
+
+/* Hover effect */
+
+.footer-nav-button:hover:not(:disabled) {
+  color: #ffffff;
+
+  text-shadow:
+      0 0 5px #80caff,
+      0 0 12px #80caff;
+}
+
+/* Keyboard accessibility */
+
+.footer-nav-button:focus-visible {
+  outline: 2px solid #80caff;
+  border-radius: 5px;
+}
+
+/* Disabled arrows */
+
+.footer-nav-button:disabled {
+  opacity: 0.2;
+  cursor: default;
+}
+
+/* Light mode */
+
+.light-mode .footer-nav-button {
+  color: #0066cc;
+}
+
+.light-mode .footer-nav-button:hover:not(:disabled) {
+  color: #004499;
+  text-shadow: 0 0 8px #80caff;
+}
+
+/* Mobile devices */
+
+@media (max-width: 600px) {
+
+  .bible-footer {
+      padding: 2px 8px;
+  }
+
+  .footer-nav-button {
+      font-size: 22px;
+      padding: 4px 10px;
+  }
+
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .footer-nav-button {
+      transition: none;
+  }
+
+}
+
 
 
