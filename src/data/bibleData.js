@@ -17,6 +17,7 @@ import malachi from './malachi.json';
 import habakkuk from './habakkuk.json';
 import james from './james.json';
 import joel from './joel.json';
+import ezra from './ezra.json'
 import ruth from './ruth.json';
 import titus from './titus.json';
 import secondThessalonians from './2thessalonians.json';
@@ -42,6 +43,7 @@ export const bibleData = {
     Genesis: genesis,
     Exodus: exodus,
     Ruth: ruth,
+    Ezra: ezra,
     Joel: joel,
     Obadiah: obadiah,
     Jonah: jonah,
