@@ -13,6 +13,7 @@ import haggai from './haggai.json';
 import nahum from './nahum.json';
 import jonah from './jonah.json';
 import nehemiah from './nehemiah.json';
+import esther from './esther.json'
 import zephaniah from './zephaniah.json';
 import malachi from './malachi.json';
 import habakkuk from './habakkuk.json';
@@ -46,6 +47,7 @@ export const bibleData = {
     Ruth: ruth,
     Ezra: ezra,
     Nehemiah: nehemiah,
+    Esther: esther,
     Joel: joel,
     Obadiah: obadiah,
     Jonah: jonah,
