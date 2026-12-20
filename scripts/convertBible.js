@@ -248,17 +248,13 @@ function cleanStrongs(text) {
 
         removedStrongsCount += codes.length - 1;
 
-        if (match.startsWith('(')) {
-
-            return `(${codes[0]})`;
-
-        }
-
         return codes[0];
 
     });
 
-    return cleaned.replace(/\s+/g, ' ');
+    return cleaned
+    .replace(/\(\s*\)/g, '')
+    .replace(/\s+/g, ' ');
 
 }
 // EXTRACT RED-LETTER SEGMENTS

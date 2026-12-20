@@ -79,7 +79,9 @@ async function loadHebrewDictionary() {
 
 export function hideStrongs(text) {
 
-    return text.replace(/[GH]\d+/g, '');
+    return text
+        .replace(/\([GH]\d+\)|[GH]\d+/g, '')
+        .replace(/\(\s*\)/g, '');
 
 }
 
@@ -88,9 +90,14 @@ export function hideStrongs(text) {
 
 export function parseStrongs(text) {
 
-    return text.split(/(\s+)/).map((part) => {
+    const normalizedText = text.replace(
+        /\(\s*([GH]\d+)\s*\)/g,
+        '$1'
+    );
 
-        const match = part.match(/([GH]\d+)$/);
+    return normalizedText.split(/(\s+)/).map((part) => {
+
+        const match = part.match(/([GH]\d+)/);
 
         return {
 

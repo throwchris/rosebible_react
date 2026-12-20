@@ -25,6 +25,7 @@ import secondTimothy from './2timothy.json';
 import firstThessalonians from './1thessalonians.json';
 import firstJohn from './1john.json';
 import firstPeter from './1peter.json';
+import acts from './acts.json';
 import firstTimothy from './1timothy.json';
 import galatians from './galatians.json';
 import ephesians from './ephesians.json';
@@ -50,6 +51,7 @@ export const bibleData = {
     Mark: mark,
     Luke: luke,
     John: john,
+    Acts: acts,
     Romans: romans,
     "1 Corinthians": firstCorinthians,
     "2 Corinthians": secondCorinthians,
