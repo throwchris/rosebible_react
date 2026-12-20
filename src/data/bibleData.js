@@ -1,3 +1,4 @@
+import genesis from './genesis.json';
 import matthew from './matthew.json';
 import mark from './mark.json';
 import luke from './luke.json';
@@ -37,6 +38,7 @@ import revelation from './revelation.json'
 
 export const bibleData = {
 
+    Genesis: genesis,
     Ruth: ruth,
     Joel: joel,
     Obadiah: obadiah,
