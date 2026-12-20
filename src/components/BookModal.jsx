@@ -3,9 +3,13 @@ import { createPortal } from 'react-dom';
 import { oldTestament, newTestament } from '../data/books';
 import { bibleData } from '../data/bibleData';
 
-function BookModal({ onClose, onSelectBook }) {
+function BookModal({
+    onClose,
+    onSelectBook,
+    initialTestament = 'new'
+}) {
 
-    const [testament, setTestament] = useState('new');
+    const [testament, setTestament] = useState(initialTestament);
 
     const books = testament === 'old'
         ? oldTestament

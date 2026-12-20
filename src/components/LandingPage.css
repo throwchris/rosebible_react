@@ -1,0 +1,387 @@
+/* ========================================
+   ROSE BIBLE LANDING PAGE
+======================================== */
+
+.rose-landing {
+    --landing-background: #181818;
+    --landing-text: #f5f5f5;
+    --landing-accent: #80caff;
+    --landing-border: #a32c40;
+    --landing-hover: rgba(128, 202, 255, 0.08);
+
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: var(--landing-background);
+    color: var(--landing-text);
+}
+
+/* Light mode */
+
+.rose-landing.light-mode {
+    --landing-background: #ffffff;
+    --landing-text: #111111;
+    --landing-accent: #0066bb;
+    --landing-hover: rgba(0, 102, 187, 0.08);
+}
+
+/* Seasonal background */
+
+.rose-landing::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: var(--seasonal-background, none);
+    background-size: cover;
+    background-position: center;
+    opacity: 0.15;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ========================================
+   LANDING CARD
+======================================== */
+
+.rose-landing-card {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    box-sizing: border-box;
+    text-align: center;
+
+    background-color: var(--landing-background);
+    border: 1px solid var(--landing-border);
+    border-radius: 12px;
+
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ========================================
+   ROSE IMAGE AND TITLES
+======================================== */
+
+.rose-landing-image {
+    display: block;
+    width: 100px;
+    height: 120px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+
+    animation: roseLandingFade 2s ease-in-out;
+}
+
+@keyframes roseLandingFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.rose-landing-title {
+    font-size: 36px;
+    font-weight: 500;
+    margin: 0 0 8px;
+    color: var(--landing-text);
+}
+
+.rose-landing-subtitle {
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--landing-accent);
+    margin: 0 0 20px;
+}
+
+.rose-landing-divider {
+    width: 100%;
+    height: 1px;
+    background-color: var(--landing-border);
+    margin: 20px auto;
+}
+
+/* ========================================
+   ROSE IMAGE AND TITLES
+======================================== */
+
+.rose-landing-image {
+    display: block;
+    width: 100px;
+    height: 120px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+
+    animation: roseLandingFade 2s ease-in-out;
+}
+
+@keyframes roseLandingFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.rose-landing-title {
+    font-size: 36px;
+    font-weight: 500;
+    margin: 0 0 8px;
+    color: var(--landing-text);
+}
+
+.rose-landing-subtitle {
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--landing-accent);
+    margin: 0 0 20px;
+}
+
+.rose-landing-divider {
+    width: 100%;
+    height: 1px;
+    background-color: var(--landing-border);
+    margin: 20px auto;
+}
+
+/* ========================================
+   LANDING SCRIPTURE
+======================================== */
+
+.rose-landing-scripture {
+    margin: 25px 0 30px;
+    padding: 0 10px;
+}
+
+.rose-landing-scripture p {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.7;
+    margin: 0 0 12px;
+}
+
+.rose-landing-scripture span {
+    font-size: 15px;
+    color: var(--landing-accent);
+}
+
+/* ========================================
+   TESTAMENT BUTTONS
+======================================== */
+
+.rose-landing-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.rose-landing-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+
+    background: transparent;
+    color: var(--landing-text);
+
+    border: 1px solid var(--landing-border);
+    border-radius: 8px;
+
+    font-family: inherit;
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.rose-landing-button span {
+    font-size: 22px;
+}
+
+.rose-landing-button small {
+    font-size: 14px;
+    color: var(--landing-accent);
+}
+
+.rose-landing-button:hover {
+    background-color: var(--landing-hover);
+    border-color: var(--landing-accent);
+
+    box-shadow:
+        0 0 8px rgba(128, 202, 255, 0.25),
+        0 0 15px rgba(128, 202, 255, 0.15);
+}
+
+.rose-landing-button:focus-visible,
+.rose-continue-button:focus-visible {
+    outline: 2px solid var(--landing-accent);
+    outline-offset: 3px;
+}
+
+/* ========================================
+   CONTINUE READING
+======================================== */
+
+.rose-continue-button {
+    width: 100%;
+    padding: 15px;
+    box-sizing: border-box;
+
+    background: transparent;
+    color: var(--landing-accent);
+
+    border: 1px solid var(--landing-accent);
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 17px;
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.rose-continue-button:hover {
+    background-color: var(--landing-hover);
+    box-shadow: 0 0 12px rgba(128, 202, 255, 0.25);
+}
+
+/* ========================================
+   LANDING FOOTER
+======================================== */
+
+.rose-landing-footer {
+    margin-top: 30px;
+    padding-top: 15px;
+
+    border-top: 1px solid var(--landing-border);
+
+    font-size: 13px;
+    opacity: 0.65;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 600px) {
+
+    .rose-landing {
+        padding: 12px;
+    }
+
+    .rose-landing-card {
+        padding: 20px;
+    }
+
+    .rose-landing-image {
+        width: 80px;
+        height: 95px;
+    }
+
+    .rose-landing-title {
+        font-size: 30px;
+    }
+
+    .rose-landing-subtitle {
+        font-size: 17px;
+    }
+
+    .rose-landing-scripture p {
+        font-size: 17px;
+    }
+
+    .rose-landing-button {
+        padding: 16px;
+    }
+
+    .rose-landing-button span {
+        font-size: 20px;
+    }
+
+    .rose-landing-footer {
+        font-size: 12px;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .rose-landing-image {
+        animation: none;
+    }
+
+    .rose-landing-button,
+    .rose-continue-button {
+        transition: none;
+    }
+}
+
+/* ========================================
+   LANDING PAGE DARK MODE TOGGLE
+======================================== */
+
+.rose-landing-card {
+    position: relative;
+}
+
+.rose-landing-theme-toggle {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    background: transparent;
+    border: none;
+
+    color: var(--landing-accent);
+    font-size: 22px;
+    cursor: pointer;
+
+    transition:
+        color 0.3s ease,
+        filter 0.3s ease;
+}
+
+.rose-landing-theme-toggle:hover {
+    filter: drop-shadow(0 0 6px var(--landing-accent));
+}
+
+.rose-landing-theme-toggle:focus-visible {
+    outline: 2px solid var(--landing-accent);
+    border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rose-landing-theme-toggle {
+        transition: none;
+    }
+}

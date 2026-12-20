@@ -3,6 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faMagnifyingGlass } from '@fortawesome/free-solid-svg-icons';
 
 import {
+    faHouse,
     faBookOpen,
     faListOl,
     faParagraph,
@@ -11,13 +12,12 @@ import {
     faMoon
 } from '@fortawesome/free-solid-svg-icons';
 
-
 function Toolbar({
     paragraphMode,
     darkMode,
     fontSize,
-    onOpenBooks,
-    onOpenChapters,
+    onGoHome,
+    onOpenBooks,    onOpenChapters,
     onToggleParagraph,
     onChangeFontSize,
     onToggleDarkMode,
@@ -28,7 +28,20 @@ function Toolbar({
 
         <div className="reader-toolbar">
 
-            {/* BOOK SELECTION */}
+    {/* HOME BUTTON */}
+
+    <button
+        type="button"
+        className="toolbar-button"
+        onClick={onGoHome}
+        title="Home"
+        aria-label="Return to Home Page"
+    >
+        <FontAwesomeIcon icon={faHouse} />
+    </button>
+
+
+    {/* BOOK SELECTION */}
 
             <button
                 className="toolbar-button"

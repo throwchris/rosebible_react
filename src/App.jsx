@@ -1,3 +1,4 @@
+import LandingPage from './components/LandingPage';
 import AmbientEffects from './components/AmbientEffects';
 import { getBookTitle } from './utils/bookTitles';
 import { bibleData } from './data/bibleData';
@@ -24,6 +25,10 @@ function App() {
 
     // STATE VARIABLES
     const season = getSeason();
+    const [showLandingPage, setShowLandingPage] = useState(true);
+
+const [selectedTestament, setSelectedTestament] = useState(null);
+const [pendingBook, setPendingBook] = useState(null);
     const [selectedBook, setSelectedBook] = useState(() => {
 
         const saved = loadSetting('selectedBook', 'Mark');
@@ -155,6 +160,99 @@ function App() {
 
     // EVENT HANDLER FUNCTIONS
 
+    function handleTestamentSelect(testament) {
+
+        setSelectedTestament(testament);
+    
+        setBookModalOpen(true);
+    
+    }
+
+    function handleLandingBookSelect(book) {
+
+        if (!bibleData[book]) {
+            return;
+        }
+    
+        setPendingBook(book);
+    
+        setBookModalOpen(false);
+    
+        setChapterModalOpen(true);
+    
+    }
+
+    function handleLandingChapterSelect(index) {
+
+        if (!pendingBook || !bibleData[pendingBook]) {
+            return;
+        }
+    
+        if (
+            !Number.isInteger(index) ||
+            index < 0 ||
+            index >= bibleData[pendingBook].chapters.length
+        ) {
+            return;
+        }
+    
+        setSelectedBook(pendingBook);
+    
+        setChapterIndex(index);
+    
+        setTargetVerse(null);
+    
+        setPendingBook(null);
+    
+        setChapterModalOpen(false);
+    
+        setSelectedTestament(null);
+    
+        setShowLandingPage(false);
+    
+    }
+
+    function handleLandingChapterClose() {
+
+        setChapterModalOpen(false);
+    
+        setPendingBook(null);
+    
+    }
+    
+    function handleContinueReading() {
+
+        setBookModalOpen(false);
+    
+        setChapterModalOpen(false);
+    
+        setPendingBook(null);
+    
+        setSelectedTestament(null);
+    
+        setShowLandingPage(false);
+    
+    }
+    
+    function handleGoHome() {
+
+        setBookModalOpen(false);
+    
+        setChapterModalOpen(false);
+    
+        setShowSearchModal(false);
+    
+        setTargetVerse(null);
+    
+        setSelectedTestament(null);
+    
+        setPendingBook(null);
+    
+        setShowLandingPage(true);
+    
+    }
+
+
     function changeFontSize() {
 
         setFontSizeIndex(
@@ -228,6 +326,58 @@ function App() {
         setShowSearchModal(false);
 
     }
+
+// LANDING PAGE
+
+// LANDING PAGE
+
+if (showLandingPage) {
+
+    return (
+
+        <>
+
+            <LandingPage
+                darkMode={darkMode}
+                season={season}
+                onSelectTestament={handleTestamentSelect}
+                onContinueReading={handleContinueReading}
+                onToggleDarkMode={() => setDarkMode(!darkMode)}
+            />
+
+            {/* LANDING PAGE BOOK MODAL */}
+
+            {bookModalOpen && (
+
+                <BookModal
+                    initialTestament={selectedTestament || 'new'}
+                    onClose={() => setBookModalOpen(false)}
+                    onSelectBook={handleLandingBookSelect}
+                />
+
+            )}
+
+            {/* LANDING PAGE CHAPTER MODAL */}
+
+            {chapterModalOpen && pendingBook && (
+
+                <ChapterModal
+                    book={pendingBook}
+                    chapters={bibleData[pendingBook].chapters}
+                    chapterIndex={-1}
+                    onSelectChapter={handleLandingChapterSelect}
+                    onClose={handleLandingChapterClose}
+                />
+
+            )}
+
+        </>
+
+    );
+
+}
+
+
     // USER INTERFACE
 
     return (
@@ -250,6 +400,7 @@ function App() {
                     paragraphMode={paragraphMode}
                     darkMode={darkMode}
                     fontSize={fontSizes[fontSizeIndex]}
+                    onGoHome={handleGoHome}
 
                     onOpenBooks={() => setBookModalOpen(true)}
 
