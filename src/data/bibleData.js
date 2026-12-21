@@ -24,6 +24,7 @@ import ezra from './ezra.json'
 import daniel from './daniel.json';
 import hosea from './hosea.json';
 import ruth from './ruth.json';
+import zechariah from './zechariah.json';
 import lamentations from './lamentations.json';
 import amos from './amos.json';
 import micah from './micah.json';
@@ -68,6 +69,7 @@ export const bibleData = {
     Habakkuk: habakkuk,
     Zephaniah: zephaniah,
     Haggai: haggai,
+    Zechariah: zechariah,
     Malachi: malachi,
 
     Matthew: matthew,
