@@ -1,5 +1,6 @@
 import genesis from './genesis.json';
 import exodus from './exodus.json';
+import songOfSolomon from './songofsolomon.json';
 import matthew from './matthew.json';
 import mark from './mark.json';
 import luke from './luke.json';
@@ -47,6 +48,7 @@ export const bibleData = {
     Ruth: ruth,
     Ezra: ezra,
     Nehemiah: nehemiah,
+    "Song of Solomon": songOfSolomon,
     Esther: esther,
     Joel: joel,
     Obadiah: obadiah,
