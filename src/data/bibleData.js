@@ -21,6 +21,8 @@ import habakkuk from './habakkuk.json';
 import james from './james.json';
 import joel from './joel.json';
 import ezra from './ezra.json'
+import daniel from './daniel.json';
+import hosea from './hosea.json';
 import ruth from './ruth.json';
 import lamentations from './lamentations.json';
 import amos from './amos.json';
@@ -55,6 +57,8 @@ export const bibleData = {
     Lamentations: lamentations,
     Amos: amos,
     Esther: esther,
+    Daniel: daniel,
+    Hosea: hosea,
     Joel: joel,
     Micah: micah,
     Obadiah: obadiah,
