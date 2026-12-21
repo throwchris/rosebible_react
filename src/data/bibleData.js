@@ -22,6 +22,9 @@ import james from './james.json';
 import joel from './joel.json';
 import ezra from './ezra.json'
 import ruth from './ruth.json';
+import lamentations from './lamentations.json';
+import amos from './amos.json';
+import micah from './micah.json';
 import titus from './titus.json';
 import secondThessalonians from './2thessalonians.json';
 import secondPeter from './2peter.json';
@@ -49,10 +52,14 @@ export const bibleData = {
     Ezra: ezra,
     Nehemiah: nehemiah,
     "Song of Solomon": songOfSolomon,
+    Lamentations: lamentations,
+    Amos: amos,
     Esther: esther,
     Joel: joel,
+    Micah: micah,
     Obadiah: obadiah,
     Jonah: jonah,
+    Micah: micah,
     Nahum: nahum,
     Habakkuk: habakkuk,
     Zephaniah: zephaniah,
