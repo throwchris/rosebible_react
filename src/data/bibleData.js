@@ -24,6 +24,7 @@ import ezra from './ezra.json'
 import daniel from './daniel.json';
 import hosea from './hosea.json';
 import ruth from './ruth.json';
+import ecclesiastes from './ecclesiastes.json';
 import zechariah from './zechariah.json';
 import lamentations from './lamentations.json';
 import amos from './amos.json';
@@ -61,6 +62,7 @@ export const bibleData = {
     Daniel: daniel,
     Hosea: hosea,
     Joel: joel,
+    Ecclesiastes: ecclesiastes,
     Micah: micah,
     Obadiah: obadiah,
     Jonah: jonah,
