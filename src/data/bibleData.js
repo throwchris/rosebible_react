@@ -27,6 +27,7 @@ import ruth from './ruth.json';
 import ecclesiastes from './ecclesiastes.json';
 import zechariah from './zechariah.json';
 import lamentations from './lamentations.json';
+import judges from './judges.json';
 import amos from './amos.json';
 import micah from './micah.json';
 import titus from './titus.json';
@@ -52,6 +53,7 @@ export const bibleData = {
 
     Genesis: genesis,
     Exodus: exodus,
+    Judges: judges,
     Ruth: ruth,
     Ezra: ezra,
     Nehemiah: nehemiah,
