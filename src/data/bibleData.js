@@ -39,6 +39,7 @@ import ezekiel from './ezekiel.json';
 import ecclesiastes from './ecclesiastes.json';
 import zechariah from './zechariah.json';
 import lamentations from './lamentations.json';
+import jeremiah from './jeremiah.json';
 import judges from './judges.json';
 import amos from './amos.json';
 import micah from './micah.json';
@@ -81,6 +82,7 @@ export const bibleData = {
     Ezra: ezra,
     Nehemiah: nehemiah,
     "Song of Solomon": songOfSolomon,
+    Jeremiah: jeremiah,
     Lamentations: lamentations,
     Ezekiel: ezekiel,
     Amos: amos,
