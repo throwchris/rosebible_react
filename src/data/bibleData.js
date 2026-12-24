@@ -1,5 +1,15 @@
 import genesis from './genesis.json';
 import exodus from './exodus.json';
+import leviticus from './leviticus.json';
+import numbers from './numbers.json';
+import deuteronomy from './deuteronomy.json';
+import joshua from './joshua.json';
+import firstSamuel from './1samuel.json';
+import secondSamuel from './2samuel.json';
+import firstKings from './1kings.json';
+import secondKings from './2kings.json';
+import firstChronicles from './1chronicles.json';
+import secondChronicles from './2chronicles.json';
 import songOfSolomon from './songofsolomon.json';
 import matthew from './matthew.json';
 import mark from './mark.json';
@@ -53,7 +63,17 @@ export const bibleData = {
 
     Genesis: genesis,
     Exodus: exodus,
+    Leviticus: leviticus,
+    Numbers: numbers,
+    Deuteronomy: deuteronomy,
+    Joshua: joshua,
     Judges: judges,
+    "1 Samuel": firstSamuel,
+    "2 Samuel": secondSamuel,
+    "1 Kings": firstKings,
+    "2 Kings": secondKings,
+    "1 Chronicles": firstChronicles,
+    "2 Chronicles": secondChronicles,
     Ruth: ruth,
     Ezra: ezra,
     Nehemiah: nehemiah,
@@ -65,7 +85,6 @@ export const bibleData = {
     Hosea: hosea,
     Joel: joel,
     Ecclesiastes: ecclesiastes,
-    Micah: micah,
     Obadiah: obadiah,
     Jonah: jonah,
     Micah: micah,
