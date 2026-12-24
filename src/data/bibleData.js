@@ -34,6 +34,8 @@ import ezra from './ezra.json'
 import daniel from './daniel.json';
 import hosea from './hosea.json';
 import ruth from './ruth.json';
+import job from './job.json';
+import ezekiel from './ezekiel.json';
 import ecclesiastes from './ecclesiastes.json';
 import zechariah from './zechariah.json';
 import lamentations from './lamentations.json';
@@ -79,8 +81,10 @@ export const bibleData = {
     Nehemiah: nehemiah,
     "Song of Solomon": songOfSolomon,
     Lamentations: lamentations,
+    Ezekiel: ezekiel,
     Amos: amos,
     Esther: esther,
+    Job: job,
     Daniel: daniel,
     Hosea: hosea,
     Joel: joel,
