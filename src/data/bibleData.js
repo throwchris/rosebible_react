@@ -39,10 +39,12 @@ import ezekiel from './ezekiel.json';
 import ecclesiastes from './ecclesiastes.json';
 import zechariah from './zechariah.json';
 import lamentations from './lamentations.json';
+import isaiah from './isaiah.json';
 import jeremiah from './jeremiah.json';
 import judges from './judges.json';
 import amos from './amos.json';
 import micah from './micah.json';
+import psalms from './psalms.json';
 import proverbs from './proverbs.json';
 import titus from './titus.json';
 import secondThessalonians from './2thessalonians.json';
@@ -82,12 +84,14 @@ export const bibleData = {
     Ezra: ezra,
     Nehemiah: nehemiah,
     "Song of Solomon": songOfSolomon,
+    Isaiah: isaiah,
     Jeremiah: jeremiah,
     Lamentations: lamentations,
     Ezekiel: ezekiel,
     Amos: amos,
     Esther: esther,
     Job: job,
+    Psalms: psalms,
     Proverbs: proverbs,
     Daniel: daniel,
     Hosea: hosea,
