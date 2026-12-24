@@ -957,6 +957,46 @@ body {
   }
 
 }
+.book-button:not(:disabled) {
+  color: #ffffff;
+  font-weight: 600;
+
+  background: linear-gradient(
+      180deg,
+      #d93645 0%,
+      #c41229 46%,
+      #9d091c 49%,
+      #bd142a 100%
+  );
+
+  border: 1px solid #b71c2c;
+  border-radius: 8px;
+
+  box-shadow:
+      inset 0 1px 2px rgba(255, 255, 255, 0.4),
+      0 3px 5px rgba(0, 0, 0, 0.3);
+
+  transition: filter 0.2s ease;
+}
+
+.book-button:not(:disabled):hover {
+  filter: brightness(1.15);
+}
+
+.book-button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* White text on candy apple red book buttons */
+
+.book-modal .book-button,
+.book-modal .book-button:hover,
+.book-modal .book-button:active,
+.book-modal .book-button:focus {
+    color: #ffffff !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
 
 
 

@@ -2,7 +2,9 @@ import { useState, useEffect } from 'react';
 
 const images = [
     'rose.png',
-    'dove.png'
+    'dove.png',
+    'go-and-sin-no-more.png',
+    'no-weapon-formed.png'
 ];
 
 function AmbientEffects() {
