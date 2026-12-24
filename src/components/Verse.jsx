@@ -5,7 +5,7 @@ import {
     getStrongsLanguage
 } from '../utils/strongs';
 
-import greekDictionary from '../data/strongs-greek.json';
+
 import StrongsModal from './StrongsModal';
 
 
@@ -22,23 +22,10 @@ function Verse({ verse, paragraphMode }) {
 
         const language = getStrongsLanguage(word.strongs);
 
-        console.log('Clicked word:', word);
-        console.log('Strong language:', language);
-
-        if (language === 'Hebrew') {
+        if (language === 'Greek' || language === 'Hebrew') {
 
             setSelectedWord({
-                word: word,
-                definition: null
-            });
-
-        } else if (language === 'Greek') {
-
-            const definition = greekDictionary[word.strongs];
-
-            setSelectedWord({
-                word: word,
-                definition: definition || null
+                word: word
             });
 
         }
@@ -104,7 +91,6 @@ function Verse({ verse, paragraphMode }) {
 
                 <StrongsModal
                     word={selectedWord.word}
-                    definition={selectedWord.definition}
                     onClose={() => setSelectedWord(null)}
                 />
 

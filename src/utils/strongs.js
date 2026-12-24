@@ -148,3 +148,52 @@ export function getStrongsLanguage(strongNumber) {
     return null;
 
 }
+
+// GREEK DICTIONARY CACHE
+
+let greekLoadingPromise = null;
+
+
+// LOAD GREEK DICTIONARY
+
+async function loadGreekDictionary() {
+
+    if (!greekLoadingPromise) {
+
+        greekLoadingPromise = import(
+            '../data/strongs-greek.json'
+        ).then((module) => {
+
+            const dictionary = module.default;
+
+            console.log(
+                'Greek dictionary loaded:',
+                Object.keys(dictionary).length
+            );
+
+            return dictionary;
+
+        }).catch((error) => {
+
+            greekLoadingPromise = null;
+
+            throw error;
+
+        });
+
+    }
+
+    return greekLoadingPromise;
+
+}
+
+
+// GET GREEK STRONG'S ENTRY
+
+export async function getGreekStrongs(strongNumber) {
+
+    const dictionary = await loadGreekDictionary();
+
+    return dictionary[strongNumber] || null;
+
+}

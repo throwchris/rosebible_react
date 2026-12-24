@@ -1,18 +1,9 @@
-import { oldTestament, newTestament } from '../data/books';
-import { bibleData } from '../data/bibleData';
+import { availableBooks } from '../data/bookLoader';
+import { bookChapterCounts } from '../data/bookChapterCounts';
 
-// Combine both Testaments in biblical order
-const allBooks = [
-    ...oldTestament,
-    ...newTestament
-];
 
-// Only include books currently available
-const availableBooks = allBooks.filter(
-    book => bibleData[book]?.chapters?.length > 0
-);
+// GET PREVIOUS CHAPTER
 
-// Get the previous chapter
 export function getPreviousChapter(book, chapterIndex) {
 
     const bookIndex = availableBooks.indexOf(book);
@@ -22,6 +13,7 @@ export function getPreviousChapter(book, chapterIndex) {
     }
 
     // Previous chapter in the same book
+
     if (chapterIndex > 0) {
 
         return {
@@ -32,14 +24,14 @@ export function getPreviousChapter(book, chapterIndex) {
     }
 
     // Last chapter of the previous book
+
     if (bookIndex > 0) {
 
         const previousBook = availableBooks[bookIndex - 1];
 
         return {
             book: previousBook,
-            chapterIndex:
-                bibleData[previousBook].chapters.length - 1
+            chapterIndex: bookChapterCounts[previousBook] - 1
         };
 
     }
@@ -48,7 +40,9 @@ export function getPreviousChapter(book, chapterIndex) {
 
 }
 
-// Get the next chapter
+
+// GET NEXT CHAPTER
+
 export function getNextChapter(book, chapterIndex) {
 
     const bookIndex = availableBooks.indexOf(book);
@@ -57,9 +51,10 @@ export function getNextChapter(book, chapterIndex) {
         return null;
     }
 
-    const totalChapters = bibleData[book].chapters.length;
+    const totalChapters = bookChapterCounts[book];
 
     // Next chapter in the same book
+
     if (chapterIndex < totalChapters - 1) {
 
         return {
@@ -70,6 +65,7 @@ export function getNextChapter(book, chapterIndex) {
     }
 
     // First chapter of the next book
+
     if (bookIndex < availableBooks.length - 1) {
 
         return {
@@ -83,7 +79,9 @@ export function getNextChapter(book, chapterIndex) {
 
 }
 
-// Generate a readable navigation label
+
+// GENERATE CHAPTER LABEL
+
 export function getChapterLabel(destination) {
 
     if (!destination) {

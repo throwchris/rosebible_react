@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { createPortal } from 'react-dom';
 import { oldTestament, newTestament } from '../data/books';
-import { bibleData } from '../data/bibleData';
+import { isBookAvailable } from '../data/bookLoader';
 
 function BookModal({
     onClose,
@@ -64,7 +64,7 @@ function BookModal({
                         <button
                             key={book}
                             className="book-button"
-                            disabled={!bibleData[book]}
+                            disabled={!isBookAvailable(book)}
                             onClick={() => onSelectBook(book)}
                         >
                             {book}

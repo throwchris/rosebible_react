@@ -4,26 +4,52 @@ import { searchBible } from '../utils/searchBible';
 export default function SearchModal({ onClose, onSelect }) {
 
     const [query, setQuery] = useState('');
-
     const [results, setResults] = useState([]);
-
     const [hasSearched, setHasSearched] = useState(false);
+    const [isSearching, setIsSearching] = useState(false);
+    const [error, setError] = useState(null);
 
-    function handleSearch(event) {
+
+    // HANDLE SCRIPTURE SEARCH
+
+    async function handleSearch(event) {
 
         event.preventDefault();
 
-        if (!query.trim()) {
+        if (!query.trim() || isSearching) {
             return;
         }
 
-        const matches = searchBible(query);
+        setIsSearching(true);
+        setHasSearched(false);
+        setError(null);
+        setResults([]);
 
-        setResults(matches);
+        try {
 
-        setHasSearched(true);
+            const matches = await searchBible(query);
+
+            setResults(matches);
+            setHasSearched(true);
+
+        } catch (error) {
+
+            console.error(error);
+
+            setError(
+                'Unable to search scripture. Please try again.'
+            );
+
+        } finally {
+
+            setIsSearching(false);
+
+        }
 
     }
+
+
+    // SEARCH MODAL INTERFACE
 
     return (
 
@@ -35,7 +61,11 @@ export default function SearchModal({ onClose, onSelect }) {
 
                     <h2>Search Scripture</h2>
 
-                    <button onClick={onClose}>
+                    <button
+                        type="button"
+                        onClick={onClose}
+                        aria-label="Close search"
+                    >
                         ×
                     </button>
 
@@ -47,17 +77,41 @@ export default function SearchModal({ onClose, onSelect }) {
                         type="text"
                         placeholder="Search words or scripture..."
                         value={query}
+                        disabled={isSearching}
                         onChange={(event) => setQuery(event.target.value)}
                     />
 
-                    <button type="submit">
-                        Search
+                    <button
+                        type="submit"
+                        disabled={isSearching}
+                    >
+                        {isSearching ? 'Searching...' : 'Search'}
                     </button>
 
                 </form>
 
+                {isSearching && (
+
+                    <p role="status">
+                        Searching scripture...
+                    </p>
+
+                )}
+
+                {error && (
+
+                    <p role="alert">
+                        {error}
+                    </p>
+
+                )}
+
                 {hasSearched && (
-                    <p>{results.length} matching scriptures</p>
+
+                    <p>
+                        {results.length} matching scriptures
+                    </p>
+
                 )}
 
                 <div className="search-results">

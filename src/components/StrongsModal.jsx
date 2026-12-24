@@ -2,62 +2,53 @@ import { createPortal } from 'react-dom';
 import { useState, useEffect } from 'react';
 
 import {
+    getGreekStrongs,
     getHebrewStrongs,
     getStrongsLanguage
 } from '../utils/strongs';
 
-
-function StrongsModal({ word, definition, onClose }) {
-
-    // IDENTIFY LANGUAGE
+function StrongsModal({ word, onClose }) {
 
     const language = getStrongsLanguage(word.strongs);
 
     const isHebrew = language === 'Hebrew';
 
+    const [loadResult, setLoadResult] = useState(null);
 
-    // STATE VARIABLES
+    const loading = loadResult?.code !== word.strongs;
 
-    const [hebrewEntry, setHebrewEntry] = useState(null);
+    const entry = loading ? null : loadResult.entry;
 
-    const [loading, setLoading] = useState(isHebrew);
-
-    const [error, setError] = useState(null);
+    const error = loading ? null : loadResult.error;
 
 
-    // LOAD HEBREW DEFINITION
+    // LOAD STRONG'S DEFINITION
 
     useEffect(() => {
-
-        if (!isHebrew) {
-            return;
-        }
 
         let active = true;
 
         async function loadDefinition() {
 
-            setLoading(true);
-            setError(null);
-            setHebrewEntry(null);
-
             try {
 
-                const entry = await getHebrewStrongs(
-                    word.strongs
-                );
+                const definition = isHebrew
+                    ? await getHebrewStrongs(word.strongs)
+                    : await getGreekStrongs(word.strongs);
 
-                if (!active) {
-                    return;
-                }
+                if (active) {
 
-                if (!entry) {
+                    setLoadResult({
 
-                    setError('Hebrew definition not found.');
+                        code: word.strongs,
 
-                } else {
+                        entry: definition,
 
-                    setHebrewEntry(entry);
+                        error: definition
+                            ? null
+                            : `${language} definition not found.`
+
+                    });
 
                 }
 
@@ -65,16 +56,18 @@ function StrongsModal({ word, definition, onClose }) {
 
                 if (active) {
 
-                    setError('Unable to load Hebrew dictionary.');
-
                     console.error(err);
 
-                }
+                    setLoadResult({
 
-            } finally {
+                        code: word.strongs,
 
-                if (active) {
-                    setLoading(false);
+                        entry: null,
+
+                        error: `Unable to load ${language} dictionary.`
+
+                    });
+
                 }
 
             }
@@ -87,12 +80,12 @@ function StrongsModal({ word, definition, onClose }) {
             active = false;
         };
 
-    }, [word.strongs, isHebrew]);
+    }, [word.strongs, isHebrew, language]);
 
 
-    // PREPARE HEBREW DEFINITIONS
+    // HEBREW DEFINITIONS
 
-    const hebrewItems = hebrewEntry?.list?.item;
+    const hebrewItems = entry?.list?.item;
 
     const hebrewDefinitions = Array.isArray(hebrewItems)
         ? hebrewItems
@@ -101,16 +94,14 @@ function StrongsModal({ word, definition, onClose }) {
             : [];
 
 
-    // PREPARE HEBREW TRANSLATION NOTES
-
-    const hebrewNotes = Array.isArray(hebrewEntry?.note)
-        ? hebrewEntry.note
-        : hebrewEntry?.note
-            ? [hebrewEntry.note]
+    const hebrewNotes = Array.isArray(entry?.note)
+        ? entry.note
+        : entry?.note
+            ? [entry.note]
             : [];
 
     const hebrewTranslation = hebrewNotes.find(
-        (note) => note?.['@_type'] === 'translation'
+        note => note?.['@_type'] === 'translation'
     );
 
 
@@ -129,6 +120,7 @@ function StrongsModal({ word, definition, onClose }) {
             >
 
                 <button
+                    type="button"
                     className="modal-close"
                     onClick={onClose}
                     aria-label="Close"
@@ -142,104 +134,87 @@ function StrongsModal({ word, definition, onClose }) {
 
                 <p>{language}</p>
 
+                {loading ? (
 
-                {/* HEBREW DEFINITION */}
+                    <p role="status">
+                        Loading {language} dictionary...
+                    </p>
 
-                {isHebrew ? (
+                ) : error ? (
 
-                    loading ? (
+                    <p role="alert">{error}</p>
 
-                        <p>Loading Hebrew dictionary...</p>
+                ) : entry && isHebrew ? (
 
-                    ) : error ? (
+                    <>
 
-                        <p>{error}</p>
+                        <h2
+                            className="greek-word"
+                            lang="he"
+                            dir="rtl"
+                        >
+                            {entry.w?.['@_lemma']}
+                        </h2>
 
-                    ) : hebrewEntry ? (
+                        <h3>
+                            {entry.w?.['@_xlit']}
+                        </h3>
 
-                        <>
+                        <p>
+                            {entry.w?.['@_POS']}
+                        </p>
 
-                            <h2
-                                className="greek-word"
-                                lang="he"
-                                dir="rtl"
-                            >
-                                {hebrewEntry.w?.['@_lemma']}
-                            </h2>
+                        <hr />
 
-                            <h3>
-                                {hebrewEntry.w?.['@_xlit']}
-                            </h3>
+                        <h4>Definition</h4>
 
-                            <p>
-                                {hebrewEntry.w?.['@_POS']}
+                        {hebrewDefinitions.map((item, index) => (
+
+                            <p key={index}>
+                                {typeof item === 'string'
+                                    ? item
+                                    : item?.['#text'] || ''}
                             </p>
 
-                            <hr />
+                        ))}
 
-                            <h4>Definition</h4>
+                        <h4>KJV Definition</h4>
 
-                            {hebrewDefinitions.map(
-                                (item, index) => (
+                        <p>
+                            {typeof hebrewTranslation?.['#text'] === 'string'
+                                ? hebrewTranslation['#text']
+                                : 'Not available'}
+                        </p>
 
-                                    <p key={index}>
-                                        {typeof item === 'string'
-                                            ? item
-                                            : item?.['#text'] || ''}
-                                    </p>
+                    </>
 
-                                )
-                            )}
+                ) : entry ? (
 
-                            <h4>KJV Definition</h4>
+                    <>
 
-                            <p>
-                                {typeof hebrewTranslation?.['#text'] === 'string'
-                                    ? hebrewTranslation['#text']
-                                    : 'Not available'}
-                            </p>
+                        <h2 className="greek-word">
+                            {entry.lemma}
+                        </h2>
 
-                        </>
+                        <h3>{entry.translit}</h3>
 
-                    ) : null
+                        <hr />
 
-                ) : (
+                        <h4>Definition</h4>
 
-                    /* GREEK DEFINITION */
+                        <p>{entry.strongs_def}</p>
 
-                    definition ? (
+                        <h4>Derivation</h4>
 
-                        <>
+                        <p>{entry.derivation}</p>
 
-                            <h2 className="greek-word">
-                                {definition.lemma}
-                            </h2>
+                        <h4>KJV Definition</h4>
 
-                            <h3>{definition.translit}</h3>
+                        <p>{entry.kjv_def}</p>
 
-                            <hr />
+                    </>
 
-                            <h4>Definition</h4>
-
-                            <p>{definition.strongs_def}</p>
-
-                            <h4>Derivation</h4>
-
-                            <p>{definition.derivation}</p>
-
-                            <h4>KJV Definition</h4>
-
-                            <p>{definition.kjv_def}</p>
-
-                        </>
-
-                    ) : (
-
-                        <p>Greek definition not found.</p>
-
-                    )
-
-                )}
+                ) : null}
 
             </div>
 
