@@ -42,6 +42,7 @@ import lamentations from './lamentations.json';
 import judges from './judges.json';
 import amos from './amos.json';
 import micah from './micah.json';
+import proverbs from './proverbs.json';
 import titus from './titus.json';
 import secondThessalonians from './2thessalonians.json';
 import secondPeter from './2peter.json';
@@ -85,6 +86,7 @@ export const bibleData = {
     Amos: amos,
     Esther: esther,
     Job: job,
+    Proverbs: proverbs,
     Daniel: daniel,
     Hosea: hosea,
     Joel: joel,
