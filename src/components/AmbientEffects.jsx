@@ -29,11 +29,18 @@ function AmbientEffects() {
                     Math.floor(Math.random() * images.length)
                 ];
 
-                // Random horizontal position
-                const x = Math.random() * 60 + 20;
-
-                // Random vertical position
-                const y = Math.random() * 60 + 20;
+                const isTextImage = [
+                    'go-and-sin-no-more.png',
+                    'no-weapon-formed.png'
+                ].includes(image);
+                
+                const x = isTextImage
+                    ? 50
+                    : Math.random() * 60 + 20;
+                
+                const y = isTextImage
+                    ? 50
+                    : Math.random() * 60 + 20;
 
                 // Random image size
                 const size = Math.floor(
@@ -73,19 +80,22 @@ function AmbientEffects() {
 
             {effect && (
                 <img
-                    src={`${import.meta.env.BASE_URL}images/${effect.image}`}
-                    className="ambient-image"
-                    style={{
-                        left: `${effect.x}%`,
-                        top: `${effect.y}%`,
-                        transform: 'translate(-50%, -50%)',
-                        width: ['go-and-sin-no-more.png', 'no-weapon-formed.png'].includes(effect.image)
-    ? 'min(85vw, 450px)'
-    : `clamp(60px, ${effect.size / 10}vw, ${effect.size}px)`
-                    }}
-                    alt=""
-                    aria-hidden="true"
-                />
+                src={`${import.meta.env.BASE_URL}images/${effect.image}`}
+                className="ambient-image"
+                style={{
+                    left: `${effect.x}%`,
+                    top: `${effect.y}%`,
+                    transform: 'translate(-50%, -50%)',
+                    width: [
+                        'go-and-sin-no-more.png',
+                        'no-weapon-formed.png'
+                    ].includes(effect.image)
+                    ? 'min(72vw, 380px)'
+                        : `clamp(60px, ${effect.size / 10}vw, ${effect.size}px)`
+                }}
+                alt=""
+                aria-hidden="true"
+            />
             )}
 
         </div>
