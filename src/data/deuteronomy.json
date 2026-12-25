@@ -8649,7 +8649,15 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Moses,H4872 Behold,H2005 thy daysH3117 approachH7126 that thou must die:H4191 callH7121 Joshua,H3091 and present yourselvesH3320 in the tabernacleH168 of the congregation,H4150 that I may give him a charge.H6680 And MosesH4872 and JoshuaH3091 went,H1980 and presented themselvesH3320 in the tabernacleH168 of the congregation.H4150",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Moses,H4872 Behold,H2005 thy daysH3117 approachH7126 that thou must die:H4191 callH7121 Joshua,H3091 and present yourselvesH3320 in the tabernacleH168 of the congregation,H4150 that I may give him a charge.H6680 And MosesH4872 and JoshuaH3091 went,H1980 and presented themselvesH3320 in the tabernacleH168 of the congregation.H4150",
+                            "text": "And the LORDH3068 saidH559 untoH413 Moses,H4872 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Behold,H2005 thy daysH3117 approachH7126 that thou must die:H4191 callH7121 Joshua,H3091 and present yourselvesH3320 in the tabernacleH168 of the congregation,H4150 that I may give him a charge.H6680",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And MosesH4872 and JoshuaH3091 went,H1980 and presented themselvesH3320 in the tabernacleH168 of the congregation.H4150",
                             "redLetter": false
                         }
                     ]
@@ -8669,8 +8677,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Moses,H4872 Behold,H2009 thou shalt sleepH7901 withH5973 thy fathers;H1 and thisH2088 peopleH5971 will rise up,H6965 and go a whoringH2181 afterH310 the godsH430 of the strangersH5236 of the land,H776 whitherH834 theyH1931 goH935 to be amongH7130 them, and will forsakeH5800 me, and breakH6565 my covenantH1285 whichH834 I have madeH3772 withH854 them.",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Moses,H4872 Behold,H2009 thou shalt sleepH7901 withH5973 thy fathers;H1 and thisH2088 peopleH5971 will rise up,H6965 and go a whoringH2181 afterH310 the godsH430 of the strangersH5236 of the land,H776 whitherH834 theyH1931 goH935 to be amongH7130 them, and will forsakeH5800 me, and breakH6565 my covenantH1285 whichH834 I have madeH3772 withH854 them.",
+                            "text": "And the LORDH3068 saidH559 untoH413 Moses,H4872 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Behold,H2009 thou shalt sleepH7901 withH5973 thy fathers;H1 and thisH2088 peopleH5971 will rise up,H6965 and go a whoringH2181 afterH310 the godsH430 of the strangersH5236 of the land,H776 whitherH834 theyH1931 goH935 to be amongH7130 them, and will forsakeH5800 me, and breakH6565 my covenantH1285 whichH834 I have madeH3772 withH854 them.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -8680,7 +8692,7 @@
                     "segments": [
                         {
                             "text": "Then my angerH639 shall be kindledH2734 against them in thatH1931 day,H3117 and I will forsakeH5800 them, and I will hideH5641 my faceH6440 fromH4480 them, and they shall beH1961 devoured,H398 and manyH7227 evilsH7451 and troublesH6869 shall befallH4672 them; so that they will sayH559 in thatH1931 day,H3117 Are notH3808 theseH428 evilsH7451 come uponH4672 us, becauseH5921 our GodH430 is notH369 amongH7130 us?",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -8690,7 +8702,7 @@
                     "segments": [
                         {
                             "text": "And IH595 will surely hideH5641 my faceH6440 in thatH1931 dayH3117 forH5921 allH3605 the evilsH7451 whichH834 they shall have wrought,H6213 in thatH3588 they are turnedH6437 untoH413 otherH312 gods.H430",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -8700,7 +8712,7 @@
                     "segments": [
                         {
                             "text": "NowH6258 therefore writeH3789 ye thisH2063 songH7892 for you, and teachH3925 it the childrenH1121 of Israel:H3478 putH7760 it in their mouths,H6310 thatH4616 thisH2063 songH7892 may beH1961 a witnessH5707 for me against the childrenH1121 of Israel.H3478",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -8710,7 +8722,7 @@
                     "segments": [
                         {
                             "text": "ForH3588 when I shall have broughtH935 them intoH413 the landH127 whichH834 I swareH7650 unto their fathers,H1 that flowethH2100 with milkH2461 and honey;H1706 and they shall have eatenH398 and filled themselves,H7646 and waxen fat;H1878 then will they turnH6437 untoH413 otherH312 gods,H430 and serveH5647 them, and provokeH5006 me, and breakH6565 my covenant.H1285",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -8720,7 +8732,7 @@
                     "segments": [
                         {
                             "text": "And it shall come to pass,H1961 whenH3588 manyH7227 evilsH7451 and troublesH6869 are befallenH4672 them, that thisH2063 songH7892 shall testifyH6030 againstH6440 them as a witness;H5707 forH3588 it shall notH3808 be forgottenH7911 out of the mouthsH4480 of their seed:H2233 forH3588 I knowH3045 their imaginationH3336 whichH834 theyH1931 go about,H6213 even now,H3117 beforeH2962 I have broughtH935 them intoH413 the landH776 whichH834 I sware.H7650",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -8739,8 +8751,12 @@
                     "text": "And he gaveH6680 JoshuaH3091 the sonH1121 of NunH5126 a charge, and said,H559 Be strongH2388 and of a good courage:H553 forH3588 thouH859 shalt bringH935 the childrenH1121 of IsraelH3478 intoH413 the landH776 whichH834 I swareH7650 unto them: and IH595 will beH1961 withH5973 thee.",
                     "segments": [
                         {
-                            "text": "And he gaveH6680 JoshuaH3091 the sonH1121 of NunH5126 a charge, and said,H559 Be strongH2388 and of a good courage:H553 forH3588 thouH859 shalt bringH935 the childrenH1121 of IsraelH3478 intoH413 the landH776 whichH834 I swareH7650 unto them: and IH595 will beH1961 withH5973 thee.",
+                            "text": "And he gaveH6680 JoshuaH3091 the sonH1121 of NunH5126 a charge, and said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Be strongH2388 and of a good courage:H553 forH3588 thouH859 shalt bringH935 the childrenH1121 of IsraelH3478 intoH413 the landH776 whichH834 I swareH7650 unto them: and IH595 will beH1961 withH5973 thee.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -9305,7 +9321,7 @@
                     "segments": [
                         {
                             "text": "Get thee upH5927 intoH413 thisH2088 mountainH2022 Abarim,H5682 unto mountH2022 Nebo,H5015 whichH834 is in the landH776 of Moab,H4124 thatH834 is overH5921 againstH6440 Jericho;H3405 and beholdH7200 the landH776 of Canaan,H3667 whichH834 IH589 giveH5414 unto the childrenH1121 of IsraelH3478 for a possession:H272",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -9315,7 +9331,7 @@
                     "segments": [
                         {
                             "text": "And dieH4191 in the mountH2022 whitherH834 thouH859 goest up,H5927 and be gatheredH622 untoH413 thy people;H5971 asH834 AaronH175 thy brotherH251 diedH4191 in mountH2022 Hor,H2023 and was gatheredH622 untoH413 his people:H5971",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -9325,7 +9341,7 @@
                     "segments": [
                         {
                             "text": "BecauseH5921 ye trespassedH4603 against me amongH8432 the childrenH1121 of IsraelH3478 at the watersH4325 of Meribah-Kadesh,H4809 in the wildernessH4057 of Zin;H6790 becauseH5921 ye sanctifiedH6942 me notH3808 in the midstH8432 of the childrenH1121 of Israel.H3478",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -9335,7 +9351,7 @@
                     "segments": [
                         {
                             "text": "YetH3588 thou shalt seeH7200 the landH776 beforeH4480 thee; but thou shalt notH3808 goH935 thitherH8033 untoH413 the landH776 whichH834 IH589 giveH5414 the childrenH1121 of Israel.H3478",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 }
@@ -9674,8 +9690,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 him, ThisH2063 is the landH776 whichH834 I swareH7650 unto Abraham,H85 unto Isaac,H3327 and unto Jacob,H3290 saying,H559 I will giveH5414 it unto thy seed:H2233 I have caused thee to seeH7200 it with thine eyes,H5869 but thou shalt notH3808 go overH5674 thither.H8033",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 him, ThisH2063 is the landH776 whichH834 I swareH7650 unto Abraham,H85 unto Isaac,H3327 and unto Jacob,H3290 saying,H559 I will giveH5414 it unto thy seed:H2233 I have caused thee to seeH7200 it with thine eyes,H5869 but thou shalt notH3808 go overH5674 thither.H8033",
+                            "text": "And the LORDH3068 saidH559 untoH413 him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "ThisH2063 is the landH776 whichH834 I swareH7650 unto Abraham,H85 unto Isaac,H3327 and unto Jacob,H3290 saying,H559 I will giveH5414 it unto thy seed:H2233 I have caused thee to seeH7200 it with thine eyes,H5869 but thou shalt notH3808 go overH5674 thither.H8033",
+                            "redLetter": true
                         }
                     ]
                 },

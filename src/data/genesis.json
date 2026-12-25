@@ -67,8 +67,12 @@
                     "text": "And GodH430 said,H559 Let there beH1961 a firmamentH7549 in the midstH8432 of the waters,H4325 and letH1961 it divideH914 the watersH4325 from the waters.H4325",
                     "segments": [
                         {
-                            "text": "And GodH430 said,H559 Let there beH1961 a firmamentH7549 in the midstH8432 of the waters,H4325 and letH1961 it divideH914 the watersH4325 from the waters.H4325",
+                            "text": "And GodH430 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Let there beH1961 a firmamentH7549 in the midstH8432 of the waters,H4325 and letH1961 it divideH914 the watersH4325 from the waters.H4325",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -97,7 +101,15 @@
                     "text": "And GodH430 said,H559 Let the watersH4325 underH4480 the heavenH8064 be gathered togetherH6960 untoH413 oneH259 place,H4725 and let the dryH3004 land appear:H7200 and it wasH1961 so.H3651",
                     "segments": [
                         {
-                            "text": "And GodH430 said,H559 Let the watersH4325 underH4480 the heavenH8064 be gathered togetherH6960 untoH413 oneH259 place,H4725 and let the dryH3004 land appear:H7200 and it wasH1961 so.H3651",
+                            "text": "And GodH430 said,H559 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Let the watersH4325 underH4480 the heavenH8064 be gathered togetherH6960 untoH413 oneH259 place,H4725 and let the dryH3004 land appear:H7200",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " and it wasH1961 so.H3651",
                             "redLetter": false
                         }
                     ]
@@ -117,7 +129,15 @@
                     "text": "And GodH430 said,H559 Let the earthH776 bring forthH1876 grass,H1877 the herbH6212 yieldingH2232 seed,H2233 and the fruitH6529 treeH6086 yieldingH6213 fruitH6529 after his kind,H4327 whoseH834 seedH2233 is in itself, uponH5921 the earth:H776 and it wasH1961 so.H3651",
                     "segments": [
                         {
-                            "text": "And GodH430 said,H559 Let the earthH776 bring forthH1876 grass,H1877 the herbH6212 yieldingH2232 seed,H2233 and the fruitH6529 treeH6086 yieldingH6213 fruitH6529 after his kind,H4327 whoseH834 seedH2233 is in itself, uponH5921 the earth:H776 and it wasH1961 so.H3651",
+                            "text": "And GodH430 said,H559 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Let the earthH776 bring forthH1876 grass,H1877 the herbH6212 yieldingH2232 seed,H2233 and the fruitH6529 treeH6086 yieldingH6213 fruitH6529 after his kind,H4327 whoseH834 seedH2233 is in itself, uponH5921 the earth:H776",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " and it wasH1961 so.H3651",
                             "redLetter": false
                         }
                     ]
@@ -147,8 +167,12 @@
                     "text": "And GodH430 said,H559 Let there beH1961 lightsH3974 in the firmamentH7549 of the heavenH8064 to divideH914 the dayH3117 fromH996 the night;H3915 and let them beH1961 for signs,H226 and for seasons,H4150 and for days,H3117 and years:H8141",
                     "segments": [
                         {
-                            "text": "And GodH430 said,H559 Let there beH1961 lightsH3974 in the firmamentH7549 of the heavenH8064 to divideH914 the dayH3117 fromH996 the night;H3915 and let them beH1961 for signs,H226 and for seasons,H4150 and for days,H3117 and years:H8141",
+                            "text": "And GodH430 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Let there beH1961 lightsH3974 in the firmamentH7549 of the heavenH8064 to divideH914 the dayH3117 fromH996 the night;H3915 and let them beH1961 for signs,H226 and for seasons,H4150 and for days,H3117 and years:H8141",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -157,7 +181,11 @@
                     "text": "And let them beH1961 for lightsH3974 in the firmamentH7549 of the heavenH8064 to give lightH215 uponH5921 the earth:H776 and it wasH1961 so.H3651",
                     "segments": [
                         {
-                            "text": "And let them beH1961 for lightsH3974 in the firmamentH7549 of the heavenH8064 to give lightH215 uponH5921 the earth:H776 and it wasH1961 so.H3651",
+                            "text": "And let them beH1961 for lightsH3974 in the firmamentH7549 of the heavenH8064 to give lightH215 uponH5921 the earth:H776",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " and it wasH1961 so.H3651",
                             "redLetter": false
                         }
                     ]
@@ -207,8 +235,12 @@
                     "text": "And GodH430 said,H559 Let the watersH4325 bring forth abundantlyH8317 the moving creatureH8318 that hath life,H5315 and fowlH5775 that may flyH5774 aboveH5921 the earthH776 inH5921 the openH6440 firmamentH7549 of heaven.H8064",
                     "segments": [
                         {
-                            "text": "And GodH430 said,H559 Let the watersH4325 bring forth abundantlyH8317 the moving creatureH8318 that hath life,H5315 and fowlH5775 that may flyH5774 aboveH5921 the earthH776 inH5921 the openH6440 firmamentH7549 of heaven.H8064",
+                            "text": "And GodH430 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Let the watersH4325 bring forth abundantlyH8317 the moving creatureH8318 that hath life,H5315 and fowlH5775 that may flyH5774 aboveH5921 the earthH776 inH5921 the openH6440 firmamentH7549 of heaven.H8064",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -227,8 +259,12 @@
                     "text": "And GodH430 blessedH1288 them, saying,H559 Be fruitful,H6509 and multiply,H7235 and fillH4390 the watersH4325 in the seas,H3220 and let fowlH5775 multiplyH7235 in the earth.H776",
                     "segments": [
                         {
-                            "text": "And GodH430 blessedH1288 them, saying,H559 Be fruitful,H6509 and multiply,H7235 and fillH4390 the watersH4325 in the seas,H3220 and let fowlH5775 multiplyH7235 in the earth.H776",
+                            "text": "And GodH430 blessedH1288 them, saying,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Be fruitful,H6509 and multiply,H7235 and fillH4390 the watersH4325 in the seas,H3220 and let fowlH5775 multiplyH7235 in the earth.H776",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -247,7 +283,15 @@
                     "text": "And GodH430 said,H559 Let the earthH776 bring forthH3318 the livingH2416 creatureH5315 after his kind,H4327 cattle,H929 and creeping thing,H7431 and beastH2416 of the earthH776 after his kind:H4327 and it wasH1961 so.H3651",
                     "segments": [
                         {
-                            "text": "And GodH430 said,H559 Let the earthH776 bring forthH3318 the livingH2416 creatureH5315 after his kind,H4327 cattle,H929 and creeping thing,H7431 and beastH2416 of the earthH776 after his kind:H4327 and it wasH1961 so.H3651",
+                            "text": "And GodH430 said,H559 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Let the earthH776 bring forthH3318 the livingH2416 creatureH5315 after his kind,H4327 cattle,H929 and creeping thing,H7431 and beastH2416 of the earthH776 after his kind:H4327",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " and it wasH1961 so.H3651",
                             "redLetter": false
                         }
                     ]
@@ -267,8 +311,12 @@
                     "text": "And GodH430 said,H559 Let us makeH6213 manH120 in our image,H6754 after our likeness:H1823 and let them have dominionH7287 over the fishH1710 of the sea,H3220 and over the fowlH5775 of the air,H8064 and over the cattle,H929 and over allH3605 the earth,H776 and over everyH3605 creeping thingH7431 that creepethH7430 uponH5921 the earth.H776",
                     "segments": [
                         {
-                            "text": "And GodH430 said,H559 Let us makeH6213 manH120 in our image,H6754 after our likeness:H1823 and let them have dominionH7287 over the fishH1710 of the sea,H3220 and over the fowlH5775 of the air,H8064 and over the cattle,H929 and over allH3605 the earth,H776 and over everyH3605 creeping thingH7431 that creepethH7430 uponH5921 the earth.H776",
+                            "text": "And GodH430 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Let us makeH6213 manH120 in our image,H6754 after our likeness:H1823 and let them have dominionH7287 over the fishH1710 of the sea,H3220 and over the fowlH5775 of the air,H8064 and over the cattle,H929 and over allH3605 the earth,H776 and over everyH3605 creeping thingH7431 that creepethH7430 uponH5921 the earth.H776",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -287,8 +335,12 @@
                     "text": "And GodH430 blessedH1288 them, and GodH430 saidH559 unto them, Be fruitful,H6509 and multiply,H7235 and replenishH4390 the earth,H776 and subdueH3533 it: and have dominionH7287 over the fishH1710 of the sea,H3220 and over the fowlH5775 of the air,H8064 and over everyH3605 living thingH2416 that movethH7430 uponH5921 the earth.H776",
                     "segments": [
                         {
-                            "text": "And GodH430 blessedH1288 them, and GodH430 saidH559 unto them, Be fruitful,H6509 and multiply,H7235 and replenishH4390 the earth,H776 and subdueH3533 it: and have dominionH7287 over the fishH1710 of the sea,H3220 and over the fowlH5775 of the air,H8064 and over everyH3605 living thingH2416 that movethH7430 uponH5921 the earth.H776",
+                            "text": "And GodH430 blessedH1288 them, and GodH430 saidH559 unto them, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Be fruitful,H6509 and multiply,H7235 and replenishH4390 the earth,H776 and subdueH3533 it: and have dominionH7287 over the fishH1710 of the sea,H3220 and over the fowlH5775 of the air,H8064 and over everyH3605 living thingH2416 that movethH7430 uponH5921 the earth.H776",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -297,8 +349,12 @@
                     "text": "And GodH430 said,H559 Behold,H2009 I have givenH5414 you everyH3605 herbH6212 bearingH2232 seed,H2233 whichH834 is uponH5921 the faceH6440 of allH3605 the earth,H776 and everyH3605 tree,H6086 in the whichH834 is the fruitH6529 of a treeH6086 yieldingH2232 seed;H2233 to you it shall beH1961 for meat.H402",
                     "segments": [
                         {
-                            "text": "And GodH430 said,H559 Behold,H2009 I have givenH5414 you everyH3605 herbH6212 bearingH2232 seed,H2233 whichH834 is uponH5921 the faceH6440 of allH3605 the earth,H776 and everyH3605 tree,H6086 in the whichH834 is the fruitH6529 of a treeH6086 yieldingH2232 seed;H2233 to you it shall beH1961 for meat.H402",
+                            "text": "And GodH430 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Behold,H2009 I have givenH5414 you everyH3605 herbH6212 bearingH2232 seed,H2233 whichH834 is uponH5921 the faceH6440 of allH3605 the earth,H776 and everyH3605 tree,H6086 in the whichH834 is the fruitH6529 of a treeH6086 yieldingH2232 seed;H2233 to you it shall beH1961 for meat.H402",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -307,7 +363,11 @@
                     "text": "And to everyH3605 beastH2416 of the earth,H776 and to everyH3605 fowlH5775 of the air,H8064 and to every thingH3605 that creepethH7430 uponH5921 the earth,H776 whereinH834 there is life,H5315 I have given everyH3605 greenH3418 herbH6212 for meat:H402 and it wasH1961 so.H3651",
                     "segments": [
                         {
-                            "text": "And to everyH3605 beastH2416 of the earth,H776 and to everyH3605 fowlH5775 of the air,H8064 and to every thingH3605 that creepethH7430 uponH5921 the earth,H776 whereinH834 there is life,H5315 I have given everyH3605 greenH3418 herbH6212 for meat:H402 and it wasH1961 so.H3651",
+                            "text": "And to everyH3605 beastH2416 of the earth,H776 and to everyH3605 fowlH5775 of the air,H8064 and to every thingH3605 that creepethH7430 uponH5921 the earth,H776 whereinH834 there is life,H5315 I have given everyH3605 greenH3418 herbH6212 for meat:H402",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " and it wasH1961 so.H3651",
                             "redLetter": false
                         }
                     ]
@@ -482,8 +542,12 @@
                     "text": "And the LORDH3068 GodH430 commandedH6680 the man,H120 saying,H559 Of everyH4480 treeH6086 of the gardenH1588 thou mayest freely eat:H398",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 GodH430 commandedH6680 the man,H120 saying,H559 Of everyH4480 treeH6086 of the gardenH1588 thou mayest freely eat:H398",
+                            "text": "And the LORDH3068 GodH430 commandedH6680 the man,H120 saying,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Of everyH4480 treeH6086 of the gardenH1588 thou mayest freely eat:H398",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -493,7 +557,7 @@
                     "segments": [
                         {
                             "text": "But of the treeH4480 of the knowledgeH1847 of goodH2896 and evil,H7451 thou shalt notH3808 eatH398 ofH4480 it: forH3588 in the dayH3117 that thou eatestH398 thereofH4480 thou shalt surely die.H4191",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -502,8 +566,12 @@
                     "text": "And the LORDH3068 GodH430 said,H559 It is notH3808 goodH2896 that the manH120 should beH1961 alone;H905 I will makeH6213 him an helpH5828 meet for him.H5048",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 GodH430 said,H559 It is notH3808 goodH2896 that the manH120 should beH1961 alone;H905 I will makeH6213 him an helpH5828 meet for him.H5048",
+                            "text": "And the LORDH3068 GodH430 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "It is notH3808 goodH2896 that the manH120 should beH1961 alone;H905 I will makeH6213 him an helpH5828 meet for him.H5048",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -667,8 +735,12 @@
                     "text": "And the LORDH3068 GodH430 calledH7121 untoH413 Adam,H121 and saidH559 unto him, WhereH335 art thou?",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 GodH430 calledH7121 untoH413 Adam,H121 and saidH559 unto him, WhereH335 art thou?",
+                            "text": "And the LORDH3068 GodH430 calledH7121 untoH413 Adam,H121 and saidH559 unto him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "WhereH335 art thou?",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -687,8 +759,12 @@
                     "text": "And he said,H559 WhoH4310 toldH5046 thee thatH3588 thouH859 wast naked?H5903 Hast thou eatenH398 ofH4480 the tree,H6086 whereofH834 I commandedH6680 thee that thou shouldest notH1115 eat?H398",
                     "segments": [
                         {
-                            "text": "And he said,H559 WhoH4310 toldH5046 thee thatH3588 thouH859 wast naked?H5903 Hast thou eatenH398 ofH4480 the tree,H6086 whereofH834 I commandedH6680 thee that thou shouldest notH1115 eat?H398",
+                            "text": "And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "WhoH4310 toldH5046 thee thatH3588 thouH859 wast naked?H5903 Hast thou eatenH398 ofH4480 the tree,H6086 whereofH834 I commandedH6680 thee that thou shouldest notH1115 eat?H398",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -707,7 +783,15 @@
                     "text": "And the LORDH3068 GodH430 saidH559 unto the woman,H802 WhatH4100 is thisH2063 that thou hast done?H6213 And the womanH802 said,H559 The serpentH5175 beguiledH5377 me, and I did eat.H398",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 GodH430 saidH559 unto the woman,H802 WhatH4100 is thisH2063 that thou hast done?H6213 And the womanH802 said,H559 The serpentH5175 beguiledH5377 me, and I did eat.H398",
+                            "text": "And the LORDH3068 GodH430 saidH559 unto the woman,H802 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "WhatH4100 is thisH2063 that thou hast done?H6213",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And the womanH802 said,H559 The serpentH5175 beguiledH5377 me, and I did eat.H398",
                             "redLetter": false
                         }
                     ]
@@ -717,8 +801,12 @@
                     "text": "And the LORDH3068 GodH430 saidH559 untoH413 the serpent,H5175 BecauseH3588 thou hast doneH6213 this,H2063 thouH859 art cursedH779 above allH4480 cattle,H929 and above everyH4480 beastH2416 of the field;H7704 uponH5921 thy bellyH1512 shalt thou go,H1980 and dustH6083 shalt thou eatH398 allH3605 the daysH3117 of thy life:H2416",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 GodH430 saidH559 untoH413 the serpent,H5175 BecauseH3588 thou hast doneH6213 this,H2063 thouH859 art cursedH779 above allH4480 cattle,H929 and above everyH4480 beastH2416 of the field;H7704 uponH5921 thy bellyH1512 shalt thou go,H1980 and dustH6083 shalt thou eatH398 allH3605 the daysH3117 of thy life:H2416",
+                            "text": "And the LORDH3068 GodH430 saidH559 untoH413 the serpent,H5175 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "BecauseH3588 thou hast doneH6213 this,H2063 thouH859 art cursedH779 above allH4480 cattle,H929 and above everyH4480 beastH2416 of the field;H7704 uponH5921 thy bellyH1512 shalt thou go,H1980 and dustH6083 shalt thou eatH398 allH3605 the daysH3117 of thy life:H2416",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -728,7 +816,7 @@
                     "segments": [
                         {
                             "text": "And I will putH7896 enmityH342 betweenH996 thee and the woman,H802 and betweenH996 thy seedH2233 and her seed;H2233 itH1931 shall bruiseH7779 thy head,H7218 and thouH859 shalt bruiseH7779 his heel.H6119",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -737,8 +825,12 @@
                     "text": "UntoH413 the womanH802 he said,H559 I will greatlyH7235 multiplyH7235 thy sorrowH6093 and thy conception;H2032 in sorrowH6089 thou shalt bring forthH3205 children;H1121 and thy desireH8669 shall be toH413 thy husband,H376 and heH1931 shall ruleH4910 over thee.",
                     "segments": [
                         {
-                            "text": "UntoH413 the womanH802 he said,H559 I will greatlyH7235 multiplyH7235 thy sorrowH6093 and thy conception;H2032 in sorrowH6089 thou shalt bring forthH3205 children;H1121 and thy desireH8669 shall be toH413 thy husband,H376 and heH1931 shall ruleH4910 over thee.",
+                            "text": "UntoH413 the womanH802 he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will greatlyH7235 multiplyH7235 thy sorrowH6093 and thy conception;H2032 in sorrowH6089 thou shalt bring forthH3205 children;H1121 and thy desireH8669 shall be toH413 thy husband,H376 and heH1931 shall ruleH4910 over thee.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -747,8 +839,12 @@
                     "text": "And unto AdamH121 he said,H559 BecauseH3588 thou hast hearkenedH8085 unto the voiceH6963 of thy wife,H802 and hast eatenH398 ofH4480 the tree,H6086 of whichH834 I commandedH6680 thee, saying,H559 Thou shalt notH3808 eatH398 ofH4480 it: cursedH779 is the groundH127 for thy sake;H5668 in sorrowH6093 shalt thou eatH398 of it allH3605 the daysH3117 of thy life;H2416",
                     "segments": [
                         {
-                            "text": "And unto AdamH121 he said,H559 BecauseH3588 thou hast hearkenedH8085 unto the voiceH6963 of thy wife,H802 and hast eatenH398 ofH4480 the tree,H6086 of whichH834 I commandedH6680 thee, saying,H559 Thou shalt notH3808 eatH398 ofH4480 it: cursedH779 is the groundH127 for thy sake;H5668 in sorrowH6093 shalt thou eatH398 of it allH3605 the daysH3117 of thy life;H2416",
+                            "text": "And unto AdamH121 he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "BecauseH3588 thou hast hearkenedH8085 unto the voiceH6963 of thy wife,H802 and hast eatenH398 ofH4480 the tree,H6086 of whichH834 I commandedH6680 thee, saying,H559 Thou shalt notH3808 eatH398 ofH4480 it: cursedH779 is the groundH127 for thy sake;H5668 in sorrowH6093 shalt thou eatH398 of it allH3605 the daysH3117 of thy life;H2416",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -758,7 +854,7 @@
                     "segments": [
                         {
                             "text": "ThornsH6975 also and thistlesH1863 shall it bring forthH6779 to thee; and thou shalt eatH398 the herbH6212 of the field;H7704",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -768,7 +864,7 @@
                     "segments": [
                         {
                             "text": "In the sweatH2188 of thy faceH639 shalt thou eatH398 bread,H3899 tillH5704 thou returnH7725 untoH413 the ground;H127 forH3588 out ofH4480 it wast thou taken:H3947 forH3588 dustH6083 thouH859 art, and untoH413 dustH6083 shalt thou return.H7725",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -797,8 +893,12 @@
                     "text": "And the LORDH3068 GodH430 said,H559 Behold,H2005 the manH120 is becomeH1961 as oneH259 ofH4480 us, to knowH3045 goodH2896 and evil:H7451 and now,H6258 lestH6435 he put forthH7971 his hand,H3027 and takeH3947 alsoH1571 of the treeH4480 of life,H2416 and eat,H398 and liveH2425 for ever:H5769",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 GodH430 said,H559 Behold,H2005 the manH120 is becomeH1961 as oneH259 ofH4480 us, to knowH3045 goodH2896 and evil:H7451 and now,H6258 lestH6435 he put forthH7971 his hand,H3027 and takeH3947 alsoH1571 of the treeH4480 of life,H2416 and eat,H398 and liveH2425 for ever:H5769",
+                            "text": "And the LORDH3068 GodH430 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Behold,H2005 the manH120 is becomeH1961 as oneH259 ofH4480 us, to knowH3045 goodH2896 and evil:H7451 and now,H6258 lestH6435 he put forthH7971 his hand,H3027 and takeH3947 alsoH1571 of the treeH4480 of life,H2416 and eat,H398 and liveH2425 for ever:H5769",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -882,8 +982,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Cain,H7014 WhyH4100 art thou wroth?H2734 and whyH4100 is thy countenanceH6440 fallen?H5307",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Cain,H7014 WhyH4100 art thou wroth?H2734 and whyH4100 is thy countenanceH6440 fallen?H5307",
+                            "text": "And the LORDH3068 saidH559 untoH413 Cain,H7014 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "WhyH4100 art thou wroth?H2734 and whyH4100 is thy countenanceH6440 fallen?H5307",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -893,7 +997,7 @@
                     "segments": [
                         {
                             "text": "IfH518 thou doest well,H3190 shalt thou notH3808 be accepted?H7613 and ifH518 thou doest notH3808 well,H3190 sinH2403 liethH7257 at the door.H6607 And untoH413 thee shall be his desire,H8669 and thouH859 shalt ruleH4910 over him.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -912,7 +1016,15 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Cain,H7014 WhereH335 is AbelH1893 thy brother?H251 And he said,H559 I knowH3045 not:H3808 Am IH595 my brother'sH251 keeper?H8104",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Cain,H7014 WhereH335 is AbelH1893 thy brother?H251 And he said,H559 I knowH3045 not:H3808 Am IH595 my brother'sH251 keeper?H8104",
+                            "text": "And the LORDH3068 saidH559 untoH413 Cain,H7014 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "WhereH335 is AbelH1893 thy brother?H251",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And he said,H559 I knowH3045 not:H3808 Am IH595 my brother'sH251 keeper?H8104",
                             "redLetter": false
                         }
                     ]
@@ -922,8 +1034,12 @@
                     "text": "And he said,H559 WhatH4100 hast thou done?H6213 the voiceH6963 of thy brother'sH251 bloodH1818 criethH6817 untoH413 me fromH4480 the ground.H127",
                     "segments": [
                         {
-                            "text": "And he said,H559 WhatH4100 hast thou done?H6213 the voiceH6963 of thy brother'sH251 bloodH1818 criethH6817 untoH413 me fromH4480 the ground.H127",
+                            "text": "And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "WhatH4100 hast thou done?H6213 the voiceH6963 of thy brother'sH251 bloodH1818 criethH6817 untoH413 me fromH4480 the ground.H127",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -933,7 +1049,7 @@
                     "segments": [
                         {
                             "text": "And nowH6258 art thouH859 cursedH779 fromH4480 the earth,H127 whichH834 hath openedH6475 her mouthH6310 to receiveH3947 thy brother'sH251 bloodH1818 from thy hand;H4480",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -943,7 +1059,7 @@
                     "segments": [
                         {
                             "text": "WhenH3588 thou tillestH5647 the ground,H127 it shall notH3808 henceforthH3254 yieldH5414 unto thee her strength;H3581 a fugitiveH5128 and a vagabondH5110 shalt thou beH1961 in the earth.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -972,7 +1088,15 @@
                     "text": "And the LORDH3068 saidH559 unto him, ThereforeH3651 whosoeverH3605 slayethH2026 Cain,H7014 vengeance shall be takenH5358 on him sevenfold.H7659 And the LORDH3068 setH7760 a markH226 upon Cain,H7014 lestH1115 anyH3605 findingH4672 him should killH5221 him.",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 unto him, ThereforeH3651 whosoeverH3605 slayethH2026 Cain,H7014 vengeance shall be takenH5358 on him sevenfold.H7659 And the LORDH3068 setH7760 a markH226 upon Cain,H7014 lestH1115 anyH3605 findingH4672 him should killH5221 him.",
+                            "text": "And the LORDH3068 saidH559 unto him, ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "ThereforeH3651 whosoeverH3605 slayethH2026 Cain,H7014 vengeance shall be takenH5358 on him sevenfold.H7659",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And the LORDH3068 setH7760 a markH226 upon Cain,H7014 lestH1115 anyH3605 findingH4672 him should killH5221 him.",
                             "redLetter": false
                         }
                     ]
@@ -1442,8 +1566,12 @@
                     "text": "And the LORDH3068 said,H559 My spiritH7307 shall notH3808 alwaysH5769 striveH1777 with man,H120 for that heH1931 alsoH7945 is flesh:H1320 yet his daysH3117 shall beH1961 an hundredH3967 and twentyH6242 years.H8141",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 said,H559 My spiritH7307 shall notH3808 alwaysH5769 striveH1777 with man,H120 for that heH1931 alsoH7945 is flesh:H1320 yet his daysH3117 shall beH1961 an hundredH3967 and twentyH6242 years.H8141",
+                            "text": "And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "My spiritH7307 shall notH3808 alwaysH5769 striveH1777 with man,H120 for that heH1931 alsoH7945 is flesh:H1320 yet his daysH3117 shall beH1961 an hundredH3967 and twentyH6242 years.H8141",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1482,8 +1610,12 @@
                     "text": "And the LORDH3068 said,H559 I will destroyH4229 manH120 whomH834 I have createdH1254 fromH4480 the faceH6440 of the earth;H127 both man,H4480 andH5704 beast,H929 andH5704 the creeping thing,H7431 andH5704 the fowlsH5775 of the air;H8064 forH3588 it repentethH5162 me thatH3588 I have madeH6213 them.",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 said,H559 I will destroyH4229 manH120 whomH834 I have createdH1254 fromH4480 the faceH6440 of the earth;H127 both man,H4480 andH5704 beast,H929 andH5704 the creeping thing,H7431 andH5704 the fowlsH5775 of the air;H8064 forH3588 it repentethH5162 me thatH3588 I have madeH6213 them.",
+                            "text": "And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will destroyH4229 manH120 whomH834 I have createdH1254 fromH4480 the faceH6440 of the earth;H127 both man,H4480 andH5704 beast,H929 andH5704 the creeping thing,H7431 andH5704 the fowlsH5775 of the air;H8064 forH3588 it repentethH5162 me thatH3588 I have madeH6213 them.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1542,8 +1674,12 @@
                     "text": "And GodH430 saidH559 unto Noah,H5146 The endH7093 of allH3605 fleshH1320 is comeH935 beforeH6440 me; forH3588 the earthH776 is filledH4390 with violenceH2555 through them;H4480 and, behold,H2009 I will destroyH7843 them withH854 the earth.H776",
                     "segments": [
                         {
-                            "text": "And GodH430 saidH559 unto Noah,H5146 The endH7093 of allH3605 fleshH1320 is comeH935 beforeH6440 me; forH3588 the earthH776 is filledH4390 with violenceH2555 through them;H4480 and, behold,H2009 I will destroyH7843 them withH854 the earth.H776",
+                            "text": "And GodH430 saidH559 unto Noah,H5146 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "The endH7093 of allH3605 fleshH1320 is comeH935 beforeH6440 me; forH3588 the earthH776 is filledH4390 with violenceH2555 through them;H4480 and, behold,H2009 I will destroyH7843 them withH854 the earth.H776",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1553,7 +1689,7 @@
                     "segments": [
                         {
                             "text": "MakeH6213 thee an arkH8392 of gopherH1613 wood;H6086 roomsH7064 shalt thou makeH6213 in the ark,H8392 and shalt pitchH3722 it withinH4480 and withoutH4480 with pitch.H3724",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1563,7 +1699,7 @@
                     "segments": [
                         {
                             "text": "And thisH2088 is the fashion whichH834 thou shalt makeH6213 it of: The lengthH753 of the arkH8392 shall be threeH7969 hundredH3967 cubits,H520 the breadthH7341 of it fiftyH2572 cubits,H520 and the heightH6967 of it thirtyH7970 cubits.H520",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1573,7 +1709,7 @@
                     "segments": [
                         {
                             "text": "A windowH6672 shalt thou makeH6213 to the ark,H8392 and inH413 a cubitH520 shalt thou finishH3615 it above;H4480 and the doorH6607 of the arkH8392 shalt thou setH7760 in the sideH6654 thereof; with lower,H8482 second,H8145 and thirdH7992 stories shalt thou makeH6213 it.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1583,7 +1719,7 @@
                     "segments": [
                         {
                             "text": "And, behold,H2009 I, even I,H589 do bringH935 a floodH3999 of watersH4325 uponH5921 the earth,H776 to destroyH7843 allH3605 flesh,H1320 whereinH834 is the breathH7307 of life,H2416 from underH4480 heaven;H8064 and every thingH3605 thatH834 is in the earthH776 shall die.H1478",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1593,7 +1729,7 @@
                     "segments": [
                         {
                             "text": "But withH854 thee will I establishH6965 my covenant;H1285 and thou shalt comeH935 intoH413 the ark,H8392 thou,H859 and thy sons,H1121 and thy wife,H802 and thy sons'H1121 wivesH802 withH854 thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1603,7 +1739,7 @@
                     "segments": [
                         {
                             "text": "And of everyH4480 living thingH2416 of allH4480 flesh,H1320 twoH8147 of everyH4480 sort shalt thou bringH935 intoH413 the ark,H8392 to keep them aliveH2421 withH854 thee; they shall beH1961 maleH2145 and female.H5347",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1613,7 +1749,7 @@
                     "segments": [
                         {
                             "text": "Of fowlsH4480 after their kind,H4327 and ofH4480 cattleH929 after their kind,H4327 of everyH4480 creeping thingH7431 of the earthH127 after his kind,H4327 twoH8147 of everyH4480 sort shall comeH935 untoH413 thee, to keep them alive.H2421",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1623,7 +1759,7 @@
                     "segments": [
                         {
                             "text": "And takeH3947 thouH859 unto thee of allH4480 foodH3978 thatH834 is eaten,H398 and thou shalt gatherH622 it toH413 thee; and it shall beH1961 for foodH402 for thee, and for them.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1647,8 +1783,12 @@
                     "text": "And the LORDH3068 saidH559 unto Noah,H5146 ComeH935 thouH859 and allH3605 thy houseH1004 intoH413 the ark;H8392 forH3588 thee have I seenH7200 righteousH6662 beforeH6440 me in thisH2088 generation.H1755",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 unto Noah,H5146 ComeH935 thouH859 and allH3605 thy houseH1004 intoH413 the ark;H8392 forH3588 thee have I seenH7200 righteousH6662 beforeH6440 me in thisH2088 generation.H1755",
+                            "text": "And the LORDH3068 saidH559 unto Noah,H5146 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "ComeH935 thouH859 and allH3605 thy houseH1004 intoH413 the ark;H8392 forH3588 thee have I seenH7200 righteousH6662 beforeH6440 me in thisH2088 generation.H1755",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1658,7 +1798,7 @@
                     "segments": [
                         {
                             "text": "Of everyH4480 cleanH2889 beastH929 thou shalt takeH3947 to thee by sevens,H7651 the maleH376 and his female:H802 and ofH4480 beastsH929 thatH834 are notH3808 cleanH2889 by two,H8147 the maleH376 and his female.H802",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1668,7 +1808,7 @@
                     "segments": [
                         {
                             "text": "Of fowlsH4480 alsoH1571 of the airH8064 by sevens,H7651 the maleH2145 and the female;H5347 to keep seedH2233 aliveH2421 uponH5921 the faceH6440 of allH3605 the earth.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1678,7 +1818,7 @@
                     "segments": [
                         {
                             "text": "ForH3588 yetH5750 sevenH7651 days,H3117 and IH595 will cause it to rainH4305 uponH5921 the earthH776 fortyH705 daysH3117 and fortyH705 nights;H3915 and everyH3605 living substanceH3351 thatH834 I have madeH6213 will I destroyH4229 from offH4480 the faceH6440 of the earth.H127",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2043,7 +2183,7 @@
                     "segments": [
                         {
                             "text": "Go forthH3318 ofH4480 the ark,H8392 thou,H859 and thy wife,H802 and thy sons,H1121 and thy sons'H1121 wivesH802 withH854 thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2053,7 +2193,7 @@
                     "segments": [
                         {
                             "text": "Bring forthH3318 withH854 thee everyH3605 living thingH2416 thatH834 is withH854 thee, of allH4480 flesh,H1320 both of fowl,H5775 and of cattle,H929 and of everyH3605 creeping thingH7431 that creepethH7430 uponH5921 the earth;H776 that they may breed abundantlyH8317 in the earth,H776 and be fruitful,H6509 and multiplyH7235 uponH5921 the earth.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2092,8 +2232,12 @@
                     "text": "And the LORDH3068 smelledH7306 a sweetH5207 savour;H7381 and the LORDH3068 saidH559 inH413 his heart,H3820 I will notH3808 againH3254 curseH7043 the groundH127 any moreH5750 for man's sake;H5668 forH3588 the imaginationH3336 of man'sH120 heartH3820 is evilH7451 from his youth;H4480 neitherH3808 will I againH3254 smiteH5221 any moreH5750 every thingH3605 living,H2416 asH834 I have done.H6213",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 smelledH7306 a sweetH5207 savour;H7381 and the LORDH3068 saidH559 inH413 his heart,H3820 I will notH3808 againH3254 curseH7043 the groundH127 any moreH5750 for man's sake;H5668 forH3588 the imaginationH3336 of man'sH120 heartH3820 is evilH7451 from his youth;H4480 neitherH3808 will I againH3254 smiteH5221 any moreH5750 every thingH3605 living,H2416 asH834 I have done.H6213",
+                            "text": "And the LORDH3068 smelledH7306 a sweetH5207 savour;H7381 and the LORDH3068 saidH559 inH413 his heart,H3820 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will notH3808 againH3254 curseH7043 the groundH127 any moreH5750 for man's sake;H5668 forH3588 the imaginationH3336 of man'sH120 heartH3820 is evilH7451 from his youth;H4480 neitherH3808 will I againH3254 smiteH5221 any moreH5750 every thingH3605 living,H2416 asH834 I have done.H6213",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2103,7 +2247,7 @@
                     "segments": [
                         {
                             "text": "WhileH5750 the earthH776 remaineth,H3605 seedtimeH2233 and harvest,H7105 and coldH7120 and heat,H2527 and summerH7019 and winter,H2779 and dayH3117 and nightH3915 shall notH3808 cease.H7673",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 }
@@ -2117,8 +2261,12 @@
                     "text": "And GodH430 blessedH1288 NoahH5146 and his sons,H1121 and saidH559 unto them, Be fruitful,H6509 and multiply,H7235 and replenishH4390 the earth.H776",
                     "segments": [
                         {
-                            "text": "And GodH430 blessedH1288 NoahH5146 and his sons,H1121 and saidH559 unto them, Be fruitful,H6509 and multiply,H7235 and replenishH4390 the earth.H776",
+                            "text": "And GodH430 blessedH1288 NoahH5146 and his sons,H1121 and saidH559 unto them, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Be fruitful,H6509 and multiply,H7235 and replenishH4390 the earth.H776",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2128,7 +2276,7 @@
                     "segments": [
                         {
                             "text": "And the fearH4172 of you and the dreadH2844 of you shall beH1961 uponH5921 everyH3605 beastH2416 of the earth,H776 and uponH5921 everyH3605 fowlH5775 of the air,H8064 upon allH3605 thatH834 movethH7430 upon the earth,H127 and upon allH3605 the fishesH1709 of the sea;H3220 into your handH3027 are they delivered.H5414",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2138,7 +2286,7 @@
                     "segments": [
                         {
                             "text": "EveryH3605 moving thingH7431 thatH834 livethH2416 shall beH1961 meatH402 for you; even as the greenH3418 herbH6212 have I givenH5414 you all things.H3605",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2148,7 +2296,7 @@
                     "segments": [
                         {
                             "text": "ButH389 fleshH1320 with the lifeH5315 thereof, which is the bloodH1818 thereof, shall ye notH3808 eat.H398",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2158,7 +2306,7 @@
                     "segments": [
                         {
                             "text": "And surelyH389 your bloodH1818 of your livesH5315 will I require;H1875 at the handH4480 of everyH3605 beastH2416 will I requireH1875 it, and at the handH4480 of man;H120 at the handH4480 of every man'sH376 brotherH251 will I requireH1875 the lifeH5315 of man.H120",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2168,7 +2316,7 @@
                     "segments": [
                         {
                             "text": "Whoso sheddethH8210 man'sH120 blood,H1818 by manH120 shall his bloodH1818 be shed:H8210 forH3588 in the imageH6754 of GodH430 madeH6213 he man.H120",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2178,7 +2326,7 @@
                     "segments": [
                         {
                             "text": "And you,H859 be ye fruitful,H6509 and multiply;H7235 bring forth abundantlyH8317 in the earth,H776 and multiplyH7235 therein.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2198,7 +2346,7 @@
                     "segments": [
                         {
                             "text": "And I,H589 behold,H2009 I establishH6965 my covenantH1285 withH854 you, and withH854 your seedH2233 afterH310 you;",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2208,7 +2356,7 @@
                     "segments": [
                         {
                             "text": "And withH854 everyH3605 livingH2416 creatureH5315 thatH834 is withH854 you, of the fowl,H5775 of the cattle,H929 and of everyH3605 beastH2416 of the earthH776 withH854 you; from allH4480 that go outH3318 of the ark,H8392 to everyH3605 beastH2416 of the earth.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2218,7 +2366,7 @@
                     "segments": [
                         {
                             "text": "And I will establishH6965 my covenantH1285 withH854 you; neitherH3808 shall allH3605 fleshH1320 be cut offH3772 any moreH5750 by the watersH4480 of a flood;H3999 neitherH3808 shall there any moreH5750 beH1961 a floodH3999 to destroyH7843 the earth.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2227,8 +2375,12 @@
                     "text": "And GodH430 said,H559 ThisH2063 is the tokenH226 of the covenantH1285 whichH834 IH589 makeH5414 betweenH996 me and you and everyH3605 livingH2416 creatureH5315 thatH834 is withH854 you, for perpetualH5769 generations:H1755",
                     "segments": [
                         {
-                            "text": "And GodH430 said,H559 ThisH2063 is the tokenH226 of the covenantH1285 whichH834 IH589 makeH5414 betweenH996 me and you and everyH3605 livingH2416 creatureH5315 thatH834 is withH854 you, for perpetualH5769 generations:H1755",
+                            "text": "And GodH430 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "ThisH2063 is the tokenH226 of the covenantH1285 whichH834 IH589 makeH5414 betweenH996 me and you and everyH3605 livingH2416 creatureH5315 thatH834 is withH854 you, for perpetualH5769 generations:H1755",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2238,7 +2390,7 @@
                     "segments": [
                         {
                             "text": "I do setH5414 my bowH7198 in the cloud,H6051 and it shall beH1961 for a tokenH226 of a covenantH1285 betweenH996 me and the earth.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2248,7 +2400,7 @@
                     "segments": [
                         {
                             "text": "And it shall come to pass,H1961 when I bringH6049 a cloudH6051 overH5921 the earth,H776 that the bowH7198 shall be seenH7200 in the cloud:H6051",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2258,7 +2410,7 @@
                     "segments": [
                         {
                             "text": "And I will rememberH2142 my covenant,H1285 whichH834 is betweenH996 me and you and everyH3605 livingH2416 creatureH5315 of allH3605 flesh;H1320 and the watersH4325 shall noH3808 moreH5750 becomeH1961 a floodH3999 to destroyH7843 allH3605 flesh.H1320",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2268,7 +2420,7 @@
                     "segments": [
                         {
                             "text": "And the bowH7198 shall beH1961 in the cloud;H6051 and I will look uponH7200 it, that I may rememberH2142 the everlastingH5769 covenantH1285 betweenH996 GodH430 and everyH3605 livingH2416 creatureH5315 of allH3605 fleshH1320 thatH834 is uponH5921 the earth.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2277,8 +2429,12 @@
                     "text": "And GodH430 saidH559 untoH413 Noah,H5146 ThisH2063 is the tokenH226 of the covenant,H1285 whichH834 I have establishedH6965 betweenH996 me and allH3605 fleshH1320 thatH834 is uponH5921 the earth.H776",
                     "segments": [
                         {
-                            "text": "And GodH430 saidH559 untoH413 Noah,H5146 ThisH2063 is the tokenH226 of the covenant,H1285 whichH834 I have establishedH6965 betweenH996 me and allH3605 fleshH1320 thatH834 is uponH5921 the earth.H776",
+                            "text": "And GodH430 saidH559 untoH413 Noah,H5146 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "ThisH2063 is the tokenH226 of the covenant,H1285 whichH834 I have establishedH6965 betweenH996 me and allH3605 fleshH1320 thatH834 is uponH5921 the earth.H776",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2787,8 +2943,12 @@
                     "text": "And the LORDH3068 said,H559 Behold,H2005 the peopleH5971 is one,H259 and they have allH3605 oneH259 language;H8193 and thisH2088 they beginH2490 to do:H6213 and nowH6258 nothingH3808 will be restrainedH1219 fromH4480 them, whichH834 they have imaginedH2161 to do.H6213",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 said,H559 Behold,H2005 the peopleH5971 is one,H259 and they have allH3605 oneH259 language;H8193 and thisH2088 they beginH2490 to do:H6213 and nowH6258 nothingH3808 will be restrainedH1219 fromH4480 them, whichH834 they have imaginedH2161 to do.H6213",
+                            "text": "And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Behold,H2005 the peopleH5971 is one,H259 and they have allH3605 oneH259 language;H8193 and thisH2088 they beginH2490 to do:H6213 and nowH6258 nothingH3808 will be restrainedH1219 fromH4480 them, whichH834 they have imaginedH2161 to do.H6213",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2798,7 +2958,7 @@
                     "segments": [
                         {
                             "text": "Go to,H3051 let us go down,H3381 and thereH8033 confoundH1101 their language,H8193 thatH834 they may notH3808 understandH8085 oneH376 another'sH7453 speech.H8193",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3062,8 +3222,12 @@
                     "text": "Now the LORDH3068 had saidH559 untoH413 Abram,H87 Get thee outH1980 of thy country,H4480 and from thy kindred,H4480 and from thy father's house,H4480 untoH413 a landH776 thatH834 I will shewH7200 thee:",
                     "segments": [
                         {
-                            "text": "Now the LORDH3068 had saidH559 untoH413 Abram,H87 Get thee outH1980 of thy country,H4480 and from thy kindred,H4480 and from thy father's house,H4480 untoH413 a landH776 thatH834 I will shewH7200 thee:",
+                            "text": "Now the LORDH3068 had saidH559 untoH413 Abram,H87 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Get thee outH1980 of thy country,H4480 and from thy kindred,H4480 and from thy father's house,H4480 untoH413 a landH776 thatH834 I will shewH7200 thee:",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3073,7 +3237,7 @@
                     "segments": [
                         {
                             "text": "And I will makeH6213 of thee a greatH1419 nation,H1471 and I will blessH1288 thee, and make thy name great;H1431 and thou shalt beH1961 a blessing:H1293",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3083,7 +3247,7 @@
                     "segments": [
                         {
                             "text": "And I will blessH1288 them that blessH1288 thee, and curseH779 him that cursethH7043 thee: and in thee shall allH3605 familiesH4940 of the earthH127 be blessed.H1288",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3122,7 +3286,15 @@
                     "text": "And the LORDH3068 appearedH7200 untoH413 Abram,H87 and said,H559 Unto thy seedH2233 will I giveH5414 thisH2063 land:H776 and thereH8033 buildedH1129 he an altarH4196 unto the LORD,H3068 who appearedH7200 untoH413 him.",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 appearedH7200 untoH413 Abram,H87 and said,H559 Unto thy seedH2233 will I giveH5414 thisH2063 land:H776 and thereH8033 buildedH1129 he an altarH4196 unto the LORD,H3068 who appearedH7200 untoH413 him.",
+                            "text": "And the LORDH3068 appearedH7200 untoH413 Abram,H87 and said,H559 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Unto thy seedH2233 will I giveH5414 thisH2063 land:H776",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " and thereH8033 buildedH1129 he an altarH4196 unto the LORD,H3068 who appearedH7200 untoH413 him.",
                             "redLetter": false
                         }
                     ]
@@ -3397,8 +3569,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Abram,H87 after thatH310 LotH3876 was separatedH6504 fromH4480 him, Lift upH5375 nowH4994 thine eyes,H5869 and lookH7200 fromH4480 the placeH4725 whereH834 thouH859 art northward,H6828 and southward,H5045 and eastward,H6924 and westward:H3220",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Abram,H87 after thatH310 LotH3876 was separatedH6504 fromH4480 him, Lift upH5375 nowH4994 thine eyes,H5869 and lookH7200 fromH4480 the placeH4725 whereH834 thouH859 art northward,H6828 and southward,H5045 and eastward,H6924 and westward:H3220",
+                            "text": "And the LORDH3068 saidH559 untoH413 Abram,H87 after thatH310 LotH3876 was separatedH6504 fromH4480 him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Lift upH5375 nowH4994 thine eyes,H5869 and lookH7200 fromH4480 the placeH4725 whereH834 thouH859 art northward,H6828 and southward,H5045 and eastward,H6924 and westward:H3220",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3408,7 +3584,7 @@
                     "segments": [
                         {
                             "text": "ForH3588 allH3605 the landH776 whichH834 thouH859 seest,H7200 to thee will I giveH5414 it, and to thy seedH2233 for ever.H5704",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3418,7 +3594,7 @@
                     "segments": [
                         {
                             "text": "And I will makeH7760 thy seedH2233 as the dustH6083 of the earth:H776 so thatH834 ifH518 a manH376 canH3201 numberH4487 the dustH6083 of the earth,H776 then shall thy seedH2233 alsoH1571 be numbered.H4487",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3428,7 +3604,7 @@
                     "segments": [
                         {
                             "text": "Arise,H6965 walkH1980 through the landH776 in the lengthH753 of it and in the breadthH7341 of it; forH3588 I will giveH5414 it unto thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3697,8 +3873,12 @@
                     "text": "AfterH310 theseH428 thingsH1697 the wordH1697 of the LORDH3068 cameH1961 untoH413 AbramH87 in a vision,H4236 saying,H559 FearH3372 not,H408 Abram:H87 IH595 am thy shield,H4043 and thy exceedingH3966 greatH7235 reward.H7939",
                     "segments": [
                         {
-                            "text": "AfterH310 theseH428 thingsH1697 the wordH1697 of the LORDH3068 cameH1961 untoH413 AbramH87 in a vision,H4236 saying,H559 FearH3372 not,H408 Abram:H87 IH595 am thy shield,H4043 and thy exceedingH3966 greatH7235 reward.H7939",
+                            "text": "AfterH310 theseH428 thingsH1697 the wordH1697 of the LORDH3068 cameH1961 untoH413 AbramH87 in a vision,H4236 saying,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "FearH3372 not,H408 Abram:H87 IH595 am thy shield,H4043 and thy exceedingH3966 greatH7235 reward.H7939",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3727,8 +3907,12 @@
                     "text": "And, behold,H2009 the wordH1697 of the LORDH3068 came untoH413 him, saying,H559 ThisH2088 shall notH3808 be thine heir;H3423 butH3588 he thatH834 shall come forthH3318 out of thine own bowelsH4480 shall be thine heir.H3423",
                     "segments": [
                         {
-                            "text": "And, behold,H2009 the wordH1697 of the LORDH3068 came untoH413 him, saying,H559 ThisH2088 shall notH3808 be thine heir;H3423 butH3588 he thatH834 shall come forthH3318 out of thine own bowelsH4480 shall be thine heir.H3423",
+                            "text": "And, behold,H2009 the wordH1697 of the LORDH3068 came untoH413 him, saying,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "ThisH2088 shall notH3808 be thine heir;H3423 butH3588 he thatH834 shall come forthH3318 out of thine own bowelsH4480 shall be thine heir.H3423",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3737,8 +3921,20 @@
                     "text": "And he brought him forthH3318 abroad,H2351 and said,H559 LookH5027 nowH4994 toward heaven,H8064 and tellH5608 the stars,H3556 ifH518 thou be ableH3201 to numberH5608 them: and he saidH559 unto him, SoH3541 shall thy seedH2233 be.H1961",
                     "segments": [
                         {
-                            "text": "And he brought him forthH3318 abroad,H2351 and said,H559 LookH5027 nowH4994 toward heaven,H8064 and tellH5608 the stars,H3556 ifH518 thou be ableH3201 to numberH5608 them: and he saidH559 unto him, SoH3541 shall thy seedH2233 be.H1961",
+                            "text": "And he brought him forthH3318 abroad,H2351 and said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "LookH5027 nowH4994 toward heaven,H8064 and tellH5608 the stars,H3556 ifH518 thou be ableH3201 to numberH5608 them:",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " and he saidH559 unto him, ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "SoH3541 shall thy seedH2233 be.H1961",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3757,8 +3953,12 @@
                     "text": "And he saidH559 untoH413 him, IH589 am the LORDH3068 thatH834 broughtH3318 thee out of UrH4480 of the Chaldees,H3778 to giveH5414 thee thisH2063 landH776 to inheritH3423 it.",
                     "segments": [
                         {
-                            "text": "And he saidH559 untoH413 him, IH589 am the LORDH3068 thatH834 broughtH3318 thee out of UrH4480 of the Chaldees,H3778 to giveH5414 thee thisH2063 landH776 to inheritH3423 it.",
+                            "text": "And he saidH559 untoH413 him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "IH589 am the LORDH3068 thatH834 broughtH3318 thee out of UrH4480 of the Chaldees,H3778 to giveH5414 thee thisH2063 landH776 to inheritH3423 it.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3777,8 +3977,12 @@
                     "text": "And he saidH559 untoH413 him, TakeH3947 me an heiferH5697 of three years old,H8027 and a she goatH5795 of three years old,H8027 and a ramH352 of three years old,H8027 and a turtledove,H8449 and a young pigeon.H1469",
                     "segments": [
                         {
-                            "text": "And he saidH559 untoH413 him, TakeH3947 me an heiferH5697 of three years old,H8027 and a she goatH5795 of three years old,H8027 and a ramH352 of three years old,H8027 and a turtledove,H8449 and a young pigeon.H1469",
+                            "text": "And he saidH559 untoH413 him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "TakeH3947 me an heiferH5697 of three years old,H8027 and a she goatH5795 of three years old,H8027 and a ramH352 of three years old,H8027 and a turtledove,H8449 and a young pigeon.H1469",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3817,8 +4021,12 @@
                     "text": "And he saidH559 unto Abram,H87 Know of a suretyH3045 thatH3588 thy seedH2233 shall beH1961 a strangerH1616 in a landH776 that is notH3808 theirs, and shall serveH5647 them; and they shall afflictH6031 them fourH702 hundredH3967 years;H8141",
                     "segments": [
                         {
-                            "text": "And he saidH559 unto Abram,H87 Know of a suretyH3045 thatH3588 thy seedH2233 shall beH1961 a strangerH1616 in a landH776 that is notH3808 theirs, and shall serveH5647 them; and they shall afflictH6031 them fourH702 hundredH3967 years;H8141",
+                            "text": "And he saidH559 unto Abram,H87 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Know of a suretyH3045 thatH3588 thy seedH2233 shall beH1961 a strangerH1616 in a landH776 that is notH3808 theirs, and shall serveH5647 them; and they shall afflictH6031 them fourH702 hundredH3967 years;H8141",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3828,7 +4036,7 @@
                     "segments": [
                         {
                             "text": "And alsoH1571 that nation,H1471 whomH834 they shall serve,H5647 will IH595 judge:H1777 and afterwardH310 shall they come outH3318 with greatH1419 substance.H7399",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3838,7 +4046,7 @@
                     "segments": [
                         {
                             "text": "And thouH859 shalt goH935 toH413 thy fathersH1 in peace;H7965 thou shalt be buriedH6912 in a goodH2896 old age.H7872",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3848,7 +4056,7 @@
                     "segments": [
                         {
                             "text": "But in the fourthH7243 generationH1755 they shall come hither again:H7725 forH3588 the iniquityH5771 of the AmoritesH567 is notH3808 yetH5704 full.H8003",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3867,8 +4075,12 @@
                     "text": "In the sameH1931 dayH3117 the LORDH3068 madeH3772 a covenantH1285 withH854 Abram,H87 saying,H559 Unto thy seedH2233 have I givenH5414 thisH2063 land,H776 from the riverH4480 of EgyptH4714 untoH5704 the greatH1419 river,H5104 the riverH5104 Euphrates:H6578",
                     "segments": [
                         {
-                            "text": "In the sameH1931 dayH3117 the LORDH3068 madeH3772 a covenantH1285 withH854 Abram,H87 saying,H559 Unto thy seedH2233 have I givenH5414 thisH2063 land,H776 from the riverH4480 of EgyptH4714 untoH5704 the greatH1419 river,H5104 the riverH5104 Euphrates:H6578",
+                            "text": "In the sameH1931 dayH3117 the LORDH3068 madeH3772 a covenantH1285 withH854 Abram,H87 saying,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Unto thy seedH2233 have I givenH5414 thisH2063 land,H776 from the riverH4480 of EgyptH4714 untoH5704 the greatH1419 river,H5104 the riverH5104 Euphrates:H6578",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3878,7 +4090,7 @@
                     "segments": [
                         {
                             "text": "The Kenites,H7017 and the Kenizzites,H7074 and the Kadmonites,H6935",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3888,7 +4100,7 @@
                     "segments": [
                         {
                             "text": "And the Hittites,H2850 and the Perizzites,H6522 and the Rephaims,H7497",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3898,7 +4110,7 @@
                     "segments": [
                         {
                             "text": "And the Amorites,H567 and the Canaanites,H3669 and the Girgashites,H1622 and the Jebusites.H2983",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 }
@@ -3982,7 +4194,15 @@
                     "text": "And he said,H559 Hagar,H1904 Sarai'sH8297 maid,H8198 whenceH335 camestH935 thou? and whitherH575 wilt thou go?H1980 And she said,H559 IH595 fleeH1272 from the faceH4480 of my mistressH1404 Sarai.H8297",
                     "segments": [
                         {
-                            "text": "And he said,H559 Hagar,H1904 Sarai'sH8297 maid,H8198 whenceH335 camestH935 thou? and whitherH575 wilt thou go?H1980 And she said,H559 IH595 fleeH1272 from the faceH4480 of my mistressH1404 Sarai.H8297",
+                            "text": "And he said,H559 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Hagar,H1904 Sarai'sH8297 maid,H8198 whenceH335 camestH935 thou? and whitherH575 wilt thou go?H1980",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And she said,H559 IH595 fleeH1272 from the faceH4480 of my mistressH1404 Sarai.H8297",
                             "redLetter": false
                         }
                     ]
@@ -3992,8 +4212,12 @@
                     "text": "And the angelH4397 of the LORDH3068 saidH559 unto her, ReturnH7725 toH413 thy mistress,H1404 and submit thyselfH6031 underH8478 her hands.H3027",
                     "segments": [
                         {
-                            "text": "And the angelH4397 of the LORDH3068 saidH559 unto her, ReturnH7725 toH413 thy mistress,H1404 and submit thyselfH6031 underH8478 her hands.H3027",
+                            "text": "And the angelH4397 of the LORDH3068 saidH559 unto her, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "ReturnH7725 toH413 thy mistress,H1404 and submit thyselfH6031 underH8478 her hands.H3027",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4002,8 +4226,12 @@
                     "text": "And the angelH4397 of the LORDH3068 saidH559 unto her, I will multiply thy seed exceedingly,H7235 that it shall notH3808 be numberedH5608 for multitude.H4480",
                     "segments": [
                         {
-                            "text": "And the angelH4397 of the LORDH3068 saidH559 unto her, I will multiply thy seed exceedingly,H7235 that it shall notH3808 be numberedH5608 for multitude.H4480",
+                            "text": "And the angelH4397 of the LORDH3068 saidH559 unto her, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will multiply thy seed exceedingly,H7235 that it shall notH3808 be numberedH5608 for multitude.H4480",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4012,8 +4240,12 @@
                     "text": "And the angelH4397 of the LORDH3068 saidH559 unto her, Behold,H2009 thou art with child,H2030 and shalt bearH3205 a son,H1121 and shalt callH7121 his nameH8034 Ishmael;H3458 becauseH3588 the LORDH3068 hath heardH8085 thy affliction.H6040",
                     "segments": [
                         {
-                            "text": "And the angelH4397 of the LORDH3068 saidH559 unto her, Behold,H2009 thou art with child,H2030 and shalt bearH3205 a son,H1121 and shalt callH7121 his nameH8034 Ishmael;H3458 becauseH3588 the LORDH3068 hath heardH8085 thy affliction.H6040",
+                            "text": "And the angelH4397 of the LORDH3068 saidH559 unto her, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Behold,H2009 thou art with child,H2030 and shalt bearH3205 a son,H1121 and shalt callH7121 his nameH8034 Ishmael;H3458 becauseH3588 the LORDH3068 hath heardH8085 thy affliction.H6040",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4023,7 +4255,7 @@
                     "segments": [
                         {
                             "text": "And heH1931 will beH1961 a wildH6501 man;H120 his handH3027 will be against every man,H3605 and every man'sH3605 handH3027 against him; and he shall dwellH7931 in the presenceH5921 of allH3605 his brethren.H251",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4077,8 +4309,12 @@
                     "text": "And when AbramH87 wasH1961 ninetyH8673 yearsH8141 oldH1121 and nine,H8672 the LORDH3068 appearedH7200 toH413 Abram,H87 and saidH559 untoH413 him, IH589 am the AlmightyH7706 God;H410 walkH1980 beforeH6440 me, and beH1961 thou perfect.H8549",
                     "segments": [
                         {
-                            "text": "And when AbramH87 wasH1961 ninetyH8673 yearsH8141 oldH1121 and nine,H8672 the LORDH3068 appearedH7200 toH413 Abram,H87 and saidH559 untoH413 him, IH589 am the AlmightyH7706 God;H410 walkH1980 beforeH6440 me, and beH1961 thou perfect.H8549",
+                            "text": "And when AbramH87 wasH1961 ninetyH8673 yearsH8141 oldH1121 and nine,H8672 the LORDH3068 appearedH7200 toH413 Abram,H87 and saidH559 untoH413 him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "IH589 am the AlmightyH7706 God;H410 walkH1980 beforeH6440 me, and beH1961 thou perfect.H8549",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4088,7 +4324,7 @@
                     "segments": [
                         {
                             "text": "And I will makeH5414 my covenantH1285 betweenH996 me and thee, and will multiplyH7235 thee exceedingly.H3966",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4108,7 +4344,7 @@
                     "segments": [
                         {
                             "text": "As for me,H589 behold,H2009 my covenantH1285 is withH854 thee, and thou shalt beH1961 a fatherH1 of manyH1995 nations.H1471",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4118,7 +4354,7 @@
                     "segments": [
                         {
                             "text": "NeitherH3808 shall thy nameH8034 any moreH5750 be calledH7121 Abram,H87 but thy nameH8034 shall beH1961 Abraham;H85 forH3588 a fatherH1 of manyH1995 nationsH1471 have I madeH5414 thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4128,7 +4364,7 @@
                     "segments": [
                         {
                             "text": "And I will make thee exceedingH3966 fruitful,H6509 and I will makeH5414 nationsH1471 of thee, and kingsH4428 shall come outH3318 ofH4480 thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4138,7 +4374,7 @@
                     "segments": [
                         {
                             "text": "And I will establishH6965 my covenantH1285 betweenH996 me and thee and thy seedH2233 afterH310 thee in their generationsH1755 for an everlastingH5769 covenant,H1285 to beH1961 a GodH430 unto thee, and to thy seedH2233 afterH310 thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4148,7 +4384,7 @@
                     "segments": [
                         {
                             "text": "And I will giveH5414 unto thee, and to thy seedH2233 afterH310 thee, the landH776 wherein thou art a stranger,H4033 allH3605 the landH776 of Canaan,H3667 for an everlastingH5769 possession;H272 and I will beH1961 their God.H430",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4157,8 +4393,12 @@
                     "text": "And GodH430 saidH559 untoH413 Abraham,H85 ThouH859 shalt keepH8104 my covenantH1285 therefore, thou,H859 and thy seedH2233 afterH310 thee in their generations.H1755",
                     "segments": [
                         {
-                            "text": "And GodH430 saidH559 untoH413 Abraham,H85 ThouH859 shalt keepH8104 my covenantH1285 therefore, thou,H859 and thy seedH2233 afterH310 thee in their generations.H1755",
+                            "text": "And GodH430 saidH559 untoH413 Abraham,H85 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "ThouH859 shalt keepH8104 my covenantH1285 therefore, thou,H859 and thy seedH2233 afterH310 thee in their generations.H1755",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4168,7 +4408,7 @@
                     "segments": [
                         {
                             "text": "ThisH2063 is my covenant,H1285 whichH834 ye shall keep,H8104 betweenH996 me and you and thy seedH2233 afterH310 thee; EveryH3605 man childH2145 among you shall be circumcised.H4135",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4178,7 +4418,7 @@
                     "segments": [
                         {
                             "text": "And ye shall circumciseH4135 the fleshH1320 of your foreskin;H6190 and it shall beH1961 a tokenH226 of the covenantH1285 betwixtH996 me and you.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4188,7 +4428,7 @@
                     "segments": [
                         {
                             "text": "And he that is eightH8083 daysH3117 oldH1121 shall be circumcisedH4135 among you, everyH3605 man childH2145 in your generations,H1755 he that is bornH3211 in the house,H1004 or boughtH4736 with moneyH3701 of anyH4480 stranger,H1121 whichH834 is notH3808 of thy seed.H4480",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4198,7 +4438,7 @@
                     "segments": [
                         {
                             "text": "He that is bornH3211 in thy house,H1004 and he that is boughtH4736 with thy money,H3701 must needs be circumcised:H4135 and my covenantH1285 shall beH1961 in your fleshH1320 for an everlastingH5769 covenant.H1285",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4208,7 +4448,7 @@
                     "segments": [
                         {
                             "text": "And the uncircumcisedH6189 man childH2145 whoseH834 fleshH1320 of his foreskinH6190 is notH3808 circumcised,H4135 thatH1931 soulH5315 shall be cut offH3772 from his people;H4480 he hath brokenH6565 my covenant.H1285",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4217,8 +4457,12 @@
                     "text": "And GodH430 saidH559 untoH413 Abraham,H85 As for SaraiH8297 thy wife,H802 thou shalt notH3808 callH7121 her nameH8034 Sarai,H8297 butH3588 SarahH8283 shall her nameH8034 be.",
                     "segments": [
                         {
-                            "text": "And GodH430 saidH559 untoH413 Abraham,H85 As for SaraiH8297 thy wife,H802 thou shalt notH3808 callH7121 her nameH8034 Sarai,H8297 butH3588 SarahH8283 shall her nameH8034 be.",
+                            "text": "And GodH430 saidH559 untoH413 Abraham,H85 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "As for SaraiH8297 thy wife,H802 thou shalt notH3808 callH7121 her nameH8034 Sarai,H8297 butH3588 SarahH8283 shall her nameH8034 be.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4228,7 +4472,7 @@
                     "segments": [
                         {
                             "text": "And I will blessH1288 her, and giveH5414 thee a sonH1121 alsoH1571 ofH4480 her: yea, I will blessH1288 her, and she shall beH1961 a mother of nations;H1471 kingsH4428 of peopleH5971 shall beH1961 ofH4480 her.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4257,8 +4501,12 @@
                     "text": "And GodH430 said,H559 SarahH8283 thy wifeH802 shall bearH3205 thee a sonH1121 indeed;H61 and thou shalt callH7121 his nameH8034 Isaac:H3327 and I will establishH6965 my covenantH1285 withH854 him for an everlastingH5769 covenant,H1285 and with his seedH2233 afterH310 him.",
                     "segments": [
                         {
-                            "text": "And GodH430 said,H559 SarahH8283 thy wifeH802 shall bearH3205 thee a sonH1121 indeed;H61 and thou shalt callH7121 his nameH8034 Isaac:H3327 and I will establishH6965 my covenantH1285 withH854 him for an everlastingH5769 covenant,H1285 and with his seedH2233 afterH310 him.",
+                            "text": "And GodH430 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "SarahH8283 thy wifeH802 shall bearH3205 thee a sonH1121 indeed;H61 and thou shalt callH7121 his nameH8034 Isaac:H3327 and I will establishH6965 my covenantH1285 withH854 him for an everlastingH5769 covenant,H1285 and with his seedH2233 afterH310 him.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4268,7 +4516,7 @@
                     "segments": [
                         {
                             "text": "And as for Ishmael,H3458 I have heardH8085 thee: Behold,H2009 I have blessedH1288 him, and will make him fruitful,H6509 and will multiplyH7235 him exceedingly;H3966 twelveH8147 princesH5387 shall he beget,H3205 and I will makeH5414 him a greatH1419 nation.H1471",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4278,7 +4526,7 @@
                     "segments": [
                         {
                             "text": "But my covenantH1285 will I establishH6965 withH854 Isaac,H3327 whichH834 SarahH8283 shall bearH3205 unto thee at thisH2088 set timeH4150 in the nextH312 year.H8141",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4442,7 +4690,15 @@
                     "text": "And he said,H559 I will certainly returnH7725 untoH413 thee according to the timeH6256 of life;H2416 and, lo,H2009 SarahH8283 thy wifeH802 shall have a son.H1121 And SarahH8283 heardH8085 it in the tentH168 door,H6607 whichH1931 was behindH310 him.",
                     "segments": [
                         {
-                            "text": "And he said,H559 I will certainly returnH7725 untoH413 thee according to the timeH6256 of life;H2416 and, lo,H2009 SarahH8283 thy wifeH802 shall have a son.H1121 And SarahH8283 heardH8085 it in the tentH168 door,H6607 whichH1931 was behindH310 him.",
+                            "text": "And he said,H559 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "I will certainly returnH7725 untoH413 thee according to the timeH6256 of life;H2416 and, lo,H2009 SarahH8283 thy wifeH802 shall have a son.H1121",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And SarahH8283 heardH8085 it in the tentH168 door,H6607 whichH1931 was behindH310 him.",
                             "redLetter": false
                         }
                     ]
@@ -4472,8 +4728,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Abraham,H85 WhereforeH4100 did SarahH8283 laugh,H6711 saying,H559 Shall I of a suretyH637 bear a child,H3205 whichH589 am old?H2204",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Abraham,H85 WhereforeH4100 did SarahH8283 laugh,H6711 saying,H559 Shall I of a suretyH637 bear a child,H3205 whichH589 am old?H2204",
+                            "text": "And the LORDH3068 saidH559 untoH413 Abraham,H85 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "WhereforeH4100 did SarahH8283 laugh,H6711 saying,H559 Shall I of a suretyH637 bear a child,H3205 whichH589 am old?H2204",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4483,7 +4743,7 @@
                     "segments": [
                         {
                             "text": "Is any thingH1697 too hardH6381 for the LORD?H4480 At the time appointedH4150 I will returnH7725 untoH413 thee, according to the timeH6256 of life,H2416 and SarahH8283 shall have a son.H1121",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4492,8 +4752,12 @@
                     "text": "Then SarahH8283 denied,H3584 saying,H559 I laughedH6711 not;H3808 forH3588 she was afraid.H3372 And he said,H559 Nay;H3808 butH3588 thou didst laugh.H6711",
                     "segments": [
                         {
-                            "text": "Then SarahH8283 denied,H3584 saying,H559 I laughedH6711 not;H3808 forH3588 she was afraid.H3372 And he said,H559 Nay;H3808 butH3588 thou didst laugh.H6711",
+                            "text": "Then SarahH8283 denied,H3584 saying,H559 I laughedH6711 not;H3808 forH3588 she was afraid.H3372 And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Nay;H3808 butH3588 thou didst laugh.H6711",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4512,8 +4776,12 @@
                     "text": "And the LORDH3068 said,H559 Shall IH589 hideH3680 from AbrahamH4480 that thing whichH834 IH589 do;H6213",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 said,H559 Shall IH589 hideH3680 from AbrahamH4480 that thing whichH834 IH589 do;H6213",
+                            "text": "And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Shall IH589 hideH3680 from AbrahamH4480 that thing whichH834 IH589 do;H6213",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4523,7 +4791,7 @@
                     "segments": [
                         {
                             "text": "Seeing that AbrahamH85 shall surely becomeH1961 a greatH1419 and mightyH6099 nation,H1471 and allH3605 the nationsH1471 of the earthH776 shall be blessedH1288 in him?",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4533,7 +4801,7 @@
                     "segments": [
                         {
                             "text": "ForH3588 I knowH3045 him, thatH4616 he will commandH6680 his childrenH1121 and his householdH1004 afterH310 him, and they shall keepH8104 the wayH1870 of the LORD,H3068 to doH6213 justiceH6666 and judgment;H4941 thatH4616 the LORDH3068 may bringH935 uponH5921 AbrahamH85 that whichH834 he hath spokenH1696 ofH5921 him.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4542,8 +4810,12 @@
                     "text": "And the LORDH3068 said,H559 BecauseH3588 the cryH2201 of SodomH5467 and GomorrahH6017 is great,H7231 and becauseH3588 their sinH2403 is veryH3966 grievous;H3513",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 said,H559 BecauseH3588 the cryH2201 of SodomH5467 and GomorrahH6017 is great,H7231 and becauseH3588 their sinH2403 is veryH3966 grievous;H3513",
+                            "text": "And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "BecauseH3588 the cryH2201 of SodomH5467 and GomorrahH6017 is great,H7231 and becauseH3588 their sinH2403 is veryH3966 grievous;H3513",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4553,7 +4825,7 @@
                     "segments": [
                         {
                             "text": "I will go downH3381 now,H4994 and seeH7200 whether they have doneH6213 altogetherH3617 according to the cryH6818 of it, which is comeH935 untoH413 me; and ifH518 not,H3808 I will know.H3045",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4602,8 +4874,12 @@
                     "text": "And the LORDH3068 said,H559 IfH518 I findH4672 in SodomH5467 fiftyH2572 righteousH6662 withinH8432 the city,H5892 then I will spareH5375 allH3605 the placeH4725 for their sakes.H5668",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 said,H559 IfH518 I findH4672 in SodomH5467 fiftyH2572 righteousH6662 withinH8432 the city,H5892 then I will spareH5375 allH3605 the placeH4725 for their sakes.H5668",
+                            "text": "And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "IfH518 I findH4672 in SodomH5467 fiftyH2572 righteousH6662 withinH8432 the city,H5892 then I will spareH5375 allH3605 the placeH4725 for their sakes.H5668",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4622,8 +4898,12 @@
                     "text": "PeradventureH194 there shall lackH2637 fiveH2568 of the fiftyH2572 righteous:H6662 wilt thou destroyH7843 allH3605 the cityH5892 for lack of five?H2568 And he said,H559 IfH518 I findH4672 thereH8033 fortyH705 and five,H2568 I will notH3808 destroyH7843 it.",
                     "segments": [
                         {
-                            "text": "PeradventureH194 there shall lackH2637 fiveH2568 of the fiftyH2572 righteous:H6662 wilt thou destroyH7843 allH3605 the cityH5892 for lack of five?H2568 And he said,H559 IfH518 I findH4672 thereH8033 fortyH705 and five,H2568 I will notH3808 destroyH7843 it.",
+                            "text": "PeradventureH194 there shall lackH2637 fiveH2568 of the fiftyH2572 righteous:H6662 wilt thou destroyH7843 allH3605 the cityH5892 for lack of five?H2568 And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "IfH518 I findH4672 thereH8033 fortyH705 and five,H2568 I will notH3808 destroyH7843 it.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4632,8 +4912,12 @@
                     "text": "And he spakeH1696 untoH413 him yetH5750 again,H3254 and said,H559 PeradventureH194 there shall be fortyH705 foundH4672 there.H8033 And he said,H559 I will notH3808 doH6213 it for forty's sake.H5668",
                     "segments": [
                         {
-                            "text": "And he spakeH1696 untoH413 him yetH5750 again,H3254 and said,H559 PeradventureH194 there shall be fortyH705 foundH4672 there.H8033 And he said,H559 I will notH3808 doH6213 it for forty's sake.H5668",
+                            "text": "And he spakeH1696 untoH413 him yetH5750 again,H3254 and said,H559 PeradventureH194 there shall be fortyH705 foundH4672 there.H8033 And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will notH3808 doH6213 it for forty's sake.H5668",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4642,8 +4926,12 @@
                     "text": "And he saidH559 unto him, OhH4994 let notH408 the LordH136 be angry,H2734 and I will speak:H1696 PeradventureH194 there shall thirtyH7970 be foundH4672 there.H8033 And he said,H559 I will notH3808 doH6213 it, ifH518 I findH4672 thirtyH7970 there.H8033",
                     "segments": [
                         {
-                            "text": "And he saidH559 unto him, OhH4994 let notH408 the LordH136 be angry,H2734 and I will speak:H1696 PeradventureH194 there shall thirtyH7970 be foundH4672 there.H8033 And he said,H559 I will notH3808 doH6213 it, ifH518 I findH4672 thirtyH7970 there.H8033",
+                            "text": "And he saidH559 unto him, OhH4994 let notH408 the LordH136 be angry,H2734 and I will speak:H1696 PeradventureH194 there shall thirtyH7970 be foundH4672 there.H8033 And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will notH3808 doH6213 it, ifH518 I findH4672 thirtyH7970 there.H8033",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4652,8 +4940,12 @@
                     "text": "And he said,H559 BeholdH2009 now,H4994 I have taken uponH2974 me to speakH1696 untoH413 the Lord:H136 PeradventureH194 there shall be twentyH6242 foundH4672 there.H8033 And he said,H559 I will notH3808 destroyH7843 it for twenty's sake.H5668",
                     "segments": [
                         {
-                            "text": "And he said,H559 BeholdH2009 now,H4994 I have taken uponH2974 me to speakH1696 untoH413 the Lord:H136 PeradventureH194 there shall be twentyH6242 foundH4672 there.H8033 And he said,H559 I will notH3808 destroyH7843 it for twenty's sake.H5668",
+                            "text": "And he said,H559 BeholdH2009 now,H4994 I have taken uponH2974 me to speakH1696 untoH413 the Lord:H136 PeradventureH194 there shall be twentyH6242 foundH4672 there.H8033 And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will notH3808 destroyH7843 it for twenty's sake.H5668",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4662,8 +4954,12 @@
                     "text": "And he said,H559 OhH4994 let notH408 the LordH136 be angry,H2734 and I will speakH1696 yetH389 but this once:H6471 PeradventureH194 tenH6235 shall be foundH4672 there.H8033 And he said,H559 I will notH3808 destroyH7843 it for ten's sake.H5668",
                     "segments": [
                         {
-                            "text": "And he said,H559 OhH4994 let notH408 the LordH136 be angry,H2734 and I will speakH1696 yetH389 but this once:H6471 PeradventureH194 tenH6235 shall be foundH4672 there.H8033 And he said,H559 I will notH3808 destroyH7843 it for ten's sake.H5668",
+                            "text": "And he said,H559 OhH4994 let notH408 the LordH136 be angry,H2734 and I will speakH1696 yetH389 but this once:H6471 PeradventureH194 tenH6235 shall be foundH4672 there.H8033 And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will notH3808 destroyH7843 it for ten's sake.H5668",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5092,8 +5388,12 @@
                     "text": "But GodH430 cameH935 toH413 AbimelechH40 in a dreamH2472 by night,H3915 and saidH559 to him, Behold,H2009 thou art but a dead man,H4191 forH5921 the womanH802 whichH834 thou hast taken;H3947 for sheH1931 is a man'sH1167 wife.H1166",
                     "segments": [
                         {
-                            "text": "But GodH430 cameH935 toH413 AbimelechH40 in a dreamH2472 by night,H3915 and saidH559 to him, Behold,H2009 thou art but a dead man,H4191 forH5921 the womanH802 whichH834 thou hast taken;H3947 for sheH1931 is a man'sH1167 wife.H1166",
+                            "text": "But GodH430 cameH935 toH413 AbimelechH40 in a dreamH2472 by night,H3915 and saidH559 to him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Behold,H2009 thou art but a dead man,H4191 forH5921 the womanH802 whichH834 thou hast taken;H3947 for sheH1931 is a man'sH1167 wife.H1166",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5122,8 +5422,12 @@
                     "text": "And GodH430 saidH559 untoH413 him in a dream,H2472 Yea,H1571 IH595 knowH3045 thatH3588 thou didstH6213 thisH2063 in the integrityH8537 of thy heart;H3824 for IH595 alsoH1571 withheldH2820 thee from sinningH4480 against me: thereforeH5921 sufferedH5414 I thee notH3808 to touchH5060 her.",
                     "segments": [
                         {
-                            "text": "And GodH430 saidH559 untoH413 him in a dream,H2472 Yea,H1571 IH595 knowH3045 thatH3588 thou didstH6213 thisH2063 in the integrityH8537 of thy heart;H3824 for IH595 alsoH1571 withheldH2820 thee from sinningH4480 against me: thereforeH5921 sufferedH5414 I thee notH3808 to touchH5060 her.",
+                            "text": "And GodH430 saidH559 untoH413 him in a dream,H2472 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Yea,H1571 IH595 knowH3045 thatH3588 thou didstH6213 thisH2063 in the integrityH8537 of thy heart;H3824 for IH595 alsoH1571 withheldH2820 thee from sinningH4480 against me: thereforeH5921 sufferedH5414 I thee notH3808 to touchH5060 her.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5133,7 +5437,7 @@
                     "segments": [
                         {
                             "text": "NowH6258 therefore restoreH7725 the manH376 his wife;H802 forH3588 heH1931 is a prophet,H5030 and he shall prayH6419 forH1157 thee, and thou shalt live:H2421 and ifH518 thou restoreH7725 her not,H369 knowH3045 thou thatH3588 thou shalt surely die,H4191 thou,H859 and allH3605 thatH834 are thine.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5367,8 +5671,12 @@
                     "text": "And GodH430 saidH559 untoH413 Abraham,H85 Let it notH408 be grievousH7489 in thy sightH5869 because ofH5921 the lad,H5288 and because ofH5921 thy bondwoman;H519 in allH3605 thatH834 SarahH8283 hath saidH559 untoH413 thee, hearkenH8085 unto her voice;H6963 forH3588 in IsaacH3327 shall thy seedH2233 be called.H7121",
                     "segments": [
                         {
-                            "text": "And GodH430 saidH559 untoH413 Abraham,H85 Let it notH408 be grievousH7489 in thy sightH5869 because ofH5921 the lad,H5288 and because ofH5921 thy bondwoman;H519 in allH3605 thatH834 SarahH8283 hath saidH559 untoH413 thee, hearkenH8085 unto her voice;H6963 forH3588 in IsaacH3327 shall thy seedH2233 be called.H7121",
+                            "text": "And GodH430 saidH559 untoH413 Abraham,H85 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Let it notH408 be grievousH7489 in thy sightH5869 because ofH5921 the lad,H5288 and because ofH5921 thy bondwoman;H519 in allH3605 thatH834 SarahH8283 hath saidH559 untoH413 thee, hearkenH8085 unto her voice;H6963 forH3588 in IsaacH3327 shall thy seedH2233 be called.H7121",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5378,7 +5686,7 @@
                     "segments": [
                         {
                             "text": "And alsoH1571 of the sonH1121 of the bondwomanH519 will I makeH7760 a nation,H1471 becauseH3588 heH1931 is thy seed.H2233",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5602,7 +5910,15 @@
                     "text": "And it came to passH1961 afterH310 theseH428 things,H1697 that GodH430 did temptH5254 Abraham,H85 and saidH559 untoH413 him, Abraham:H85 and he said,H559 Behold,H2009 here I am.",
                     "segments": [
                         {
-                            "text": "And it came to passH1961 afterH310 theseH428 things,H1697 that GodH430 did temptH5254 Abraham,H85 and saidH559 untoH413 him, Abraham:H85 and he said,H559 Behold,H2009 here I am.",
+                            "text": "And it came to passH1961 afterH310 theseH428 things,H1697 that GodH430 did temptH5254 Abraham,H85 and saidH559 untoH413 him, ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Abraham:H85",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " and he said,H559 Behold,H2009 here I am.",
                             "redLetter": false
                         }
                     ]
@@ -5612,8 +5928,12 @@
                     "text": "And he said,H559 TakeH3947 nowH4994 thy son,H1121 thine onlyH3173 son Isaac,H3327 whomH834 thou lovest,H157 and getH1980 thee intoH413 the landH776 of Moriah;H4179 and offerH5927 him thereH8033 for a burnt offeringH5930 uponH5921 oneH259 of the mountainsH2022 whichH834 I will tellH559 thee of.H413",
                     "segments": [
                         {
-                            "text": "And he said,H559 TakeH3947 nowH4994 thy son,H1121 thine onlyH3173 son Isaac,H3327 whomH834 thou lovest,H157 and getH1980 thee intoH413 the landH776 of Moriah;H4179 and offerH5927 him thereH8033 for a burnt offeringH5930 uponH5921 oneH259 of the mountainsH2022 whichH834 I will tellH559 thee of.H413",
+                            "text": "And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "TakeH3947 nowH4994 thy son,H1121 thine onlyH3173 son Isaac,H3327 whomH834 thou lovest,H157 and getH1980 thee intoH413 the landH776 of Moriah;H4179 and offerH5927 him thereH8033 for a burnt offeringH5930 uponH5921 oneH259 of the mountainsH2022 whichH834 I will tellH559 thee of.H413",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6947,8 +7267,12 @@
                     "text": "And the LORDH3068 saidH559 unto her, TwoH8147 nationsH1471 are in thy womb,H990 and twoH8147 manner of peopleH3816 shall be separatedH6504 from thy bowels;H4480 and the one peopleH3816 shall be strongerH553 than the other people;H4480 and the elderH7227 shall serveH5647 the younger.H6810",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 unto her, TwoH8147 nationsH1471 are in thy womb,H990 and twoH8147 manner of peopleH3816 shall be separatedH6504 from thy bowels;H4480 and the one peopleH3816 shall be strongerH553 than the other people;H4480 and the elderH7227 shall serveH5647 the younger.H6810",
+                            "text": "And the LORDH3068 saidH559 unto her, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "TwoH8147 nationsH1471 are in thy womb,H990 and twoH8147 manner of peopleH3816 shall be separatedH6504 from thy bowels;H4480 and the one peopleH3816 shall be strongerH553 than the other people;H4480 and the elderH7227 shall serveH5647 the younger.H6810",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7082,8 +7406,12 @@
                     "text": "And the LORDH3068 appearedH7200 untoH413 him, and said,H559 Go not downH3381 into Egypt;H4714 dwellH7931 in the landH776 whichH834 I shall tellH559 thee of:H413",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 appearedH7200 untoH413 him, and said,H559 Go not downH3381 into Egypt;H4714 dwellH7931 in the landH776 whichH834 I shall tellH559 thee of:H413",
+                            "text": "And the LORDH3068 appearedH7200 untoH413 him, and said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Go not downH3381 into Egypt;H4714 dwellH7931 in the landH776 whichH834 I shall tellH559 thee of:H413",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7093,7 +7421,7 @@
                     "segments": [
                         {
                             "text": "SojournH1481 in thisH2063 land,H776 and I will beH1961 withH5973 thee, and will blessH1288 thee; forH3588 unto thee, and unto thy seed,H2233 I will giveH5414 allH3605 theseH411 countries,H776 and I will performH6965 the oathH7621 whichH834 I swareH7650 unto AbrahamH85 thy father;H1",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7103,7 +7431,7 @@
                     "segments": [
                         {
                             "text": "And I will make thy seedH2233 to multiplyH7235 as the starsH3556 of heaven,H8064 and will giveH5414 unto thy seedH2233 allH3605 theseH411 countries;H776 and in thy seedH2233 shall allH3605 the nationsH1471 of the earthH776 be blessed;H1288",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7113,7 +7441,7 @@
                     "segments": [
                         {
                             "text": "BecauseH6118 thatH834 AbrahamH85 obeyedH8085 my voice,H6963 and keptH8104 my charge,H4931 my commandments,H4687 my statutes,H2708 and my laws.H8451",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7302,8 +7630,12 @@
                     "text": "And the LORDH3068 appearedH7200 untoH413 him the sameH1931 night,H3915 and said,H559 IH595 am the GodH430 of AbrahamH85 thy father:H1 fearH3372 not,H408 forH3588 IH595 am withH854 thee, and will blessH1288 thee, and multiplyH7235 thy seedH2233 forH5668 my servantH5650 Abraham'sH85 sake.",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 appearedH7200 untoH413 him the sameH1931 night,H3915 and said,H559 IH595 am the GodH430 of AbrahamH85 thy father:H1 fearH3372 not,H408 forH3588 IH595 am withH854 thee, and will blessH1288 thee, and multiplyH7235 thy seedH2233 forH5668 my servantH5650 Abraham'sH85 sake.",
+                            "text": "And the LORDH3068 appearedH7200 untoH413 him the sameH1931 night,H3915 and said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "IH595 am the GodH430 of AbrahamH85 thy father:H1 fearH3372 not,H408 forH3588 IH595 am withH854 thee, and will blessH1288 thee, and multiplyH7235 thy seedH2233 forH5668 my servantH5650 Abraham'sH85 sake.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -8012,8 +8344,12 @@
                     "text": "And, behold,H2009 the LORDH3068 stoodH5324 aboveH5921 it, and said,H559 IH589 am the LORDH3068 GodH430 of AbrahamH85 thy father,H1 and the GodH430 of Isaac:H3327 the landH776 whereonH834 thouH859 liest,H7901 to thee will I giveH5414 it, and to thy seed;H2233",
                     "segments": [
                         {
-                            "text": "And, behold,H2009 the LORDH3068 stoodH5324 aboveH5921 it, and said,H559 IH589 am the LORDH3068 GodH430 of AbrahamH85 thy father,H1 and the GodH430 of Isaac:H3327 the landH776 whereonH834 thouH859 liest,H7901 to thee will I giveH5414 it, and to thy seed;H2233",
+                            "text": "And, behold,H2009 the LORDH3068 stoodH5324 aboveH5921 it, and said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "IH589 am the LORDH3068 GodH430 of AbrahamH85 thy father,H1 and the GodH430 of Isaac:H3327 the landH776 whereonH834 thouH859 liest,H7901 to thee will I giveH5414 it, and to thy seed;H2233",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -8023,7 +8359,7 @@
                     "segments": [
                         {
                             "text": "And thy seedH2233 shall beH1961 as the dustH6083 of the earth,H776 and thou shalt spread abroadH6555 to the west,H3220 and to the east,H6924 and to the north,H6828 and to the south:H5045 and in thee and in thy seedH2233 shall allH3605 the familiesH4940 of the earthH127 be blessed.H1288",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -8033,7 +8369,7 @@
                     "segments": [
                         {
                             "text": "And, behold,H2009 IH595 am withH5973 thee, and will keepH8104 thee in allH3605 places whitherH834 thou goest,H1980 and will bring thee againH7725 intoH413 thisH2063 land;H127 forH3588 I will notH3808 leaveH5800 thee, untilH5704 I have doneH6213 that whichH834 I have spokenH1696 to thee of.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -8927,8 +9263,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Jacob,H3290 ReturnH7725 untoH413 the landH776 of thy fathers,H1 and to thy kindred;H4138 and I will beH1961 withH5973 thee.",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Jacob,H3290 ReturnH7725 untoH413 the landH776 of thy fathers,H1 and to thy kindred;H4138 and I will beH1961 withH5973 thee.",
+                            "text": "And the LORDH3068 saidH559 untoH413 Jacob,H3290 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "ReturnH7725 untoH413 the landH776 of thy fathers,H1 and to thy kindred;H4138 and I will beH1961 withH5973 thee.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -9137,8 +9477,12 @@
                     "text": "And GodH430 cameH935 toH413 LabanH3837 the SyrianH761 in a dreamH2472 by night,H3915 and saidH559 unto him, Take heedH8104 thatH6435 thou speakH1696 not toH5973 JacobH3290 either goodH4480 orH5704 bad.H7451",
                     "segments": [
                         {
-                            "text": "And GodH430 cameH935 toH413 LabanH3837 the SyrianH761 in a dreamH2472 by night,H3915 and saidH559 unto him, Take heedH8104 thatH6435 thou speakH1696 not toH5973 JacobH3290 either goodH4480 orH5704 bad.H7451",
+                            "text": "And GodH430 cameH935 toH413 LabanH3837 the SyrianH761 in a dreamH2472 by night,H3915 and saidH559 unto him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Take heedH8104 thatH6435 thou speakH1696 not toH5973 JacobH3290 either goodH4480 orH5704 bad.H7451",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -10307,8 +10651,12 @@
                     "text": "And GodH430 saidH559 untoH413 Jacob,H3290 Arise,H6965 go upH5927 to Bethel,H1008 and dwellH3427 there:H8033 and makeH6213 thereH8033 an altarH4196 unto God,H410 that appearedH7200 untoH413 thee when thou fleddestH1272 from the faceH4480 of EsauH6215 thy brother.H251",
                     "segments": [
                         {
-                            "text": "And GodH430 saidH559 untoH413 Jacob,H3290 Arise,H6965 go upH5927 to Bethel,H1008 and dwellH3427 there:H8033 and makeH6213 thereH8033 an altarH4196 unto God,H410 that appearedH7200 untoH413 thee when thou fleddestH1272 from the faceH4480 of EsauH6215 thy brother.H251",
+                            "text": "And GodH430 saidH559 untoH413 Jacob,H3290 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Arise,H6965 go upH5927 to Bethel,H1008 and dwellH3427 there:H8033 and makeH6213 thereH8033 an altarH4196 unto God,H410 that appearedH7200 untoH413 thee when thou fleddestH1272 from the faceH4480 of EsauH6215 thy brother.H251",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -10397,7 +10745,15 @@
                     "text": "And GodH430 saidH559 unto him, Thy nameH8034 is Jacob:H3290 thy nameH8034 shall notH3808 be calledH7121 any moreH5750 Jacob,H3290 butH3588 IsraelH3478 shall beH1961 thy name:H8034 and he calledH7121 his nameH8034 Israel.H3478",
                     "segments": [
                         {
-                            "text": "And GodH430 saidH559 unto him, Thy nameH8034 is Jacob:H3290 thy nameH8034 shall notH3808 be calledH7121 any moreH5750 Jacob,H3290 butH3588 IsraelH3478 shall beH1961 thy name:H8034 and he calledH7121 his nameH8034 Israel.H3478",
+                            "text": "And GodH430 saidH559 unto him, ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Thy nameH8034 is Jacob:H3290 thy nameH8034 shall notH3808 be calledH7121 any moreH5750 Jacob,H3290 butH3588 IsraelH3478 shall beH1961 thy name:H8034",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " and he calledH7121 his nameH8034 Israel.H3478",
                             "redLetter": false
                         }
                     ]
@@ -10407,8 +10763,12 @@
                     "text": "And GodH430 saidH559 unto him, IH589 am GodH410 Almighty:H7706 be fruitfulH6509 and multiply;H7235 a nationH1471 and a companyH6951 of nationsH1471 shall beH1961 ofH4480 thee, and kingsH4428 shall come outH3318 of thy loins;H4480",
                     "segments": [
                         {
-                            "text": "And GodH430 saidH559 unto him, IH589 am GodH410 Almighty:H7706 be fruitfulH6509 and multiply;H7235 a nationH1471 and a companyH6951 of nationsH1471 shall beH1961 ofH4480 thee, and kingsH4428 shall come outH3318 of thy loins;H4480",
+                            "text": "And GodH430 saidH559 unto him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "IH589 am GodH410 Almighty:H7706 be fruitfulH6509 and multiply;H7235 a nationH1471 and a companyH6951 of nationsH1471 shall beH1961 ofH4480 thee, and kingsH4428 shall come outH3318 of thy loins;H4480",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -10418,7 +10778,7 @@
                     "segments": [
                         {
                             "text": "And the landH776 whichH834 I gaveH5414 AbrahamH85 and Isaac,H3327 to thee I will giveH5414 it, and to thy seedH2233 afterH310 thee will I giveH5414 the land.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14122,7 +14482,15 @@
                     "text": "And GodH430 spakeH559 unto IsraelH3478 in the visionsH4759 of the night,H3915 and said,H559 Jacob,H3290 Jacob.H3290 And he said,H559 HereH2009 am I.",
                     "segments": [
                         {
-                            "text": "And GodH430 spakeH559 unto IsraelH3478 in the visionsH4759 of the night,H3915 and said,H559 Jacob,H3290 Jacob.H3290 And he said,H559 HereH2009 am I.",
+                            "text": "And GodH430 spakeH559 unto IsraelH3478 in the visionsH4759 of the night,H3915 and said,H559 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Jacob,H3290 Jacob.H3290",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And he said,H559 HereH2009 am I.",
                             "redLetter": false
                         }
                     ]
@@ -14132,8 +14500,12 @@
                     "text": "And he said,H559 IH595 am God,H410 the GodH430 of thy father:H1 fearH3372 notH408 to go downH4480 into Egypt;H4714 forH3588 I will thereH8033 makeH7760 of thee a greatH1419 nation:H1471",
                     "segments": [
                         {
-                            "text": "And he said,H559 IH595 am God,H410 the GodH430 of thy father:H1 fearH3372 notH408 to go downH4480 into Egypt;H4714 forH3588 I will thereH8033 makeH7760 of thee a greatH1419 nation:H1471",
+                            "text": "And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "IH595 am God,H410 the GodH430 of thy father:H1 fearH3372 notH408 to go downH4480 into Egypt;H4714 forH3588 I will thereH8033 makeH7760 of thee a greatH1419 nation:H1471",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14143,7 +14515,7 @@
                     "segments": [
                         {
                             "text": "IH595 will go downH3381 withH5973 thee into Egypt;H4714 and IH595 will alsoH1571 surely bring thee upH5927 again: and JosephH3130 shall putH7896 his handH3027 uponH5921 thine eyes.H5869",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
