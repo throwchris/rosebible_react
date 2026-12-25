@@ -30,10 +30,10 @@ function AmbientEffects() {
                 ];
 
                 // Random horizontal position
-                const x = Math.random() * 100;
+                const x = Math.random() * 60 + 20;
 
                 // Random vertical position
-                const y = Math.random() * 100;
+                const y = Math.random() * 60 + 20;
 
                 // Random image size
                 const size = Math.floor(
@@ -78,8 +78,10 @@ function AmbientEffects() {
                     style={{
                         left: `${effect.x}%`,
                         top: `${effect.y}%`,
-                        transform: `translate(-${effect.x}%, -${effect.y}%)`,
-                        width: `clamp(60px, ${effect.size / 10}vw, ${effect.size}px)`
+                        transform: 'translate(-50%, -50%)',
+                        width: ['go-and-sin-no-more.png', 'no-weapon-formed.png'].includes(effect.image)
+    ? 'min(85vw, 450px)'
+    : `clamp(60px, ${effect.size / 10}vw, ${effect.size}px)`
                     }}
                     alt=""
                     aria-hidden="true"
