@@ -324,8 +324,12 @@
                     "text": "Therefore alsoH1571 now,H6258 saithH5002 the LORD,H3068 turnH7725 ye even toH5704 me with allH3605 your heart,H3824 and with fasting,H6685 and with weeping,H1065 and with mourning:H4553",
                     "segments": [
                         {
-                            "text": "Therefore alsoH1571 now,H6258 saithH5002 the LORD,H3068 turnH7725 ye even toH5704 me with allH3605 your heart,H3824 and with fasting,H6685 and with weeping,H1065 and with mourning:H4553",
+                            "text": "Therefore alsoH1571 now,H6258 saithH5002 the LORD,H3068 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "turnH7725 ye even toH5704 me with allH3605 your heart,H3824 and with fasting,H6685 and with weeping,H1065 and with mourning:H4553",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -334,7 +338,11 @@
                     "text": "And rendH7167 your heart,H3824 and notH408 your garments,H899 and turnH7725 untoH413 the LORDH3068 your God:H430 forH3588 heH1931 is graciousH2587 and merciful,H7349 slowH750 to anger,H639 and of greatH7227 kindness,H2617 and repentethH5162 him ofH5921 the evil.H7451",
                     "segments": [
                         {
-                            "text": "And rendH7167 your heart,H3824 and notH408 your garments,H899 and turnH7725 untoH413 the LORDH3068 your God:H430 forH3588 heH1931 is graciousH2587 and merciful,H7349 slowH750 to anger,H639 and of greatH7227 kindness,H2617 and repentethH5162 him ofH5921 the evil.H7451",
+                            "text": "And rendH7167 your heart,H3824 and notH408 your garments,H899 ",
+                            "redLetter": true
+                        },
+                        {
+                            "text": "and turnH7725 untoH413 the LORDH3068 your God:H430 forH3588 heH1931 is graciousH2587 and merciful,H7349 slowH750 to anger,H639 and of greatH7227 kindness,H2617 and repentethH5162 him ofH5921 the evil.H7451",
                             "redLetter": false
                         }
                     ]
@@ -394,8 +402,12 @@
                     "text": "Yea, the LORDH3068 will answerH6030 and sayH559 unto his people,H5971 Behold,H2009 I will sendH7971 you(H853) corn,H1715 and wine,H8492 and oil,H3323 and ye shall be satisfiedH7646 therewith:H854 and I will noH3808 moreH5750 makeH5414 you a reproachH2781 among the heathen:H1471",
                     "segments": [
                         {
-                            "text": "Yea, the LORDH3068 will answerH6030 and sayH559 unto his people,H5971 Behold,H2009 I will sendH7971 you(H853) corn,H1715 and wine,H8492 and oil,H3323 and ye shall be satisfiedH7646 therewith:H854 and I will noH3808 moreH5750 makeH5414 you a reproachH2781 among the heathen:H1471",
+                            "text": "Yea, the LORDH3068 will answerH6030 and sayH559 unto his people,H5971 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Behold,H2009 I will sendH7971 you(H853) corn,H1715 and wine,H8492 and oil,H3323 and ye shall be satisfiedH7646 therewith:H854 and I will noH3808 moreH5750 makeH5414 you a reproachH2781 among the heathen:H1471",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -405,7 +417,7 @@
                     "segments": [
                         {
                             "text": "But I will remove far offH7368 fromH4480 you the northernH6830 army, and will driveH5080 him intoH413 a landH776 barrenH6723 and desolate,H8077 withH854 his faceH6440 towardH413 the eastH6931 sea,H3220 and his hinder partH5490 towardH413 the utmostH314 sea,H3220 and his stinkH889 shall come up,H5927 and his ill savourH6709 shall come up,H5927 becauseH3588 he hath doneH6213 great things.H1431",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -455,7 +467,7 @@
                     "segments": [
                         {
                             "text": "And I will restoreH7999 to you(H853) the yearsH8141 thatH834 the locustH697 hath eaten,H398 the cankerworm,H3218 and the caterpiller,H2625 and the palmerworm,H1501 my greatH1419 armyH2428 whichH834 I sentH7971 among you.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -464,8 +476,12 @@
                     "text": "And ye shall eat in plenty,H398 and be satisfied,H7646 and praiseH1984 the nameH8034 of the LORDH3068 your God,H430 thatH834 hath dealtH6213 wondrouslyH6381 withH5973 you: and my peopleH5971 shall neverH3808 be ashamed.H954",
                     "segments": [
                         {
-                            "text": "And ye shall eat in plenty,H398 and be satisfied,H7646 and praiseH1984 the nameH8034 of the LORDH3068 your God,H430 thatH834 hath dealtH6213 wondrouslyH6381 withH5973 you: and my peopleH5971 shall neverH3808 be ashamed.H954",
+                            "text": "And ye shall eat in plenty,H398 and be satisfied,H7646 and praiseH1984 the nameH8034 of the LORDH3068 your God,H430 thatH834 hath dealtH6213 wondrouslyH6381 withH5973 you: ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "and my peopleH5971 shall neverH3808 be ashamed.H954",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -475,7 +491,7 @@
                     "segments": [
                         {
                             "text": "And ye shall knowH3045 thatH3588 IH589 am in the midstH7130 of Israel,H3478 and that IH589 am the LORDH3068 your God,H430 and noneH369 else:H5750 and my peopleH5971 shall neverH3808 be ashamed.H954",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -485,7 +501,7 @@
                     "segments": [
                         {
                             "text": "And it shall come to passH1961 afterward,H310 that I will pour outH8210 my spiritH7307 uponH5921 allH3605 flesh;H1320 and your sonsH1121 and your daughtersH1323 shall prophesy,H5012 your old menH2205 shall dreamH2492 dreams,H2472 your young menH970 shall seeH7200 visions:H2384",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -495,7 +511,7 @@
                     "segments": [
                         {
                             "text": "And alsoH1571 uponH5921 the servantsH5650 and uponH5921 the handmaidsH8198 in thoseH1992 daysH3117 will I pour outH8210 my spirit.H7307",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -505,7 +521,7 @@
                     "segments": [
                         {
                             "text": "And I will shewH5414 wondersH4159 in the heavensH8064 and in the earth,H776 blood,H1818 and fire,H784 and pillarsH8490 of smoke.H6227",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -515,7 +531,7 @@
                     "segments": [
                         {
                             "text": "The sunH8121 shall be turnedH2015 into darkness,H2822 and the moonH3394 into blood,H1818 beforeH6440 the greatH1419 and the terribleH3372 dayH3117 of the LORDH3068 come.H935",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -540,7 +556,7 @@
                     "segments": [
                         {
                             "text": "For,H3588 behold,H2009 in thoseH1992 days,H3117 and in thatH1931 time,H6256 whenH834 I shall bring againH7725 the captivityH7622 of JudahH3063 and Jerusalem,H3389",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -550,7 +566,7 @@
                     "segments": [
                         {
                             "text": "I will also gatherH6908 allH3605 nations,H1471 and will bring them downH3381 intoH413 the valleyH6010 of Jehoshaphat,H3092 and will pleadH8199 withH5973 them thereH8033 forH5921 my peopleH5971 and for my heritageH5159 Israel,H3478 whomH834 they have scatteredH6340 among the nations,H1471 and partedH2505 my land.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -560,7 +576,7 @@
                     "segments": [
                         {
                             "text": "And they have castH3032 lotsH1486 forH413 my people;H5971 and have givenH5414 a boyH3206 for an harlot,H2181 and soldH4376 a girlH3207 for wine,H3196 that they might drink.H8354",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -570,7 +586,7 @@
                     "segments": [
                         {
                             "text": "Yea,H1571 and whatH4100 have yeH859 to do with me, O Tyre,H6865 and Zidon,H6721 and allH3605 the coastsH1552 of Palestine?H6429 will yeH859 renderH7999 me a recompence?H1576 and ifH518 yeH859 recompenseH1580 me, swiftlyH7031 and speedilyH4120 will I returnH7725 your recompenceH1576 upon your own head;H7218",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -580,7 +596,7 @@
                     "segments": [
                         {
                             "text": "BecauseH834 ye have takenH3947 my silverH3701 and my gold,H2091 and have carriedH935 into your templesH1964 my goodlyH2896 pleasant things:H4261",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -590,7 +606,7 @@
                     "segments": [
                         {
                             "text": "The childrenH1121 also of JudahH3063 and the childrenH1121 of JerusalemH3389 have ye soldH4376 unto the Grecians,H1121 thatH4616 ye might remove them farH7368 fromH4480 their border.H1366",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -600,7 +616,7 @@
                     "segments": [
                         {
                             "text": "Behold,H2009 I will raiseH5782 them out ofH4480 the placeH4725 whitherH834 ye have soldH4376 them, and will returnH7725 your recompenceH1576 upon your own head:H7218",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -609,7 +625,11 @@
                     "text": "And I will sellH4376 your sonsH1121 and your daughtersH1323 into the handH3027 of the childrenH1121 of Judah,H3063 and they shall sellH4376 them to the Sabeans,H7615 toH413 a peopleH1471 far off:H7350 forH3588 the LORDH3068 hath spokenH1696 it.",
                     "segments": [
                         {
-                            "text": "And I will sellH4376 your sonsH1121 and your daughtersH1323 into the handH3027 of the childrenH1121 of Judah,H3063 and they shall sellH4376 them to the Sabeans,H7615 toH413 a peopleH1471 far off:H7350 forH3588 the LORDH3068 hath spokenH1696 it.",
+                            "text": "And I will sellH4376 your sonsH1121 and your daughtersH1323 into the handH3027 of the childrenH1121 of Judah,H3063 and they shall sellH4376 them to the Sabeans,H7615 toH413 a peopleH1471 far off:H7350 ",
+                            "redLetter": true
+                        },
+                        {
+                            "text": "forH3588 the LORDH3068 hath spokenH1696 it.",
                             "redLetter": false
                         }
                     ]
@@ -649,8 +669,12 @@
                     "text": "Let the heathenH1471 be wakened,H5782 and come upH5927 toH413 the valleyH6010 of Jehoshaphat:H3092 forH3588 thereH8033 will I sitH3427 to judgeH8199 allH3605 the heathenH1471 round about.H4480 ",
                     "segments": [
                         {
-                            "text": "Let the heathenH1471 be wakened,H5782 and come upH5927 toH413 the valleyH6010 of Jehoshaphat:H3092 forH3588 thereH8033 will I sitH3427 to judgeH8199 allH3605 the heathenH1471 round about.H4480 ",
+                            "text": "Let the heathenH1471 be wakened,H5782 and come upH5927 toH413 the valleyH6010 of Jehoshaphat:H3092 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "forH3588 thereH8033 will I sitH3427 to judgeH8199 allH3605 the heathenH1471 round about.H4480 ",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -700,7 +724,7 @@
                     "segments": [
                         {
                             "text": "So shall ye knowH3045 thatH3588 IH589 am the LORDH3068 your GodH430 dwellingH7931 in Zion,H6726 my holyH6944 mountain:H2022 then shall JerusalemH3389 beH1961 holy,H6944 and there shall noH3808 strangersH2114 pass throughH5674 her any more.H5750",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -739,7 +763,11 @@
                     "text": "For I will cleanseH5352 their bloodH1818 that I have notH3808 cleansed:H5352 for the LORDH3068 dwellethH7931 in Zion.H6726",
                     "segments": [
                         {
-                            "text": "For I will cleanseH5352 their bloodH1818 that I have notH3808 cleansed:H5352 for the LORDH3068 dwellethH7931 in Zion.H6726",
+                            "text": "For I will cleanseH5352 their bloodH1818 that I have notH3808 cleansed:H5352 ",
+                            "redLetter": true
+                        },
+                        {
+                            "text": "for the LORDH3068 dwellethH7931 in Zion.H6726",
                             "redLetter": false
                         }
                     ]

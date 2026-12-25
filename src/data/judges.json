@@ -19,8 +19,12 @@
                     "text": "And the LORDH3068 said,H559 JudahH3063 shall go up:H5927 behold,H2009 I have deliveredH5414 the landH776 into his hand.H3027",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 said,H559 JudahH3063 shall go up:H5927 behold,H2009 I have deliveredH5414 the landH776 into his hand.H3027",
+                            "text": "And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "JudahH3063 shall go up:H5927 behold,H2009 I have deliveredH5414 the landH776 into his hand.H3027",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -564,8 +568,12 @@
                     "text": "And the angerH639 of the LORDH3068 was hotH2734 against Israel;H3478 and he said,H559 BecauseH3282 thatH834 thisH2088 peopleH1471 hath transgressedH5674 my covenantH1285 whichH834 I commandedH6680 their fathers,H1 and have notH3808 hearkenedH8085 unto my voice;H6963",
                     "segments": [
                         {
-                            "text": "And the angerH639 of the LORDH3068 was hotH2734 against Israel;H3478 and he said,H559 BecauseH3282 thatH834 thisH2088 peopleH1471 hath transgressedH5674 my covenantH1285 whichH834 I commandedH6680 their fathers,H1 and have notH3808 hearkenedH8085 unto my voice;H6963",
+                            "text": "And the angerH639 of the LORDH3068 was hotH2734 against Israel;H3478 and he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "BecauseH3282 thatH834 thisH2088 peopleH1471 hath transgressedH5674 my covenantH1285 whichH834 I commandedH6680 their fathers,H1 and have notH3808 hearkenedH8085 unto my voice;H6963",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -575,7 +583,7 @@
                     "segments": [
                         {
                             "text": "IH589 alsoH1571 will notH3808 henceforthH3254 drive outH3423 anyH376 from beforeH4480 them ofH4480 the nationsH1471 whichH834 JoshuaH3091 leftH5800 when he died:H4191",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -585,7 +593,7 @@
                     "segments": [
                         {
                             "text": "ThatH4616 through them I may proveH5254 Israel,H3478 whether theyH1992 will keepH8104 the wayH1870 of the LORDH3068 to walkH1980 therein, asH834 their fathersH1 did keepH8104 it, orH518 not.H3808",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1614,8 +1622,12 @@
                     "text": "And the LORDH3068 lookedH6437 uponH413 him, and said,H559 Go inH1980 thisH2088 thy might,H3581 and thou shalt saveH3467 IsraelH3478 from the handH4480 of the Midianites:H4080 have notH3808 I sentH7971 thee?",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 lookedH6437 uponH413 him, and said,H559 Go inH1980 thisH2088 thy might,H3581 and thou shalt saveH3467 IsraelH3478 from the handH4480 of the Midianites:H4080 have notH3808 I sentH7971 thee?",
+                            "text": "And the LORDH3068 lookedH6437 uponH413 him, and said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Go inH1980 thisH2088 thy might,H3581 and thou shalt saveH3467 IsraelH3478 from the handH4480 of the Midianites:H4080 have notH3808 I sentH7971 thee?",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1634,8 +1646,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 him, SurelyH3588 I will beH1961 withH5973 thee, and thou shalt smiteH5221 the MidianitesH4080 as oneH259 man.H376",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 him, SurelyH3588 I will beH1961 withH5973 thee, and thou shalt smiteH5221 the MidianitesH4080 as oneH259 man.H376",
+                            "text": "And the LORDH3068 saidH559 untoH413 him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "SurelyH3588 I will beH1961 withH5973 thee, and thou shalt smiteH5221 the MidianitesH4080 as oneH259 man.H376",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1654,8 +1670,12 @@
                     "text": "DepartH4185 notH408 hence,H4480 I pray thee,H4994 untilH5704 I comeH935 untoH413 thee, and bring forthH3318 my present,H4503 and setH5117 it beforeH6440 thee. And he said,H559 IH595 will tarryH3427 untilH5704 thou come again.H7725",
                     "segments": [
                         {
-                            "text": "DepartH4185 notH408 hence,H4480 I pray thee,H4994 untilH5704 I comeH935 untoH413 thee, and bring forthH3318 my present,H4503 and setH5117 it beforeH6440 thee. And he said,H559 IH595 will tarryH3427 untilH5704 thou come again.H7725",
+                            "text": "DepartH4185 notH408 hence,H4480 I pray thee,H4994 untilH5704 I comeH935 untoH413 thee, and bring forthH3318 my present,H4503 and setH5117 it beforeH6440 thee. And he said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "IH595 will tarryH3427 untilH5704 thou come again.H7725",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1704,8 +1724,12 @@
                     "text": "And the LORDH3068 saidH559 unto him, PeaceH7965 be unto thee; fearH3372 not:H408 thou shalt notH3808 die.H4191",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 unto him, PeaceH7965 be unto thee; fearH3372 not:H408 thou shalt notH3808 die.H4191",
+                            "text": "And the LORDH3068 saidH559 unto him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "PeaceH7965 be unto thee; fearH3372 not:H408 thou shalt notH3808 die.H4191",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1724,8 +1748,12 @@
                     "text": "And it came to passH1961 the sameH1931 night,H3915 that the LORDH3068 saidH559 unto him, TakeH3947 thy father'sH1 young bullock,H6499 even the secondH8145 bullockH6499 of sevenH7651 yearsH8141 old, and throw downH2040 the altarH4196 of BaalH1168 thatH834 thy fatherH1 hath, and cut downH3772 the groveH842 thatH834 is byH5921 it:",
                     "segments": [
                         {
-                            "text": "And it came to passH1961 the sameH1931 night,H3915 that the LORDH3068 saidH559 unto him, TakeH3947 thy father'sH1 young bullock,H6499 even the secondH8145 bullockH6499 of sevenH7651 yearsH8141 old, and throw downH2040 the altarH4196 of BaalH1168 thatH834 thy fatherH1 hath, and cut downH3772 the groveH842 thatH834 is byH5921 it:",
+                            "text": "And it came to passH1961 the sameH1931 night,H3915 that the LORDH3068 saidH559 unto him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "TakeH3947 thy father'sH1 young bullock,H6499 even the secondH8145 bullockH6499 of sevenH7651 yearsH8141 old, and throw downH2040 the altarH4196 of BaalH1168 thatH834 thy fatherH1 hath, and cut downH3772 the groveH842 thatH834 is byH5921 it:",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1735,7 +1763,7 @@
                     "segments": [
                         {
                             "text": "And buildH1129 an altarH4196 unto the LORDH3068 thy GodH430 uponH5921 the topH7218 of thisH2088 rock,H4581 in the ordered place,H4634 and takeH3947 the secondH8145 bullock,H6499 and offerH5927 a burnt sacrificeH5930 with the woodH6086 of the groveH842 whichH834 thou shalt cut down.H3772",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1899,8 +1927,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Gideon,H1439 The peopleH5971 thatH834 are withH854 thee are too manyH7227 for me to giveH5414 the MidianitesH4080 into their hands,H3027 lestH6435 IsraelH3478 vaunt themselvesH6286 againstH5921 me, saying,H559 Mine own handH3027 hath savedH3467 me.",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Gideon,H1439 The peopleH5971 thatH834 are withH854 thee are too manyH7227 for me to giveH5414 the MidianitesH4080 into their hands,H3027 lestH6435 IsraelH3478 vaunt themselvesH6286 againstH5921 me, saying,H559 Mine own handH3027 hath savedH3467 me.",
+                            "text": "And the LORDH3068 saidH559 untoH413 Gideon,H1439 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "The peopleH5971 thatH834 are withH854 thee are too manyH7227 for me to giveH5414 the MidianitesH4080 into their hands,H3027 lestH6435 IsraelH3478 vaunt themselvesH6286 againstH5921 me, saying,H559 Mine own handH3027 hath savedH3467 me.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1909,7 +1941,11 @@
                     "text": "NowH6258 therefore go to,H4994 proclaimH7121 in the earsH241 of the people,H5971 saying,H559 WhosoeverH4310 is fearfulH3373 and afraid,H2730 let him returnH7725 and depart earlyH6852 from mountH4480 Gilead.H1568 And there returnedH7725 ofH4480 the peopleH5971 twentyH6242 and twoH8147 thousand;H505 and there remainedH7604 tenH6235 thousand.H505",
                     "segments": [
                         {
-                            "text": "NowH6258 therefore go to,H4994 proclaimH7121 in the earsH241 of the people,H5971 saying,H559 WhosoeverH4310 is fearfulH3373 and afraid,H2730 let him returnH7725 and depart earlyH6852 from mountH4480 Gilead.H1568 And there returnedH7725 ofH4480 the peopleH5971 twentyH6242 and twoH8147 thousand;H505 and there remainedH7604 tenH6235 thousand.H505",
+                            "text": "NowH6258 therefore go to,H4994 proclaimH7121 in the earsH241 of the people,H5971 saying,H559 WhosoeverH4310 is fearfulH3373 and afraid,H2730 let him returnH7725 and depart earlyH6852 from mountH4480 Gilead.H1568",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And there returnedH7725 ofH4480 the peopleH5971 twentyH6242 and twoH8147 thousand;H505 and there remainedH7604 tenH6235 thousand.H505",
                             "redLetter": false
                         }
                     ]
@@ -1919,8 +1955,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Gideon,H1439 The peopleH5971 are yetH5750 too many;H7227 bring them downH3381 untoH413 the water,H4325 and I will tryH6884 them for thee there:H8033 and it shall be,H1961 that of whomH834 I sayH559 untoH413 thee, ThisH2088 shall goH1980 withH854 thee, the sameH1931 shall goH1980 withH854 thee; and of whomsoeverH3605 I sayH559 untoH413 thee, ThisH2088 shall notH3808 goH1980 withH5973 thee, the sameH1931 shall notH3808 go.H1980",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Gideon,H1439 The peopleH5971 are yetH5750 too many;H7227 bring them downH3381 untoH413 the water,H4325 and I will tryH6884 them for thee there:H8033 and it shall be,H1961 that of whomH834 I sayH559 untoH413 thee, ThisH2088 shall goH1980 withH854 thee, the sameH1931 shall goH1980 withH854 thee; and of whomsoeverH3605 I sayH559 untoH413 thee, ThisH2088 shall notH3808 goH1980 withH5973 thee, the sameH1931 shall notH3808 go.H1980",
+                            "text": "And the LORDH3068 saidH559 untoH413 Gideon,H1439 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "The peopleH5971 are yetH5750 too many;H7227 bring them downH3381 untoH413 the water,H4325 and I will tryH6884 them for thee there:H8033 and it shall be,H1961 that of whomH834 I sayH559 untoH413 thee, ThisH2088 shall goH1980 withH854 thee, the sameH1931 shall goH1980 withH854 thee; and of whomsoeverH3605 I sayH559 untoH413 thee, ThisH2088 shall notH3808 goH1980 withH5973 thee, the sameH1931 shall notH3808 go.H1980",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1929,8 +1969,12 @@
                     "text": "So he brought downH3381 the peopleH5971 untoH413 the water:H4325 and the LORDH3068 saidH559 untoH413 Gideon,H1439 Every oneH3605 thatH834 lappethH3952 ofH4480 the waterH4325 with his tongue,H3956 asH834 a dogH3611 lappeth,H3952 him shalt thou setH3322 by himself;H905 likewise every oneH3605 thatH834 boweth downH3766 uponH5921 his kneesH1290 to drink.H8354",
                     "segments": [
                         {
-                            "text": "So he brought downH3381 the peopleH5971 untoH413 the water:H4325 and the LORDH3068 saidH559 untoH413 Gideon,H1439 Every oneH3605 thatH834 lappethH3952 ofH4480 the waterH4325 with his tongue,H3956 asH834 a dogH3611 lappeth,H3952 him shalt thou setH3322 by himself;H905 likewise every oneH3605 thatH834 boweth downH3766 uponH5921 his kneesH1290 to drink.H8354",
+                            "text": "So he brought downH3381 the peopleH5971 untoH413 the water:H4325 and the LORDH3068 saidH559 untoH413 Gideon,H1439 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Every oneH3605 thatH834 lappethH3952 ofH4480 the waterH4325 with his tongue,H3956 asH834 a dogH3611 lappeth,H3952 him shalt thou setH3322 by himself;H905 likewise every oneH3605 thatH834 boweth downH3766 uponH5921 his kneesH1290 to drink.H8354",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1949,8 +1993,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Gideon,H1439 By the threeH7969 hundredH3967 menH376 that lappedH3952 will I saveH3467 you, and deliverH5414 the MidianitesH4080 into thine hand:H3027 and let allH3605 the other peopleH5971 goH1980 every manH376 unto his place.H4725",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Gideon,H1439 By the threeH7969 hundredH3967 menH376 that lappedH3952 will I saveH3467 you, and deliverH5414 the MidianitesH4080 into thine hand:H3027 and let allH3605 the other peopleH5971 goH1980 every manH376 unto his place.H4725",
+                            "text": "And the LORDH3068 saidH559 untoH413 Gideon,H1439 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "By the threeH7969 hundredH3967 menH376 that lappedH3952 will I saveH3467 you, and deliverH5414 the MidianitesH4080 into thine hand:H3027 and let allH3605 the other peopleH5971 goH1980 every manH376 unto his place.H4725",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1969,8 +2017,12 @@
                     "text": "And it came to passH1961 the sameH1931 night,H3915 that the LORDH3068 saidH559 untoH413 him, Arise,H6965 get thee downH3381 unto the host;H4264 forH3588 I have deliveredH5414 it into thine hand.H3027",
                     "segments": [
                         {
-                            "text": "And it came to passH1961 the sameH1931 night,H3915 that the LORDH3068 saidH559 untoH413 him, Arise,H6965 get thee downH3381 unto the host;H4264 forH3588 I have deliveredH5414 it into thine hand.H3027",
+                            "text": "And it came to passH1961 the sameH1931 night,H3915 that the LORDH3068 saidH559 untoH413 him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Arise,H6965 get thee downH3381 unto the host;H4264 forH3588 I have deliveredH5414 it into thine hand.H3027",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1980,7 +2032,7 @@
                     "segments": [
                         {
                             "text": "But ifH518 thouH859 fearH3372 to go down,H3381 goH3381 thouH859 with PhurahH6513 thy servantH5288 downH3381 toH413 the host:H4264",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1989,7 +2041,11 @@
                     "text": "And thou shalt hearH8085 whatH4100 they say;H1696 and afterwardH310 shall thine handsH3027 be strengthenedH2388 to go downH3381 unto the host.H4264 Then went he downH3381 with PhurahH6513 his servantH5288 untoH413 the outsideH7097 of the armed menH2571 thatH834 were in the host.H4264",
                     "segments": [
                         {
-                            "text": "And thou shalt hearH8085 whatH4100 they say;H1696 and afterwardH310 shall thine handsH3027 be strengthenedH2388 to go downH3381 unto the host.H4264 Then went he downH3381 with PhurahH6513 his servantH5288 untoH413 the outsideH7097 of the armed menH2571 thatH834 were in the host.H4264",
+                            "text": "And thou shalt hearH8085 whatH4100 they say;H1696 and afterwardH310 shall thine handsH3027 be strengthenedH2388 to go downH3381 unto the host.H4264",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " Then went he downH3381 with PhurahH6513 his servantH5288 untoH413 the outsideH7097 of the armed menH2571 thatH834 were in the host.H4264",
                             "redLetter": false
                         }
                     ]
@@ -3174,8 +3230,12 @@
                     "text": "And the LORDH3068 saidH559 untoH3413 the childrenH1121 of Israel,H3478 Did notH3808 I deliver you from the Egyptians,H4480 and fromH4480 the Amorites,H567 fromH4480 the childrenH1121 of Ammon,H5983 and fromH4480 the Philistines?H6430",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH3413 the childrenH1121 of Israel,H3478 Did notH3808 I deliver you from the Egyptians,H4480 and fromH4480 the Amorites,H567 fromH4480 the childrenH1121 of Ammon,H5983 and fromH4480 the Philistines?H6430",
+                            "text": "And the LORDH3068 saidH559 untoH3413 the childrenH1121 of Israel,H3478 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Did notH3808 I deliver you from the Egyptians,H4480 and fromH4480 the Amorites,H567 fromH4480 the childrenH1121 of Ammon,H5983 and fromH4480 the Philistines?H6430",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3185,7 +3245,7 @@
                     "segments": [
                         {
                             "text": "The ZidoniansH6722 also, and the Amalekites,H6002 and the Maonites,H4584 did oppressH3905 you; and ye criedH6817 toH413 me, and I deliveredH3467 you out of their hand.H4480",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3195,7 +3255,7 @@
                     "segments": [
                         {
                             "text": "Yet yeH859 have forsakenH5800 me, and servedH5647 otherH312 gods:H430 whereforeH3651 I will deliverH3467 you noH3808 more.H3254",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3205,7 +3265,7 @@
                     "segments": [
                         {
                             "text": "GoH1980 and cryH2199 untoH413 the godsH430 whichH834 ye have chosen;H977 let themH1992 deliverH3467 you in the timeH6256 of your tribulation.H6869",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5724,8 +5784,12 @@
                     "text": "And the childrenH1121 of IsraelH3478 arose,H6965 and went upH5927 to the house of God,H1008 and asked counselH7592 of God,H430 and said,H559 WhichH4310 of us shall go upH5927 firstH8462 to the battleH4421 againstH5973 the childrenH1121 of Benjamin?H1144 And the LORDH3068 said,H559 JudahH3063 shall go up first.H8462",
                     "segments": [
                         {
-                            "text": "And the childrenH1121 of IsraelH3478 arose,H6965 and went upH5927 to the house of God,H1008 and asked counselH7592 of God,H430 and said,H559 WhichH4310 of us shall go upH5927 firstH8462 to the battleH4421 againstH5973 the childrenH1121 of Benjamin?H1144 And the LORDH3068 said,H559 JudahH3063 shall go up first.H8462",
+                            "text": "And the childrenH1121 of IsraelH3478 arose,H6965 and went upH5927 to the house of God,H1008 and asked counselH7592 of God,H430 and said,H559 WhichH4310 of us shall go upH5927 firstH8462 to the battleH4421 againstH5973 the childrenH1121 of Benjamin?H1144 And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "JudahH3063 shall go up first.H8462",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5774,7 +5838,15 @@
                     "text": "(And the childrenH1121 of IsraelH3478 went upH5927 and weptH1058 beforeH6440 the LORDH3068 untilH5704 even,H6153 and asked counselH7592 of the LORD,H3068 saying,H559 Shall I go upH5066 againH3254 to battleH4421 againstH5973 the childrenH1121 of BenjaminH1144 my brother?H251 And the LORDH3068 said,H559 Go upH5927 againstH413 him.)",
                     "segments": [
                         {
-                            "text": "(And the childrenH1121 of IsraelH3478 went upH5927 and weptH1058 beforeH6440 the LORDH3068 untilH5704 even,H6153 and asked counselH7592 of the LORD,H3068 saying,H559 Shall I go upH5066 againH3254 to battleH4421 againstH5973 the childrenH1121 of BenjaminH1144 my brother?H251 And the LORDH3068 said,H559 Go upH5927 againstH413 him.)",
+                            "text": "(And the childrenH1121 of IsraelH3478 went upH5927 and weptH1058 beforeH6440 the LORDH3068 untilH5704 even,H6153 and asked counselH7592 of the LORD,H3068 saying,H559 Shall I go upH5066 againH3254 to battleH4421 againstH5973 the childrenH1121 of BenjaminH1144 my brother?H251 And the LORDH3068 said,H559 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Go upH5927 againstH413 him.",
+                            "redLetter": true
+                        },
+                        {
+                            "text": ")",
                             "redLetter": false
                         }
                     ]
@@ -5824,8 +5896,12 @@
                     "text": "And Phinehas,H6372 the sonH1121 of Eleazar,H499 the sonH1121 of Aaron,H175 stoodH5975 beforeH6440 it in thoseH1992 days,)H3117 saying,H559 Shall I yetH5750 againH3254 go outH3318 to battleH4421 againstH5973 the childrenH1121 of BenjaminH1144 my brother,H251 orH518 shall I cease?H2308 And the LORDH3068 said,H559 Go up;H5927 forH3588 to morrowH4279 I will deliverH5414 them into thine hand.H3027",
                     "segments": [
                         {
-                            "text": "And Phinehas,H6372 the sonH1121 of Eleazar,H499 the sonH1121 of Aaron,H175 stoodH5975 beforeH6440 it in thoseH1992 days,)H3117 saying,H559 Shall I yetH5750 againH3254 go outH3318 to battleH4421 againstH5973 the childrenH1121 of BenjaminH1144 my brother,H251 orH518 shall I cease?H2308 And the LORDH3068 said,H559 Go up;H5927 forH3588 to morrowH4279 I will deliverH5414 them into thine hand.H3027",
+                            "text": "And Phinehas,H6372 the sonH1121 of Eleazar,H499 the sonH1121 of Aaron,H175 stoodH5975 beforeH6440 it in thoseH1992 days,)H3117 saying,H559 Shall I yetH5750 againH3254 go outH3318 to battleH4421 againstH5973 the childrenH1121 of BenjaminH1144 my brother,H251 orH518 shall I cease?H2308 And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Go up;H5927 forH3588 to morrowH4279 I will deliverH5414 them into thine hand.H3027",
+                            "redLetter": true
                         }
                     ]
                 },

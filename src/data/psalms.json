@@ -125,7 +125,7 @@
                     "segments": [
                         {
                             "text": "Yet have IH589 setH5258 my kingH4428 uponH5921 my holyH6944 hillH2022 of Zion.H6726",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1374,8 +1374,16 @@
                     "text": "For the oppressionH4480 of the poor,H6041 for the sighingH4480 of the needy,H34 nowH6258 will I arise,H6965 saithH559 the LORD;H3068 I will setH7896 him in safetyH3468 from him that puffethH6315 at him.",
                     "segments": [
                         {
-                            "text": "For the oppressionH4480 of the poor,H6041 for the sighingH4480 of the needy,H34 nowH6258 will I arise,H6965 saithH559 the LORD;H3068 I will setH7896 him in safetyH3468 from him that puffethH6315 at him.",
+                            "text": "For the oppressionH4480 of the poor,H6041 for the sighingH4480 of the needy,H34 nowH6258 will I arise,H6965",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " saithH559 the LORD;H3068 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will setH7896 him in safetyH3468 from him that puffethH6315 at him.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7075,7 +7083,7 @@
                     "segments": [
                         {
                             "text": "Be still,H7503 and knowH3045 thatH3588 IH595 am God:H430 I will be exaltedH7311 among the heathen,H1471 I will be exaltedH7311 in the earth.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7585,7 +7593,7 @@
                     "segments": [
                         {
                             "text": "Gather my saints togetherH622 unto me; those that have madeH3772 a covenantH1285 with me byH5921 sacrifice.H2077",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7605,7 +7613,7 @@
                     "segments": [
                         {
                             "text": "Hear,H8085 O my people,H5971 and I will speak;H1696 O Israel,H3478 and I will testifyH5749 against thee: IH595 am God,H430 even thy God.H430",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7615,7 +7623,7 @@
                     "segments": [
                         {
                             "text": "I will notH3808 reproveH3198 thee forH5921 thy sacrificesH2077 or thy burnt offerings,H5930 to have been continuallyH8548 beforeH5048 me.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7625,7 +7633,7 @@
                     "segments": [
                         {
                             "text": "I will takeH3947 noH3808 bullockH6499 out of thy house,H4480 nor he goatsH6260 out of thy folds.H4480",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7635,7 +7643,7 @@
                     "segments": [
                         {
                             "text": "ForH3588 everyH3605 beastH2416 of the forestH3293 is mine, and the cattleH929 upon a thousandH505 hills.H2042",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7645,7 +7653,7 @@
                     "segments": [
                         {
                             "text": "I knowH3045 allH3605 the fowlsH5775 of the mountains:H2022 and the wild beastsH2123 of the fieldH7704 are mine.H5978",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7655,7 +7663,7 @@
                     "segments": [
                         {
                             "text": "IfH518 I were hungry,H7456 I would notH3808 tellH559 thee: forH3588 the worldH8398 is mine, and the fulnessH4393 thereof.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7665,7 +7673,7 @@
                     "segments": [
                         {
                             "text": "Will I eatH398 the fleshH1320 of bulls,H47 or drinkH8354 the bloodH1818 of goats?H6260",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7675,7 +7683,7 @@
                     "segments": [
                         {
                             "text": "OfferH2076 unto GodH430 thanksgiving;H8426 and payH7999 thy vowsH5088 unto the most High:H5945",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7685,7 +7693,7 @@
                     "segments": [
                         {
                             "text": "And call uponH7121 me in the dayH3117 of trouble:H6869 I will deliverH2502 thee, and thou shalt glorifyH3513 me.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7694,8 +7702,12 @@
                     "text": "But unto the wickedH7563 GodH430 saith,H559 WhatH4100 hast thou to do to declareH5608 my statutes,H2706 or that thou shouldest takeH5375 my covenantH1285 inH5921 thy mouth?H6310",
                     "segments": [
                         {
-                            "text": "But unto the wickedH7563 GodH430 saith,H559 WhatH4100 hast thou to do to declareH5608 my statutes,H2706 or that thou shouldest takeH5375 my covenantH1285 inH5921 thy mouth?H6310",
+                            "text": "But unto the wickedH7563 GodH430 saith,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "WhatH4100 hast thou to do to declareH5608 my statutes,H2706 or that thou shouldest takeH5375 my covenantH1285 inH5921 thy mouth?H6310",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7705,7 +7717,7 @@
                     "segments": [
                         {
                             "text": "Seeing thouH859 hatestH8130 instruction,H4148 and castestH7993 my wordsH1697 behindH310 thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7715,7 +7727,7 @@
                     "segments": [
                         {
                             "text": "WhenH518 thou sawestH7200 a thief,H1590 then thou consentedstH7521 withH5973 him, and hast been partakerH2506 withH5973 adulterers.H5003",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7725,7 +7737,7 @@
                     "segments": [
                         {
                             "text": "Thou givestH7971 thy mouthH6310 to evil,H7451 and thy tongueH3956 framethH6775 deceit.H4820",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7735,7 +7747,7 @@
                     "segments": [
                         {
                             "text": "Thou sittestH3427 and speakestH1696 against thy brother;H251 thou slanderestH5414 thine own mother'sH517 son.H1121",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7745,7 +7757,7 @@
                     "segments": [
                         {
                             "text": "TheseH428 things hast thou done,H6213 and I kept silence;H2790 thou thoughtestH1819 that I wasH1961 altogetherH1961 such an one as thyself:H3644 but I will reproveH3198 thee, and set them in orderH6186 before thine eyes.H5869",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7755,7 +7767,7 @@
                     "segments": [
                         {
                             "text": "NowH4994 considerH995 this,H2063 ye that forgetH7911 God,H433 lestH6435 I tear you in pieces,H2963 and there be noneH369 to deliver.H5337",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7765,7 +7777,7 @@
                     "segments": [
                         {
                             "text": "Whoso offerethH2076 praiseH8426 glorifiethH3513 me: and to him that orderethH7760 his conversationH1870 aright will I shewH7200 the salvationH3468 of God.H430",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 }
@@ -9034,8 +9046,12 @@
                     "text": "GodH430 hath spokenH1696 in his holiness;H6944 I will rejoice,H5937 I will divideH2505 Shechem,H7927 and mete outH4058 the valleyH6010 of Succoth.H5523",
                     "segments": [
                         {
-                            "text": "GodH430 hath spokenH1696 in his holiness;H6944 I will rejoice,H5937 I will divideH2505 Shechem,H7927 and mete outH4058 the valleyH6010 of Succoth.H5523",
+                            "text": "GodH430 hath spokenH1696 in his holiness;H6944 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will rejoice,H5937 I will divideH2505 Shechem,H7927 and mete outH4058 the valleyH6010 of Succoth.H5523",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -9045,7 +9061,7 @@
                     "segments": [
                         {
                             "text": "GileadH1568 is mine, and ManassehH4519 is mine; EphraimH669 also is the strengthH4581 of mine head;H7218 JudahH3063 is my lawgiver;H2710",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -9055,7 +9071,7 @@
                     "segments": [
                         {
                             "text": "MoabH4124 is my washpot;H5518 overH5921 EdomH123 will I cast outH7993 my shoe:H5275 Philistia,H6429 triumphH7321 thou becauseH5921 of me.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -10164,8 +10180,12 @@
                     "text": "The LordH136 said,H559 I will bring againH7725 from Bashan,H4480 I will bring my people againH7725 from the depthsH4480 of the sea:H3220",
                     "segments": [
                         {
-                            "text": "The LordH136 said,H559 I will bring againH7725 from Bashan,H4480 I will bring my people againH7725 from the depthsH4480 of the sea:H3220",
+                            "text": "The LordH136 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will bring againH7725 from Bashan,H4480 I will bring my people againH7725 from the depthsH4480 of the sea:H3220",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -10175,7 +10195,7 @@
                     "segments": [
                         {
                             "text": "ThatH4616 thy footH7272 may be dippedH4272 in the bloodH1818 of thine enemies,H4480 and the tongueH3956 of thy dogsH3611 in the same.H4482",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -11710,7 +11730,7 @@
                     "segments": [
                         {
                             "text": "WhenH3588 I shall receiveH3947 the congregationH4150 IH589 will judgeH8199 uprightly.H4339",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -11719,7 +11739,11 @@
                     "text": "The earthH776 and allH3605 the inhabitantsH3427 thereof are dissolved:H4127 IH595 bear upH8505 the pillarsH5982 of it. Selah.H5542",
                     "segments": [
                         {
-                            "text": "The earthH776 and allH3605 the inhabitantsH3427 thereof are dissolved:H4127 IH595 bear upH8505 the pillarsH5982 of it. Selah.H5542",
+                            "text": "The earthH776 and allH3605 the inhabitantsH3427 thereof are dissolved:H4127 IH595 bear upH8505 the pillarsH5982 of it.",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " Selah.H5542",
                             "redLetter": false
                         }
                     ]
@@ -11730,7 +11754,7 @@
                     "segments": [
                         {
                             "text": "I saidH559 unto the fools,H1984 Deal not foolishly:H408 and to the wicked,H7563 Lift not upH7311 the horn:H7161",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -11740,7 +11764,7 @@
                     "segments": [
                         {
                             "text": "Lift not upH7311 your hornH7161 on high:H4791 speakH1696 not with a stiffH6277 neck.H6677",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13240,7 +13264,7 @@
                     "segments": [
                         {
                             "text": "I removedH5493 his shoulderH7926 from the burden:H4480 his handsH3709 were deliveredH5674 from the pots.H4480",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13249,7 +13273,11 @@
                     "text": "Thou calledstH7121 in trouble,H6869 and I deliveredH2502 thee; I answeredH6030 thee in the secret placeH5643 of thunder:H7482 I provedH974 thee atH5921 the watersH4325 of Meribah.H4809 Selah.H5542",
                     "segments": [
                         {
-                            "text": "Thou calledstH7121 in trouble,H6869 and I deliveredH2502 thee; I answeredH6030 thee in the secret placeH5643 of thunder:H7482 I provedH974 thee atH5921 the watersH4325 of Meribah.H4809 Selah.H5542",
+                            "text": "Thou calledstH7121 in trouble,H6869 and I deliveredH2502 thee; I answeredH6030 thee in the secret placeH5643 of thunder:H7482 I provedH974 thee atH5921 the watersH4325 of Meribah.H4809",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " Selah.H5542",
                             "redLetter": false
                         }
                     ]
@@ -13260,7 +13288,7 @@
                     "segments": [
                         {
                             "text": "Hear,H8085 O my people,H5971 and I will testifyH5749 unto thee: O Israel,H3478 ifH518 thou wilt hearkenH8085 unto me;",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13270,7 +13298,7 @@
                     "segments": [
                         {
                             "text": "There shall noH3808 strangeH2114 godH410 beH1961 in thee; neitherH3808 shalt thou worshipH7812 any strangeH5236 god.H410",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13280,7 +13308,7 @@
                     "segments": [
                         {
                             "text": "IH595 am the LORDH3068 thy God,H430 which broughtH5927 thee out of the landH4480 of Egypt:H4714 open thy mouthH6310 wide,H7337 and I will fillH4390 it.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13290,7 +13318,7 @@
                     "segments": [
                         {
                             "text": "But my peopleH5971 would notH3808 hearkenH8085 to my voice;H6963 and IsraelH3478 wouldH14 noneH3808 of me.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13300,7 +13328,7 @@
                     "segments": [
                         {
                             "text": "So I gave them upH7971 unto their own hearts'H3820 lust:H8307 and they walkedH1980 in their own counsels.H4156",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13310,7 +13338,7 @@
                     "segments": [
                         {
                             "text": "Oh thatH3863 my peopleH5971 had hearkenedH8085 unto me, and IsraelH3478 had walkedH1980 in my ways!H1870",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13320,7 +13348,7 @@
                     "segments": [
                         {
                             "text": "I should soonH4592 have subduedH3665 their enemies,H341 and turnedH7725 my handH3027 againstH5921 their adversaries.H6862",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13330,7 +13358,7 @@
                     "segments": [
                         {
                             "text": "The hatersH8130 of the LORDH3068 should have submittedH3584 themselves unto him: but their timeH6256 should have enduredH1961 for ever.H5769",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13340,7 +13368,7 @@
                     "segments": [
                         {
                             "text": "He should have fedH398 them also with the finestH4480 of the wheat:H2406 and with honeyH1706 out of the rockH4480 should I have satisfiedH7646 thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 }
@@ -13364,7 +13392,11 @@
                     "text": "How longH5704 will ye judgeH8199 unjustly,H5766 and acceptH5375 the personsH6440 of the wicked?H7563 Selah.H5542",
                     "segments": [
                         {
-                            "text": "How longH5704 will ye judgeH8199 unjustly,H5766 and acceptH5375 the personsH6440 of the wicked?H7563 Selah.H5542",
+                            "text": "How longH5704 will ye judgeH8199 unjustly,H5766 and acceptH5375 the personsH6440 of the wicked?H7563",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " Selah.H5542",
                             "redLetter": false
                         }
                     ]
@@ -13375,7 +13407,7 @@
                     "segments": [
                         {
                             "text": "DefendH8199 the poorH1800 and fatherless:H3490 do justiceH6663 to the afflictedH6041 and needy.H7326",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13385,7 +13417,7 @@
                     "segments": [
                         {
                             "text": "DeliverH6403 the poorH1800 and needy:H34 ridH5337 them out of the handH4480 of the wicked.H7563",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13405,7 +13437,7 @@
                     "segments": [
                         {
                             "text": "IH589 have said,H559 Ye are gods;H430 and allH3605 of youH859 are childrenH1121 of the most High.H5945",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -13415,7 +13447,7 @@
                     "segments": [
                         {
                             "text": "ButH403 ye shall dieH4191 like men,H120 and fallH5307 like oneH259 of the princes.H8269",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14340,7 +14372,7 @@
                     "segments": [
                         {
                             "text": "I have madeH3772 a covenantH1285 with my chosen,H972 I have swornH7650 unto DavidH1732 my servant,H5650",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14349,7 +14381,11 @@
                     "text": "Thy seedH2233 will I establishH3559 for ever,H5704 and build upH1129 thy throneH3678 to all generations.H1755 Selah.H5542",
                     "segments": [
                         {
-                            "text": "Thy seedH2233 will I establishH3559 for ever,H5704 and build upH1129 thy throneH3678 to all generations.H1755 Selah.H5542",
+                            "text": "Thy seedH2233 will I establishH3559 for ever,H5704 and build upH1129 thy throneH3678 to all generations.H1755",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " Selah.H5542",
                             "redLetter": false
                         }
                     ]
@@ -14499,8 +14535,12 @@
                     "text": "ThenH227 thou spakestH1696 in visionH2377 to thy holy one,H2623 and saidst,H559 I have laidH7737 helpH5828 uponH5921 one that is mighty;H1368 I have exaltedH7311 one chosenH970 out of the people.H4480",
                     "segments": [
                         {
-                            "text": "ThenH227 thou spakestH1696 in visionH2377 to thy holy one,H2623 and saidst,H559 I have laidH7737 helpH5828 uponH5921 one that is mighty;H1368 I have exaltedH7311 one chosenH970 out of the people.H4480",
+                            "text": "ThenH227 thou spakestH1696 in visionH2377 to thy holy one,H2623 and saidst,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I have laidH7737 helpH5828 uponH5921 one that is mighty;H1368 I have exaltedH7311 one chosenH970 out of the people.H4480",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14510,7 +14550,7 @@
                     "segments": [
                         {
                             "text": "I have foundH4672 DavidH1732 my servant;H5650 with my holyH6944 oilH8081 have I anointedH4886 him:",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14520,7 +14560,7 @@
                     "segments": [
                         {
                             "text": "WithH5973 whomH834 my handH3027 shall be established:H3559 mine armH2220 alsoH637 shall strengthenH553 him.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14530,7 +14570,7 @@
                     "segments": [
                         {
                             "text": "The enemyH341 shall notH3808 exactH5378 upon him; norH3808 the sonH1121 of wickednessH5766 afflictH6031 him.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14540,7 +14580,7 @@
                     "segments": [
                         {
                             "text": "And I will beat downH3807 his foesH6862 before his face,H4480 and plagueH5062 them that hateH8130 him.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14550,7 +14590,7 @@
                     "segments": [
                         {
                             "text": "But my faithfulnessH530 and my mercyH2617 shall be withH5973 him: and in my nameH8034 shall his hornH7161 be exalted.H7311",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14560,7 +14600,7 @@
                     "segments": [
                         {
                             "text": "I will setH7760 his handH3027 also in the sea,H3220 and his right handH3225 in the rivers.H5104",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14569,7 +14609,11 @@
                     "text": "HeH1931 shall cryH7121 unto me, ThouH859 art my father,H1 my God,H410 and the rockH6697 of my salvation.H3444",
                     "segments": [
                         {
-                            "text": "HeH1931 shall cryH7121 unto me, ThouH859 art my father,H1 my God,H410 and the rockH6697 of my salvation.H3444",
+                            "text": "HeH1931 shall cryH7121 unto me,",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " ThouH859 art my father,H1 my God,H410 and the rockH6697 of my salvation.H3444",
                             "redLetter": false
                         }
                     ]
@@ -14580,7 +14624,7 @@
                     "segments": [
                         {
                             "text": "AlsoH637 IH589 will makeH5414 him my firstborn,H1060 higherH5945 than the kingsH4428 of the earth.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14590,7 +14634,7 @@
                     "segments": [
                         {
                             "text": "My mercyH2617 will I keepH8104 for him for evermore,H5769 and my covenantH1285 shall stand fastH539 with him.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14600,7 +14644,7 @@
                     "segments": [
                         {
                             "text": "His seedH2233 also will I makeH7760 to endure for ever,H5703 and his throneH3678 as the daysH3117 of heaven.H8064",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14610,7 +14654,7 @@
                     "segments": [
                         {
                             "text": "IfH518 his childrenH1121 forsakeH5800 my law,H8451 and walkH1980 notH3808 in my judgments;H4941",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14620,7 +14664,7 @@
                     "segments": [
                         {
                             "text": "IfH518 they breakH2490 my statutes,H2708 and keepH8104 notH3808 my commandments;H4687",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14630,7 +14674,7 @@
                     "segments": [
                         {
                             "text": "Then will I visitH6485 their transgressionH6588 with the rod,H7626 and their iniquityH5771 with stripes.H5061",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14640,7 +14684,7 @@
                     "segments": [
                         {
                             "text": "Nevertheless my lovingkindnessH2617 will I notH3808 utterly takeH6331 fromH4480 him, norH3808 suffer my faithfulness to fail.H8266",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14650,7 +14694,7 @@
                     "segments": [
                         {
                             "text": "My covenantH1285 will I notH3808 break,H2490 norH3808 alterH8138 the thing that is gone outH4161 of my lips.H8193",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14660,7 +14704,7 @@
                     "segments": [
                         {
                             "text": "OnceH259 have I swornH7650 by my holinessH6944 that I will notH518 lieH3576 unto David.H1732",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14670,7 +14714,7 @@
                     "segments": [
                         {
                             "text": "His seedH2233 shall endureH1961 for ever,H5769 and his throneH3678 as the sunH8121 beforeH5048 me.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -14679,7 +14723,11 @@
                     "text": "It shall be establishedH3559 for everH5769 as the moon,H3394 and as a faithfulH539 witnessH5707 in heaven.H7834 Selah.H5542",
                     "segments": [
                         {
-                            "text": "It shall be establishedH3559 for everH5769 as the moon,H3394 and as a faithfulH539 witnessH5707 in heaven.H7834 Selah.H5542",
+                            "text": "It shall be establishedH3559 for everH5769 as the moon,H3394 and as a faithfulH539 witnessH5707 in heaven.H7834",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " Selah.H5542",
                             "redLetter": false
                         }
                     ]
@@ -15150,7 +15198,7 @@
                     "segments": [
                         {
                             "text": "BecauseH3588 he hath set his loveH2836 upon me, therefore will I deliverH6403 him: I will set him on high,H7682 becauseH3588 he hath knownH3045 my name.H8034",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -15160,7 +15208,7 @@
                     "segments": [
                         {
                             "text": "He shall call uponH7121 me, and I will answerH6030 him: IH595 will be withH5973 him in trouble;H6869 I will deliverH2502 him, and honourH3513 him.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -15170,7 +15218,7 @@
                     "segments": [
                         {
                             "text": "With longH753 lifeH3117 will I satisfyH7646 him, and shewH7200 him my salvation.H3444",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 }
@@ -15700,7 +15748,7 @@
                     "segments": [
                         {
                             "text": "HardenH7185 notH408 your heart,H3824 as in the provocation,H4808 and as in the dayH3117 of temptationH4531 in the wilderness:H4057",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -15710,7 +15758,7 @@
                     "segments": [
                         {
                             "text": "WhenH834 your fathersH1 temptedH5254 me, provedH974 me, andH1571 sawH7200 my work.H6467",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -15720,7 +15768,7 @@
                     "segments": [
                         {
                             "text": "FortyH705 yearsH8141 long was I grievedH6962 with this generation,H1755 and said,H559 ItH1992 is a peopleH5971 that do errH8582 in their heart,H3824 and theyH1992 have notH3808 knownH3045 my ways:H1870",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -15730,7 +15778,7 @@
                     "segments": [
                         {
                             "text": "Unto whomH834 I swareH7650 in my wrathH639 thatH518 they should not enterH935 intoH413 my rest.H4496",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 }
@@ -17299,8 +17347,12 @@
                     "text": "Saying,H559 Unto thee will I giveH5414 the landH776 of Canaan,H3667 the lotH2256 of your inheritance:H5159",
                     "segments": [
                         {
-                            "text": "Saying,H559 Unto thee will I giveH5414 the landH776 of Canaan,H3667 the lotH2256 of your inheritance:H5159",
+                            "text": "Saying,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Unto thee will I giveH5414 the landH776 of Canaan,H3667 the lotH2256 of your inheritance:H5159",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -17339,8 +17391,12 @@
                     "text": "Saying, TouchH5060 notH408 mine anointed,H4899 and do my prophetsH5030 noH408 harm.H7489",
                     "segments": [
                         {
-                            "text": "Saying, TouchH5060 notH408 mine anointed,H4899 and do my prophetsH5030 noH408 harm.H7489",
+                            "text": "Saying, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "TouchH5060 notH408 mine anointed,H4899 and do my prophetsH5030 noH408 harm.H7489",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -18634,8 +18690,12 @@
                     "text": "GodH430 hath spokenH1696 in his holiness;H6944 I will rejoice,H5937 I will divideH2505 Shechem,H7927 and mete outH4058 the valleyH6010 of Succoth.H5523",
                     "segments": [
                         {
-                            "text": "GodH430 hath spokenH1696 in his holiness;H6944 I will rejoice,H5937 I will divideH2505 Shechem,H7927 and mete outH4058 the valleyH6010 of Succoth.H5523",
+                            "text": "GodH430 hath spokenH1696 in his holiness;H6944 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will rejoice,H5937 I will divideH2505 Shechem,H7927 and mete outH4058 the valleyH6010 of Succoth.H5523",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -18645,7 +18705,7 @@
                     "segments": [
                         {
                             "text": "GileadH1568 is mine; ManassehH4519 is mine; EphraimH669 also is the strengthH4581 of mine head;H7218 JudahH3063 is my lawgiver;H2710",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -18655,7 +18715,7 @@
                     "segments": [
                         {
                             "text": "MoabH4124 is my washpot;H5518 overH5921 EdomH123 will I cast outH7993 my shoe;H5275 overH5921 PhilistiaH6429 will I triumph.H7321",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -19024,8 +19084,12 @@
                     "text": "A PsalmH4210 of David.H1732 The LORDH3068 saidH5002 unto my Lord,H113 SitH3427 thou at my right hand,H3225 untilH5704 I makeH7896 thine enemiesH341 thy footstool.H1916",
                     "segments": [
                         {
-                            "text": "A PsalmH4210 of David.H1732 The LORDH3068 saidH5002 unto my Lord,H113 SitH3427 thou at my right hand,H3225 untilH5704 I makeH7896 thine enemiesH341 thy footstool.H1916",
+                            "text": "A PsalmH4210 of David.H1732 The LORDH3068 saidH5002 unto my Lord,H113 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "SitH3427 thou at my right hand,H3225 untilH5704 I makeH7896 thine enemiesH341 thy footstool.H1916",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -19054,8 +19118,12 @@
                     "text": "The LORDH3068 hath sworn,H7650 and will notH3808 repent,H5162 ThouH859 art a priestH3548 for everH5769 afterH5921 the orderH1700 of Melchizedek.H4442",
                     "segments": [
                         {
-                            "text": "The LORDH3068 hath sworn,H7650 and will notH3808 repent,H5162 ThouH859 art a priestH3548 for everH5769 afterH5921 the orderH1700 of Melchizedek.H4442",
+                            "text": "The LORDH3068 hath sworn,H7650 and will notH3808 repent,H5162 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "ThouH859 art a priestH3548 for everH5769 afterH5921 the orderH1700 of Melchizedek.H4442",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -22884,8 +22952,12 @@
                     "text": "The LORDH3068 hath swornH7650 in truthH571 unto David;H1732 he will notH3808 turnH7725 fromH4480 it; Of the fruitH4480 of thy bodyH990 will I setH7896 upon thy throne.H3678",
                     "segments": [
                         {
-                            "text": "The LORDH3068 hath swornH7650 in truthH571 unto David;H1732 he will notH3808 turnH7725 fromH4480 it; Of the fruitH4480 of thy bodyH990 will I setH7896 upon thy throne.H3678",
+                            "text": "The LORDH3068 hath swornH7650 in truthH571 unto David;H1732 he will notH3808 turnH7725 fromH4480 it; ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Of the fruitH4480 of thy bodyH990 will I setH7896 upon thy throne.H3678",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -22895,7 +22967,7 @@
                     "segments": [
                         {
                             "text": "IfH518 thy childrenH1121 will keepH8104 my covenantH1285 and my testimonyH5713 thatH2097 I shall teachH3925 them, their childrenH1121 shall alsoH1571 sitH3427 upon thy throneH3678 for evermore.H5704",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -22915,7 +22987,7 @@
                     "segments": [
                         {
                             "text": "ThisH2063 is my restH4496 for ever:H5704 hereH6311 will I dwell;H3427 forH3588 I have desiredH183 it.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -22925,7 +22997,7 @@
                     "segments": [
                         {
                             "text": "I will abundantly blessH1288 her provision:H6718 I will satisfyH7646 her poorH34 with bread.H3899",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -22935,7 +23007,7 @@
                     "segments": [
                         {
                             "text": "I will also clotheH3847 her priestsH3548 with salvation:H3468 and her saintsH2623 shall shout aloud for joy.H7442",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -22945,7 +23017,7 @@
                     "segments": [
                         {
                             "text": "ThereH8033 will I make the hornH7161 of DavidH1732 to bud:H6779 I have ordainedH6186 a lampH5216 for mine anointed.H4899",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -22955,7 +23027,7 @@
                     "segments": [
                         {
                             "text": "His enemiesH341 will I clotheH3847 with shame:H1322 but uponH5921 himself shall his crownH5145 flourish.H6692",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 }

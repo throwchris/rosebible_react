@@ -69,8 +69,12 @@
                     "text": "In thatH1931 nightH3915 did GodH430 appearH7200 unto Solomon,H8010 and saidH559 unto him, AskH7592 whatH4100 I shall giveH5414 thee.",
                     "segments": [
                         {
-                            "text": "In thatH1931 nightH3915 did GodH430 appearH7200 unto Solomon,H8010 and saidH559 unto him, AskH7592 whatH4100 I shall giveH5414 thee.",
+                            "text": "In thatH1931 nightH3915 did GodH430 appearH7200 unto Solomon,H8010 and saidH559 unto him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "AskH7592 whatH4100 I shall giveH5414 thee.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -109,8 +113,12 @@
                     "text": "And GodH430 saidH559 to Solomon,H8010 BecauseH3282 thisH2063 wasH1961 inH5973 thine heart,H3824 and thou hast notH3808 askedH7592 riches,H6239 wealth,H5233 or honour,H3519 nor the lifeH5315 of thine enemies,H8130 neitherH3808 yetH1571 hast askedH7592 long life;H7227 but hast askedH7592 wisdomH2451 and knowledgeH4093 for thyself, thatH834 thou mayest judgeH8199 my people,H5971 overH5921 whomH834 I have made thee king:H4427",
                     "segments": [
                         {
-                            "text": "And GodH430 saidH559 to Solomon,H8010 BecauseH3282 thisH2063 wasH1961 inH5973 thine heart,H3824 and thou hast notH3808 askedH7592 riches,H6239 wealth,H5233 or honour,H3519 nor the lifeH5315 of thine enemies,H8130 neitherH3808 yetH1571 hast askedH7592 long life;H7227 but hast askedH7592 wisdomH2451 and knowledgeH4093 for thyself, thatH834 thou mayest judgeH8199 my people,H5971 overH5921 whomH834 I have made thee king:H4427",
+                            "text": "And GodH430 saidH559 to Solomon,H8010 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "BecauseH3282 thisH2063 wasH1961 inH5973 thine heart,H3824 and thou hast notH3808 askedH7592 riches,H6239 wealth,H5233 or honour,H3519 nor the lifeH5315 of thine enemies,H8130 neitherH3808 yetH1571 hast askedH7592 long life;H7227 but hast askedH7592 wisdomH2451 and knowledgeH4093 for thyself, thatH834 thou mayest judgeH8199 my people,H5971 overH5921 whomH834 I have made thee king:H4427",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -120,7 +128,7 @@
                     "segments": [
                         {
                             "text": "WisdomH2451 and knowledgeH4093 is grantedH5414 unto thee; and I will giveH5414 thee riches,H6239 and wealth,H5233 and honour,H3519 such asH834 noneH3808 of the kingsH4428 have hadH1961 thatH834 have been beforeH6440 thee, neitherH3808 shall there any afterH310 thee haveH1961 the like.H3651",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1449,8 +1457,12 @@
                     "text": "And the LORDH3068 appearedH7200 toH413 SolomonH8010 by night,H3915 and saidH559 unto him, I have heardH8085 thy prayer,H8605 and have chosenH977 thisH2088 placeH4725 to myself for an houseH1004 of sacrifice.H2077",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 appearedH7200 toH413 SolomonH8010 by night,H3915 and saidH559 unto him, I have heardH8085 thy prayer,H8605 and have chosenH977 thisH2088 placeH4725 to myself for an houseH1004 of sacrifice.H2077",
+                            "text": "And the LORDH3068 appearedH7200 toH413 SolomonH8010 by night,H3915 and saidH559 unto him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I have heardH8085 thy prayer,H8605 and have chosenH977 thisH2088 placeH4725 to myself for an houseH1004 of sacrifice.H2077",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1460,7 +1472,7 @@
                     "segments": [
                         {
                             "text": "IfH2005 I shut upH6113 heavenH8064 that there beH1961 noH3808 rain,H4306 or ifH2005 I commandH6680 the locustsH2284 to devourH398 the land,H776 or ifH518 I sendH7971 pestilenceH1698 among my people;H5971",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1470,7 +1482,7 @@
                     "segments": [
                         {
                             "text": "If my people,H5971 whichH834 are calledH7121 by my name,H8034 shall humble themselves,H3665 and pray,H6419 and seekH1245 my face,H6440 and turnH7725 from their wickedH7451 ways;H4480 then will IH589 hearH8085 fromH4480 heaven,H8064 and will forgiveH5545 their sin,H2403 and will healH7495 their land.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1480,7 +1492,7 @@
                     "segments": [
                         {
                             "text": "NowH6258 mine eyesH5869 shall beH1961 open,H6605 and mine earsH241 attentH7183 unto the prayerH8605 that is made in thisH2088 place.H4725",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1490,7 +1502,7 @@
                     "segments": [
                         {
                             "text": "For nowH6258 have I chosenH977 and sanctifiedH6942 thisH2088 house,H1004 that my nameH8034 may beH1961 thereH8033 for ever:H5704 and mine eyesH5869 and mine heartH3820 shall beH1961 thereH8033 perpetually.H3605",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1500,7 +1512,7 @@
                     "segments": [
                         {
                             "text": "And as for thee,H859 ifH518 thou wilt walkH1980 beforeH6440 me, asH834 DavidH1732 thy fatherH1 walked,H1980 and doH6213 according to allH3605 thatH834 I have commandedH6680 thee, and shalt observeH8104 my statutesH2706 and my judgments;H4941",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1510,7 +1522,7 @@
                     "segments": [
                         {
                             "text": "Then will I stablishH6965 the throneH3678 of thy kingdom,H4438 according asH834 I have covenantedH3772 with DavidH1732 thy father,H1 saying,H559 There shall notH3808 failH3772 thee a manH376 to be rulerH4910 in Israel.H3478",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1520,7 +1532,7 @@
                     "segments": [
                         {
                             "text": "But ifH518 yeH859 turn away,H7725 and forsakeH5800 my statutesH2708 and my commandments,H4687 whichH834 I have setH5414 beforeH6440 you, and shall goH1980 and serveH5647 otherH312 gods,H430 and worshipH7812 them;",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1530,7 +1542,7 @@
                     "segments": [
                         {
                             "text": "Then will I pluck them up by the rootsH5428 out ofH4480 my landH127 whichH834 I have givenH5414 them; and thisH2088 house,H1004 whichH834 I have sanctifiedH6942 for my name,H8034 will I cast outH7993 ofH4480 my sight,H6440 and will makeH5414 it to be a proverbH4912 and a bywordH8148 among allH3605 nations.H5971",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1540,7 +1552,7 @@
                     "segments": [
                         {
                             "text": "And thisH2088 house,H1004 whichH834 isH1961 high,H5945 shall be an astonishmentH8074 to every oneH3605 that passethH5674 byH5921 it; so that he shall say,H559 WhyH4100 hath the LORDH3068 doneH6213 thusH3602 unto thisH2063 land,H776 and unto thisH2088 house?H1004",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1550,7 +1562,7 @@
                     "segments": [
                         {
                             "text": "And it shall be answered,H559 BecauseH5921 they forsookH5800 the LORDH3068 GodH430 of their fathers,H1 whichH834 brought them forthH3318 out of the landH4480 of Egypt,H4714 and laid holdH2388 on otherH312 gods,H430 and worshippedH7812 them, and servedH5647 them: thereforeH5921 hath he broughtH935 allH3605 thisH2063 evilH7451 uponH5921 them.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 }
@@ -2280,7 +2292,7 @@
                     "segments": [
                         {
                             "text": "SpeakH559 untoH413 RehoboamH7346 the sonH1121 of Solomon,H8010 kingH4428 of Judah,H3063 and toH413 allH3605 IsraelH3478 in JudahH3063 and Benjamin,H1144 saying,H559",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2289,7 +2301,11 @@
                     "text": "ThusH3541 saithH559 the LORD,H3068 Ye shall notH3808 go up,H5927 norH3808 fightH3898 againstH5973 your brethren:H251 returnH7725 every manH376 to his house:H1004 forH3588 thisH2088 thingH1697 is doneH1961 ofH4480 me. And they obeyedH8085 the wordsH1697 of the LORD,H3068 and returnedH7725 from goingH4480 againstH413 Jeroboam.H3379",
                     "segments": [
                         {
-                            "text": "ThusH3541 saithH559 the LORD,H3068 Ye shall notH3808 go up,H5927 norH3808 fightH3898 againstH5973 your brethren:H251 returnH7725 every manH376 to his house:H1004 forH3588 thisH2088 thingH1697 is doneH1961 ofH4480 me. And they obeyedH8085 the wordsH1697 of the LORD,H3068 and returnedH7725 from goingH4480 againstH413 Jeroboam.H3379",
+                            "text": "ThusH3541 saithH559 the LORD,H3068 Ye shall notH3808 go up,H5927 norH3808 fightH3898 againstH5973 your brethren:H251 returnH7725 every manH376 to his house:H1004 forH3588 thisH2088 thingH1697 is doneH1961 ofH4480 me.",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And they obeyedH8085 the wordsH1697 of the LORD,H3068 and returnedH7725 from goingH4480 againstH413 Jeroboam.H3379",
                             "redLetter": false
                         }
                     ]
@@ -2554,8 +2570,12 @@
                     "text": "And when the LORDH3068 sawH7200 thatH3588 they humbled themselves,H3665 the wordH1697 of the LORDH3068 cameH1961 toH413 Shemaiah,H8098 saying,H559 They have humbled themselves;H3665 therefore I will notH3808 destroyH7843 them, but I will grantH5414 them someH4592 deliverance;H6413 and my wrathH2534 shall notH3808 be poured outH5413 upon JerusalemH3389 by the handH3027 of Shishak.H7895",
                     "segments": [
                         {
-                            "text": "And when the LORDH3068 sawH7200 thatH3588 they humbled themselves,H3665 the wordH1697 of the LORDH3068 cameH1961 toH413 Shemaiah,H8098 saying,H559 They have humbled themselves;H3665 therefore I will notH3808 destroyH7843 them, but I will grantH5414 them someH4592 deliverance;H6413 and my wrathH2534 shall notH3808 be poured outH5413 upon JerusalemH3389 by the handH3027 of Shishak.H7895",
+                            "text": "And when the LORDH3068 sawH7200 thatH3588 they humbled themselves,H3665 the wordH1697 of the LORDH3068 cameH1961 toH413 Shemaiah,H8098 saying,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "They have humbled themselves;H3665 therefore I will notH3808 destroyH7843 them, but I will grantH5414 them someH4592 deliverance;H6413 and my wrathH2534 shall notH3808 be poured outH5413 upon JerusalemH3389 by the handH3027 of Shishak.H7895",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2565,7 +2585,7 @@
                     "segments": [
                         {
                             "text": "NeverthelessH3588 they shall beH1961 his servants;H5650 that they may knowH3045 my service,H5656 and the serviceH5656 of the kingdomsH4467 of the countries.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5259,8 +5279,12 @@
                     "text": "But he slewH4191 notH3808 their children,H1121 butH3588 did as it is writtenH3789 in the lawH8451 in the bookH5612 of Moses,H4872 whereH834 the LORDH3068 commanded,H6680 saying,H559 The fathersH1 shall notH3808 dieH4191 forH5921 the children,H1121 neitherH3808 shall the childrenH1121 dieH4191 forH5921 the fathers,H1 butH3588 every manH376 shall dieH4191 for his own sin.H2399",
                     "segments": [
                         {
-                            "text": "But he slewH4191 notH3808 their children,H1121 butH3588 did as it is writtenH3789 in the lawH8451 in the bookH5612 of Moses,H4872 whereH834 the LORDH3068 commanded,H6680 saying,H559 The fathersH1 shall notH3808 dieH4191 forH5921 the children,H1121 neitherH3808 shall the childrenH1121 dieH4191 forH5921 the fathers,H1 butH3588 every manH376 shall dieH4191 for his own sin.H2399",
+                            "text": "But he slewH4191 notH3808 their children,H1121 butH3588 did as it is writtenH3789 in the lawH8451 in the bookH5612 of Moses,H4872 whereH834 the LORDH3068 commanded,H6680 saying,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "The fathersH1 shall notH3808 dieH4191 forH5921 the children,H1121 neitherH3808 shall the childrenH1121 dieH4191 forH5921 the fathers,H1 butH3588 every manH376 shall dieH4191 for his own sin.H2399",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7339,8 +7363,12 @@
                     "text": "Also he builtH1129 altarsH4196 in the houseH1004 of the LORD,H3068 whereofH834 the LORDH3068 had said,H559 In JerusalemH3389 shall my nameH8034 beH1961 for ever.H5769",
                     "segments": [
                         {
-                            "text": "Also he builtH1129 altarsH4196 in the houseH1004 of the LORD,H3068 whereofH834 the LORDH3068 had said,H559 In JerusalemH3389 shall my nameH8034 beH1961 for ever.H5769",
+                            "text": "Also he builtH1129 altarsH4196 in the houseH1004 of the LORD,H3068 whereofH834 the LORDH3068 had said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "In JerusalemH3389 shall my nameH8034 beH1961 for ever.H5769",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7369,8 +7397,12 @@
                     "text": "And he setH7760 a carved image,H6459 the idolH5566 whichH834 he had made,H6213 in the houseH1004 of God,H430 of whichH834 GodH430 had saidH559 toH413 DavidH1732 and toH413 SolomonH8010 his son,H1121 In thisH2088 house,H1004 and in Jerusalem,H3389 whichH834 I have chosenH977 before allH4480 the tribesH7626 of Israel,H3478 will I putH7760 my nameH8034 for ever:H5865",
                     "segments": [
                         {
-                            "text": "And he setH7760 a carved image,H6459 the idolH5566 whichH834 he had made,H6213 in the houseH1004 of God,H430 of whichH834 GodH430 had saidH559 toH413 DavidH1732 and toH413 SolomonH8010 his son,H1121 In thisH2088 house,H1004 and in Jerusalem,H3389 whichH834 I have chosenH977 before allH4480 the tribesH7626 of Israel,H3478 will I putH7760 my nameH8034 for ever:H5865",
+                            "text": "And he setH7760 a carved image,H6459 the idolH5566 whichH834 he had made,H6213 in the houseH1004 of God,H430 of whichH834 GodH430 had saidH559 toH413 DavidH1732 and toH413 SolomonH8010 his son,H1121 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "In thisH2088 house,H1004 and in Jerusalem,H3389 whichH834 I have chosenH977 before allH4480 the tribesH7626 of Israel,H3478 will I putH7760 my nameH8034 for ever:H5865",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7380,7 +7412,7 @@
                     "segments": [
                         {
                             "text": "NeitherH3808 will I any moreH3254 removeH5493 the footH7272 of IsraelH3478 from out ofH4480 the landH127 whichH834 I have appointedH5975 for your fathers;H1 so thatH7535 they will take heedH8104 to doH6213 allH3605 thatH834 I have commandedH6680 them, according to the wholeH3605 lawH8451 and the statutesH2706 and the ordinancesH4941 by the handH3027 of Moses.H4872",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },

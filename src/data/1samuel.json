@@ -709,7 +709,15 @@
                     "text": "And the LORDH3068 calledH7121 yetH5750 again,H3254 Samuel.H8050 And SamuelH8050 aroseH6965 and wentH1980 toH413 Eli,H5941 and said,H559 HereH2009 am I; forH3588 thou didst callH7121 me. And he answered,H559 I calledH7121 not,H3808 my son;H1121 lie downH7901 again.H7725",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 calledH7121 yetH5750 again,H3254 Samuel.H8050 And SamuelH8050 aroseH6965 and wentH1980 toH413 Eli,H5941 and said,H559 HereH2009 am I; forH3588 thou didst callH7121 me. And he answered,H559 I calledH7121 not,H3808 my son;H1121 lie downH7901 again.H7725",
+                            "text": "And the LORDH3068 calledH7121 yetH5750 again,H3254 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Samuel.H8050",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And SamuelH8050 aroseH6965 and wentH1980 toH413 Eli,H5941 and said,H559 HereH2009 am I; forH3588 thou didst callH7121 me. And he answered,H559 I calledH7121 not,H3808 my son;H1121 lie downH7901 again.H7725",
                             "redLetter": false
                         }
                     ]
@@ -749,7 +757,15 @@
                     "text": "And the LORDH3068 came,H935 and stood,H3320 and calledH7121 as at other times,H6471 Samuel,H8050 Samuel.H8050 Then SamuelH8050 answered,H559 Speak;H1696 forH3588 thy servantH5650 heareth.H8085",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 came,H935 and stood,H3320 and calledH7121 as at other times,H6471 Samuel,H8050 Samuel.H8050 Then SamuelH8050 answered,H559 Speak;H1696 forH3588 thy servantH5650 heareth.H8085",
+                            "text": "And the LORDH3068 came,H935 and stood,H3320 and calledH7121 as at other times,H6471 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Samuel,H8050 Samuel.H8050",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " Then SamuelH8050 answered,H559 Speak;H1696 forH3588 thy servantH5650 heareth.H8085",
                             "redLetter": false
                         }
                     ]
@@ -759,8 +775,12 @@
                     "text": "And the LORDH3068 saidH559 toH413 Samuel,H8050 Behold,H2009 IH595 will doH6213 a thingH1697 in Israel,H3478 at whichH834 bothH8147 the earsH241 of every oneH3605 that hearethH8085 it shall tingle.H6750",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 toH413 Samuel,H8050 Behold,H2009 IH595 will doH6213 a thingH1697 in Israel,H3478 at whichH834 bothH8147 the earsH241 of every oneH3605 that hearethH8085 it shall tingle.H6750",
+                            "text": "And the LORDH3068 saidH559 toH413 Samuel,H8050 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Behold,H2009 IH595 will doH6213 a thingH1697 in Israel,H3478 at whichH834 bothH8147 the earsH241 of every oneH3605 that hearethH8085 it shall tingle.H6750",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -770,7 +790,7 @@
                     "segments": [
                         {
                             "text": "In thatH1931 dayH3117 I will performH6965 againstH413 EliH5941 allH3605 things whichH834 I have spokenH1696 concerningH413 his house:H1004 when I begin,H2490 I will also make an end.H3615",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -780,7 +800,7 @@
                     "segments": [
                         {
                             "text": "For I have toldH5046 him thatH3588 IH589 will judgeH8199 his houseH1004 for everH5704 for the iniquityH5771 whichH834 he knoweth;H3045 becauseH3588 his sonsH1121 made themselves vile,H7043 and he restrainedH3543 them not.H3808",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -790,7 +810,7 @@
                     "segments": [
                         {
                             "text": "And thereforeH3651 I have swornH7650 unto the houseH1004 of Eli,H5941 that the iniquityH5771 of Eli'sH5941 houseH1004 shall notH518 be purgedH3722 with sacrificeH2077 nor offeringH4503 for ever.H5704",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1674,8 +1694,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Samuel,H8050 HearkenH8085 unto the voiceH6963 of the peopleH5971 in allH3605 thatH834 they sayH559 untoH413 thee: forH3588 they have notH3808 rejectedH3988 thee, butH3588 they have rejectedH3988 me, that I should not reignH4480 overH5921 them.",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Samuel,H8050 HearkenH8085 unto the voiceH6963 of the peopleH5971 in allH3605 thatH834 they sayH559 untoH413 thee: forH3588 they have notH3808 rejectedH3988 thee, butH3588 they have rejectedH3988 me, that I should not reignH4480 overH5921 them.",
+                            "text": "And the LORDH3068 saidH559 untoH413 Samuel,H8050 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "HearkenH8085 unto the voiceH6963 of the peopleH5971 in allH3605 thatH834 they sayH559 untoH413 thee: forH3588 they have notH3808 rejectedH3988 thee, butH3588 they have rejectedH3988 me, that I should not reignH4480 overH5921 them.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1685,7 +1709,7 @@
                     "segments": [
                         {
                             "text": "According to allH3605 the worksH4639 whichH834 they have doneH6213 since the dayH4480 that I brought them upH5927 out of EgyptH4480 even untoH5704 thisH2088 day,H3117 wherewith they have forsakenH5800 me, and servedH5647 otherH312 gods,H430 soH3651 doH6213 theyH1992 alsoH1571 unto thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1695,7 +1719,7 @@
                     "segments": [
                         {
                             "text": "NowH6258 therefore hearkenH8085 unto their voice:H6963 howbeitH389 yetH3588 protest solemnlyH5749 unto them, and shewH5046 them the mannerH4941 of the kingH4428 thatH834 shall reignH4427 overH5921 them.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1824,7 +1848,15 @@
                     "text": "And the LORDH3068 saidH559 toH413 Samuel,H8050 HearkenH8085 unto their voice,H6963 and make them a king.H4427 And SamuelH8050 saidH559 untoH413 the menH376 of Israel,H3478 GoH1980 ye every manH376 unto his city.H5892",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 toH413 Samuel,H8050 HearkenH8085 unto their voice,H6963 and make them a king.H4427 And SamuelH8050 saidH559 untoH413 the menH376 of Israel,H3478 GoH1980 ye every manH376 unto his city.H5892",
+                            "text": "And the LORDH3068 saidH559 toH413 Samuel,H8050 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "HearkenH8085 unto their voice,H6963 and make them a king.H4427",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And SamuelH8050 saidH559 untoH413 the menH376 of Israel,H3478 GoH1980 ye every manH376 unto his city.H5892",
                             "redLetter": false
                         }
                     ]
@@ -1990,7 +2022,7 @@
                     "segments": [
                         {
                             "text": "To morrowH4279 about this timeH6256 I will sendH7971 thee a manH376 out of the landH4480 of Benjamin,H1144 and thou shalt anointH4886 him to be captainH5057 overH5921 my peopleH5971 Israel,H3478 that he may saveH3467 my peopleH5971 out of the handH4480 of the Philistines:H6430 forH3588 I have looked uponH7200 my people,H5971 becauseH3588 their cryH6818 is comeH935 unto me.H413",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -1999,8 +2031,12 @@
                     "text": "And when SamuelH8050 sawH7200 Saul,H7586 the LORDH3068 saidH6030 unto him, BeholdH2009 the manH376 whomH834 I spakeH559 toH413 thee of! this sameH2088 shall reignH6113 over my people.H5971",
                     "segments": [
                         {
-                            "text": "And when SamuelH8050 sawH7200 Saul,H7586 the LORDH3068 saidH6030 unto him, BeholdH2009 the manH376 whomH834 I spakeH559 toH413 thee of! this sameH2088 shall reignH6113 over my people.H5971",
+                            "text": "And when SamuelH8050 sawH7200 Saul,H7586 the LORDH3068 saidH6030 unto him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "BeholdH2009 the manH376 whomH834 I spakeH559 toH413 thee of! this sameH2088 shall reignH6113 over my people.H5971",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -2324,8 +2360,12 @@
                     "text": "Therefore they enquiredH7592 of the LORDH3068 further,H5750 if the manH376 should yetH5750 comeH935 thither.H1988 And the LORDH3068 answered,H559 Behold,H2009 heH1931 hath hid himselfH2244 amongH413 the stuff.H3627",
                     "segments": [
                         {
-                            "text": "Therefore they enquiredH7592 of the LORDH3068 further,H5750 if the manH376 should yetH5750 comeH935 thither.H1988 And the LORDH3068 answered,H559 Behold,H2009 heH1931 hath hid himselfH2244 amongH413 the stuff.H3627",
+                            "text": "Therefore they enquiredH7592 of the LORDH3068 further,H5750 if the manH376 should yetH5750 comeH935 thither.H1988 And the LORDH3068 answered,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Behold,H2009 heH1931 hath hid himselfH2244 amongH413 the stuff.H3627",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3659,7 +3699,11 @@
                     "text": "It repenteth meH5162 thatH3588 I have set upH4427 SaulH7586 to be king:H4428 forH3588 he is turned backH7725 from followingH4480 me, and hath notH3808 performedH6965 my commandments.H1697 And it grievedH2734 Samuel;H8050 and he criedH2199 untoH413 the LORDH3068 allH3605 night.H3915",
                     "segments": [
                         {
-                            "text": "It repenteth meH5162 thatH3588 I have set upH4427 SaulH7586 to be king:H4428 forH3588 he is turned backH7725 from followingH4480 me, and hath notH3808 performedH6965 my commandments.H1697 And it grievedH2734 Samuel;H8050 and he criedH2199 untoH413 the LORDH3068 allH3605 night.H3915",
+                            "text": "It repenteth meH5162 thatH3588 I have set upH4427 SaulH7586 to be king:H4428 forH3588 he is turned backH7725 from followingH4480 me, and hath notH3808 performedH6965 my commandments.H1697",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And it grievedH2734 Samuel;H8050 and he criedH2199 untoH413 the LORDH3068 allH3605 night.H3915",
                             "redLetter": false
                         }
                     ]
@@ -3914,8 +3958,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Samuel,H8050 How longH5704 wilt thouH859 mournH56 forH413 Saul,H7586 seeing IH589 have rejectedH3988 him from reigningH4480 overH5921 Israel?H3478 fillH4390 thine hornH7161 with oil,H8081 and go,H1980 I will sendH7971 thee toH413 JesseH3448 the Bethlehemite:H1022 forH3588 I have providedH7200 me a kingH4428 among his sons.H1121",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Samuel,H8050 How longH5704 wilt thouH859 mournH56 forH413 Saul,H7586 seeing IH589 have rejectedH3988 him from reigningH4480 overH5921 Israel?H3478 fillH4390 thine hornH7161 with oil,H8081 and go,H1980 I will sendH7971 thee toH413 JesseH3448 the Bethlehemite:H1022 forH3588 I have providedH7200 me a kingH4428 among his sons.H1121",
+                            "text": "And the LORDH3068 saidH559 untoH413 Samuel,H8050 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "How longH5704 wilt thouH859 mournH56 forH413 Saul,H7586 seeing IH589 have rejectedH3988 him from reigningH4480 overH5921 Israel?H3478 fillH4390 thine hornH7161 with oil,H8081 and go,H1980 I will sendH7971 thee toH413 JesseH3448 the Bethlehemite:H1022 forH3588 I have providedH7200 me a kingH4428 among his sons.H1121",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3924,8 +3972,12 @@
                     "text": "And SamuelH8050 said,H559 HowH349 can I go?H1980 if SaulH7586 hearH8085 it, he will killH2026 me. And the LORDH3068 said,H559 TakeH3947 an heiferH5697 withH3027 thee, and say,H559 I am comeH935 to sacrificeH2076 to the LORD.H3068",
                     "segments": [
                         {
-                            "text": "And SamuelH8050 said,H559 HowH349 can I go?H1980 if SaulH7586 hearH8085 it, he will killH2026 me. And the LORDH3068 said,H559 TakeH3947 an heiferH5697 withH3027 thee, and say,H559 I am comeH935 to sacrificeH2076 to the LORD.H3068",
+                            "text": "And SamuelH8050 said,H559 HowH349 can I go?H1980 if SaulH7586 hearH8085 it, he will killH2026 me. And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "TakeH3947 an heiferH5697 withH3027 thee, and say,H559 I am comeH935 to sacrificeH2076 to the LORD.H3068",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3935,7 +3987,7 @@
                     "segments": [
                         {
                             "text": "And callH7121 JesseH3448 to the sacrifice,H2077 and IH595 will shewH3045 thee whatH834 thou shalt do:H6213 and thou shalt anointH4886 unto me him whomH834 I nameH559 untoH413 thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3974,8 +4026,12 @@
                     "text": "But the LORDH3068 saidH559 untoH413 Samuel,H8050 LookH5027 notH408 onH413 his countenance,H4758 or onH413 the heightH1364 of his stature;H6967 becauseH3588 I have refusedH3988 him: forH3588 the LORD seeth notH3808 asH834 manH120 seeth;H7200 forH3588 manH120 lookethH7200 on the outward appearance,H5869 but the LORDH3068 lookethH7200 on the heart.H3824",
                     "segments": [
                         {
-                            "text": "But the LORDH3068 saidH559 untoH413 Samuel,H8050 LookH5027 notH408 onH413 his countenance,H4758 or onH413 the heightH1364 of his stature;H6967 becauseH3588 I have refusedH3988 him: forH3588 the LORD seeth notH3808 asH834 manH120 seeth;H7200 forH3588 manH120 lookethH7200 on the outward appearance,H5869 but the LORDH3068 lookethH7200 on the heart.H3824",
+                            "text": "But the LORDH3068 saidH559 untoH413 Samuel,H8050 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "LookH5027 notH408 onH413 his countenance,H4758 or onH413 the heightH1364 of his stature;H6967 becauseH3588 I have refusedH3988 him: forH3588 the LORD seeth notH3808 asH834 manH120 seeth;H7200 forH3588 manH120 lookethH7200 on the outward appearance,H5869 but the LORDH3068 lookethH7200 on the heart.H3824",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4024,8 +4080,12 @@
                     "text": "And he sent,H7971 and broughtH935 him in. Now heH1931 was ruddy,H132 and withalH5973 of a beautifulH3303 countenance,H5869 and goodlyH2896 to look to.H7210 And the LORDH3068 said,H559 Arise,H6965 anointH4886 him: forH3588 thisH2088 is he.H1931",
                     "segments": [
                         {
-                            "text": "And he sent,H7971 and broughtH935 him in. Now heH1931 was ruddy,H132 and withalH5973 of a beautifulH3303 countenance,H5869 and goodlyH2896 to look to.H7210 And the LORDH3068 said,H559 Arise,H6965 anointH4886 him: forH3588 thisH2088 is he.H1931",
+                            "text": "And he sent,H7971 and broughtH935 him in. Now heH1931 was ruddy,H132 and withalH5973 of a beautifulH3303 countenance,H5869 and goodlyH2896 to look to.H7210 And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Arise,H6965 anointH4886 him: forH3588 thisH2088 is he.H1931",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6109,8 +6169,12 @@
                     "text": "Therefore DavidH1732 enquiredH7592 of the LORD,H3068 saying,H559 Shall I goH1980 and smiteH5221 theseH428 Philistines?H6430 And the LORDH3068 saidH559 untoH413 David,H1732 Go,H1980 and smiteH5221 the Philistines,H6430 and saveH3467 Keilah.H7084",
                     "segments": [
                         {
-                            "text": "Therefore DavidH1732 enquiredH7592 of the LORD,H3068 saying,H559 Shall I goH1980 and smiteH5221 theseH428 Philistines?H6430 And the LORDH3068 saidH559 untoH413 David,H1732 Go,H1980 and smiteH5221 the Philistines,H6430 and saveH3467 Keilah.H7084",
+                            "text": "Therefore DavidH1732 enquiredH7592 of the LORD,H3068 saying,H559 Shall I goH1980 and smiteH5221 theseH428 Philistines?H6430 And the LORDH3068 saidH559 untoH413 David,H1732 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Go,H1980 and smiteH5221 the Philistines,H6430 and saveH3467 Keilah.H7084",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6129,8 +6193,12 @@
                     "text": "Then DavidH1732 enquiredH7592 of the LORDH3068 yetH5750 again.H3254 And the LORDH3068 answeredH6030 him and said,H559 Arise,H6965 go downH3381 to Keilah;H7084 forH3588 IH589 will deliverH5414 the PhilistinesH6430 into thine hand.H3027",
                     "segments": [
                         {
-                            "text": "Then DavidH1732 enquiredH7592 of the LORDH3068 yetH5750 again.H3254 And the LORDH3068 answeredH6030 him and said,H559 Arise,H6965 go downH3381 to Keilah;H7084 forH3588 IH589 will deliverH5414 the PhilistinesH6430 into thine hand.H3027",
+                            "text": "Then DavidH1732 enquiredH7592 of the LORDH3068 yetH5750 again.H3254 And the LORDH3068 answeredH6030 him and said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Arise,H6965 go downH3381 to Keilah;H7084 forH3588 IH589 will deliverH5414 the PhilistinesH6430 into thine hand.H3027",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6199,8 +6267,12 @@
                     "text": "Will the menH1167 of KeilahH7084 deliver me upH5462 into his hand?H3027 will SaulH7586 come down,H3381 asH834 thy servantH5650 hath heard?H8085 O LORDH3068 GodH430 of Israel,H3478 I beseech thee,H4994 tellH5046 thy servant.H5650 And the LORDH3068 said,H559 He will come down.H3381",
                     "segments": [
                         {
-                            "text": "Will the menH1167 of KeilahH7084 deliver me upH5462 into his hand?H3027 will SaulH7586 come down,H3381 asH834 thy servantH5650 hath heard?H8085 O LORDH3068 GodH430 of Israel,H3478 I beseech thee,H4994 tellH5046 thy servant.H5650 And the LORDH3068 said,H559 He will come down.H3381",
+                            "text": "Will the menH1167 of KeilahH7084 deliver me upH5462 into his hand?H3027 will SaulH7586 come down,H3381 asH834 thy servantH5650 hath heard?H8085 O LORDH3068 GodH430 of Israel,H3478 I beseech thee,H4994 tellH5046 thy servant.H5650 And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "He will come down.H3381",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6209,8 +6281,12 @@
                     "text": "Then saidH559 David,H1732 Will the menH1167 of KeilahH7084 deliverH5462 me and my menH376 into the handH3027 of Saul?H7586 And the LORDH3068 said,H559 They will deliver thee up.H5462",
                     "segments": [
                         {
-                            "text": "Then saidH559 David,H1732 Will the menH1167 of KeilahH7084 deliverH5462 me and my menH376 into the handH3027 of Saul?H7586 And the LORDH3068 said,H559 They will deliver thee up.H5462",
+                            "text": "Then saidH559 David,H1732 Will the menH1167 of KeilahH7084 deliverH5462 me and my menH376 into the handH3027 of Saul?H7586 And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "They will deliver thee up.H5462",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7884,8 +7960,12 @@
                     "text": "And DavidH1732 enquiredH7592 at the LORD,H3068 saying,H559 Shall I pursueH7291 afterH310 thisH2088 troop?H1416 shall I overtakeH5381 them? And he answeredH559 him, Pursue:H7291 forH3588 thou shalt surely overtakeH5381 them, and without fail recoverH5337 all.",
                     "segments": [
                         {
-                            "text": "And DavidH1732 enquiredH7592 at the LORD,H3068 saying,H559 Shall I pursueH7291 afterH310 thisH2088 troop?H1416 shall I overtakeH5381 them? And he answeredH559 him, Pursue:H7291 forH3588 thou shalt surely overtakeH5381 them, and without fail recoverH5337 all.",
+                            "text": "And DavidH1732 enquiredH7592 at the LORD,H3068 saying,H559 Shall I pursueH7291 afterH310 thisH2088 troop?H1416 shall I overtakeH5381 them? And he answeredH559 him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Pursue:H7291 forH3588 thou shalt surely overtakeH5381 them, and without fail recoverH5337 all.",
+                            "redLetter": true
                         }
                     ]
                 },

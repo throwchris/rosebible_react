@@ -20,7 +20,7 @@
                     "segments": [
                         {
                             "text": "Behold,H2009 I have madeH5414 thee smallH6996 among the heathen:H1471 thouH859 art greatlyH3966 despised.H959",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -29,7 +29,11 @@
                     "text": "The prideH2087 of thine heartH3820 hath deceivedH5377 thee, thou that dwellestH7931 in the cleftsH2288 of the rock,H5553 whose habitationH7675 is high;H4791 that saithH559 in his heart,H3820 WhoH4310 shall bring me downH3381 to the ground?H776",
                     "segments": [
                         {
-                            "text": "The prideH2087 of thine heartH3820 hath deceivedH5377 thee, thou that dwellestH7931 in the cleftsH2288 of the rock,H5553 whose habitationH7675 is high;H4791 that saithH559 in his heart,H3820 WhoH4310 shall bring me downH3381 to the ground?H776",
+                            "text": "The prideH2087 of thine heartH3820 hath deceivedH5377 thee, thou that dwellestH7931 in the cleftsH2288 of the rock,H5553 whose habitationH7675 is high;H4791 that saithH559 in his heart,H3820 ",
+                            "redLetter": true
+                        },
+                        {
+                            "text": "WhoH4310 shall bring me downH3381 to the ground?H776",
                             "redLetter": false
                         }
                     ]
@@ -39,7 +43,11 @@
                     "text": "ThoughH518 thou exaltH1361 thyself as the eagle,H5404 and thoughH518 thou setH7760 thy nestH7064 amongH996 the stars,H3556 thenceH4480 will I bring thee down,H3381 saithH5002 the LORD.H3068",
                     "segments": [
                         {
-                            "text": "ThoughH518 thou exaltH1361 thyself as the eagle,H5404 and thoughH518 thou setH7760 thy nestH7064 amongH996 the stars,H3556 thenceH4480 will I bring thee down,H3381 saithH5002 the LORD.H3068",
+                            "text": "ThoughH518 thou exaltH1361 thyself as the eagle,H5404 and thoughH518 thou setH7760 thy nestH7064 amongH996 the stars,H3556 thenceH4480 will I bring thee down,H3381 ",
+                            "redLetter": true
+                        },
+                        {
+                            "text": "saithH5002 the LORD.H3068",
                             "redLetter": false
                         }
                     ]
@@ -50,7 +58,7 @@
                     "segments": [
                         {
                             "text": "IfH518 thievesH1590 cameH935 to thee, ifH518 robbersH7703 by night,H3915 (howH349 art thou cut off!)H1820 would they notH3808 have stolenH1589 till they had enough?H1767 ifH518 the grapegatherersH1219 cameH935 to thee, would they notH3808 leaveH7604 some grapes?H5955",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -60,7 +68,7 @@
                     "segments": [
                         {
                             "text": "HowH349 are the things of EsauH6215 searched out!H2664 how are his hidden thingsH4710 sought up!H1158",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -70,7 +78,7 @@
                     "segments": [
                         {
                             "text": "AllH3605 the menH376 of thy confederacyH1285 have broughtH7971 thee even toH5704 the border:H1366 the menH376 that were at peaceH7965 with thee have deceivedH5377 thee, and prevailedH3201 against thee; they that eat thy breadH3899 have laidH7760 a woundH4204 underH8478 thee: there is noneH369 understandingH8394 in him.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -79,8 +87,16 @@
                     "text": "Shall I notH3808 in thatH1931 day,H3117 saithH5002 the LORD,H3068 even destroyH6 the wiseH2450 men out of Edom,H4480 and understandingH8394 out of the mountH4480 of Esau?H6215",
                     "segments": [
                         {
-                            "text": "Shall I notH3808 in thatH1931 day,H3117 saithH5002 the LORD,H3068 even destroyH6 the wiseH2450 men out of Edom,H4480 and understandingH8394 out of the mountH4480 of Esau?H6215",
+                            "text": "Shall I notH3808 in thatH1931 day,H3117 ",
+                            "redLetter": true
+                        },
+                        {
+                            "text": "saithH5002 the LORD,H3068",
                             "redLetter": false
+                        },
+                        {
+                            "text": " even destroyH6 the wiseH2450 men out of Edom,H4480 and understandingH8394 out of the mountH4480 of Esau?H6215",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -90,7 +106,7 @@
                     "segments": [
                         {
                             "text": "And thy mightyH1368 men, O Teman,H8487 shall be dismayed,H2865 to the end thatH4616 every oneH376 of the mountH4480 of EsauH6215 may be cut offH3772 by slaughter.H4480 ",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -100,7 +116,7 @@
                     "segments": [
                         {
                             "text": "For thy violenceH4480 against thy brotherH251 JacobH3290 shameH955 shall coverH3680 thee, and thou shalt be cut offH3772 for ever.H5769",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -110,7 +126,7 @@
                     "segments": [
                         {
                             "text": "In the dayH3117 that thou stoodestH5975 on the other side,H4480 in the dayH3117 that the strangersH2114 carried away captiveH7617 his forces,H2428 and foreignersH5237 entered intoH935 his gates,H8179 and castH3032 lotsH1486 uponH5921 Jerusalem,H3389 evenH1571 thouH859 wast as oneH259 ofH4480 them.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -120,7 +136,7 @@
                     "segments": [
                         {
                             "text": "But thou shouldest notH408 have lookedH7200 on the dayH3117 of thy brotherH251 in the dayH3117 that he became a stranger;H5237 neitherH408 shouldest thou have rejoicedH8055 over the childrenH1121 of JudahH3063 in the dayH3117 of their destruction;H6 neitherH408 shouldest thou have spoken proudlyH1431 in the dayH3117 of distress.H6869",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -130,7 +146,7 @@
                     "segments": [
                         {
                             "text": "Thou shouldest notH408 have enteredH935 into the gateH8179 of my peopleH5971 in the dayH3117 of their calamity;H343 yea,H1571 thouH859 shouldest notH408 have lookedH7200 on their afflictionH7451 in the dayH3117 of their calamity,H343 norH408 have laidH7971 hands on their substanceH2428 in the dayH3117 of their calamity;H343",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -140,7 +156,7 @@
                     "segments": [
                         {
                             "text": "NeitherH408 shouldest thou have stoodH5975 inH5921 the crossway,H6563 to cut offH3772 those of his that did escape;H6412 neitherH408 shouldest thou have delivered upH5462 those of his that did remainH8300 in the dayH3117 of distress.H6869",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -150,7 +166,7 @@
                     "segments": [
                         {
                             "text": "ForH3588 the dayH3117 of the LORDH3068 is nearH7138 uponH5921 allH3605 the heathen:H1471 asH834 thou hast done,H6213 it shall be doneH6213 unto thee: thy rewardH1576 shall returnH7725 upon thine own head.H7218",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -160,7 +176,7 @@
                     "segments": [
                         {
                             "text": "ForH3588 asH834 ye have drunkH8354 uponH5921 my holyH6944 mountain,H2022 so shall allH3605 the heathenH1471 drinkH8354 continually,H8548 yea, they shall drink,H8354 and they shall swallow down,H3886 and they shall beH1961 as though they had notH3808 been.H1961",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },

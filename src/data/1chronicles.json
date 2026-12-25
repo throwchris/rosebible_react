@@ -5384,8 +5384,12 @@
                     "text": "And DavidH1732 enquiredH7592 of God,H430 saying,H559 Shall I go upH5927 againstH5921 the Philistines?H6430 and wilt thou deliverH5414 them into mine hand?H3027 And the LORDH3068 saidH559 unto him, Go up;H5927 for I will deliverH5414 them into thine hand.H3027",
                     "segments": [
                         {
-                            "text": "And DavidH1732 enquiredH7592 of God,H430 saying,H559 Shall I go upH5927 againstH5921 the Philistines?H6430 and wilt thou deliverH5414 them into mine hand?H3027 And the LORDH3068 saidH559 unto him, Go up;H5927 for I will deliverH5414 them into thine hand.H3027",
+                            "text": "And DavidH1732 enquiredH7592 of God,H430 saying,H559 Shall I go upH5927 againstH5921 the Philistines?H6430 and wilt thou deliverH5414 them into mine hand?H3027 And the LORDH3068 saidH559 unto him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Go up;H5927 for I will deliverH5414 them into thine hand.H3027",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5424,8 +5428,12 @@
                     "text": "Therefore DavidH1732 enquiredH7592 againH5750 of God;H430 and GodH430 saidH559 unto him, Go not upH3808 afterH310 them; turn awayH5437 fromH4480 them, and comeH935 upon them over againstH4480 the mulberry trees.H1057",
                     "segments": [
                         {
-                            "text": "Therefore DavidH1732 enquiredH7592 againH5750 of God;H430 and GodH430 saidH559 unto him, Go not upH3808 afterH310 them; turn awayH5437 fromH4480 them, and comeH935 upon them over againstH4480 the mulberry trees.H1057",
+                            "text": "Therefore DavidH1732 enquiredH7592 againH5750 of God;H430 and GodH430 saidH559 unto him, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Go not upH3808 afterH310 them; turn awayH5437 fromH4480 them, and comeH935 upon them over againstH4480 the mulberry trees.H1057",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5435,7 +5443,7 @@
                     "segments": [
                         {
                             "text": "And it shall be,H1961 when thou shalt hearH8085 a soundH6963 of goingH6807 in the topsH7218 of the mulberry trees,H1057 that thenH227 thou shalt go outH3318 to battle:H4421 forH3588 GodH430 is gone forthH3318 beforeH6440 thee to smiteH5221 the hostH4264 of the Philistines.H6430",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6230,7 +6238,7 @@
                     "segments": [
                         {
                             "text": "GoH1980 and tellH559 DavidH1732 my servant,H5650 ThusH3541 saithH559 the LORD,H3068 ThouH859 shalt notH3808 buildH1129 me an houseH1004 to dwell in:H3427",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6240,7 +6248,7 @@
                     "segments": [
                         {
                             "text": "ForH3588 I have notH3808 dweltH3427 in an houseH1004 sinceH4480 the dayH3117 thatH834 I brought upH5927 IsraelH3478 untoH5704 thisH2088 day;H3117 but have goneH1961 from tentH4480 toH413 tent,H168 and from one tabernacleH4480 to another.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6250,7 +6258,7 @@
                     "segments": [
                         {
                             "text": "WheresoeverH3605 I have walkedH1980 with allH3605 Israel,H3478 spakeH1696 I a wordH1697 toH854 anyH259 of the judgesH8199 of Israel,H3478 whomH834 I commandedH6680 to feedH7462 my people,H5971 saying,H559 WhyH4100 have ye notH3808 builtH1129 me an houseH1004 of cedars?H730",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6260,7 +6268,7 @@
                     "segments": [
                         {
                             "text": "NowH6258 therefore thusH3541 shalt thou sayH559 unto my servantH5650 David,H1732 ThusH3541 saithH559 the LORDH3068 of hosts,H6635 IH589 tookH3947 thee fromH4480 the sheepcote,H5116 even fromH4480 followingH310 the sheep,H6629 that thou shouldest beH1961 rulerH5057 overH5921 my peopleH5971 Israel:H3478",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6270,7 +6278,7 @@
                     "segments": [
                         {
                             "text": "And I have beenH1961 withH5973 thee whithersoeverH3605 thou hast walked,H1980 and have cut offH3772 allH3605 thine enemiesH341 from beforeH4480 thee, and have madeH6213 thee a nameH8034 like the nameH8034 of the great menH1419 thatH834 are in the earth.H776",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6280,7 +6288,7 @@
                     "segments": [
                         {
                             "text": "Also I will ordainH7760 a placeH4725 for my peopleH5971 Israel,H3478 and will plantH5193 them, and they shall dwellH7931 in their place,H8478 and shall be movedH7264 noH3808 more;H5750 neitherH3808 shall the childrenH1121 of wickednessH5766 wasteH1086 them any more,H3254 asH834 at the beginning,H7223",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6290,7 +6298,7 @@
                     "segments": [
                         {
                             "text": "And since the timeH4480 thatH834 I commandedH6680 judgesH8199 to be overH5921 my peopleH5971 Israel.H3478 Moreover I will subdueH3665 allH3605 thine enemies.H341 Furthermore I tellH5046 thee that the LORDH3068 will buildH1129 thee an house.H1004",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6300,7 +6308,7 @@
                     "segments": [
                         {
                             "text": "And it shall come to pass,H1961 whenH3588 thy daysH3117 be expiredH4390 that thou must goH1980 to be withH5973 thy fathers,H1 that I will raise upH6965 thy seedH2233 afterH310 thee, whichH834 shall beH1961 of thy sons;H4480 and I will establishH3559 his kingdom.H4438",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6310,7 +6318,7 @@
                     "segments": [
                         {
                             "text": "HeH1931 shall buildH1129 me an house,H1004 and I will stablishH3559 his throneH3678 for ever.H5704",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6320,7 +6328,7 @@
                     "segments": [
                         {
                             "text": "IH589 will beH1961 his father,H1 and heH1931 shall beH1961 my son:H1121 and I will notH3808 take my mercy awayH5493 fromH4480 him, asH834 I tookH5493 it from him thatH4480 wasH1961 beforeH6440 thee:",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6330,7 +6338,7 @@
                     "segments": [
                         {
                             "text": "But I will settleH5975 him in mine houseH1004 and in my kingdomH4438 for ever:H5704 and his throneH3678 shall beH1961 establishedH3559 for evermore.H5704",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7020,7 +7028,7 @@
                     "segments": [
                         {
                             "text": "GoH1980 and tellH1696 David,H1732 saying,H559 ThusH3541 saithH559 the LORD,H3068 IH589 offerH5186 thee threeH7969 things: chooseH977 thee oneH259 of them,H4480 that I may doH6213 it unto thee.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -7069,7 +7077,15 @@
                     "text": "And GodH430 sentH7971 an angelH4397 unto JerusalemH3389 to destroyH7843 it: and as he was destroying,H7843 the LORDH3068 beheld,H7200 and he repented himH5162 ofH5921 the evil,H7451 and saidH559 to the angelH4397 that destroyed,H7843 It is enough,H7227 stayH7503 nowH6258 thine hand.H3027 And the angelH4397 of the LORDH3068 stoodH5975 byH5973 the threshingfloorH1637 of OrnanH771 the Jebusite.H2983",
                     "segments": [
                         {
-                            "text": "And GodH430 sentH7971 an angelH4397 unto JerusalemH3389 to destroyH7843 it: and as he was destroying,H7843 the LORDH3068 beheld,H7200 and he repented himH5162 ofH5921 the evil,H7451 and saidH559 to the angelH4397 that destroyed,H7843 It is enough,H7227 stayH7503 nowH6258 thine hand.H3027 And the angelH4397 of the LORDH3068 stoodH5975 byH5973 the threshingfloorH1637 of OrnanH771 the Jebusite.H2983",
+                            "text": "And GodH430 sentH7971 an angelH4397 unto JerusalemH3389 to destroyH7843 it: and as he was destroying,H7843 the LORDH3068 beheld,H7200 and he repented himH5162 ofH5921 the evil,H7451 and saidH559 to the angelH4397 that destroyed,H7843 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "It is enough,H7227 stayH7503 nowH6258 thine hand.H3027",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And the angelH4397 of the LORDH3068 stoodH5975 byH5973 the threshingfloorH1637 of OrnanH771 the Jebusite.H2983",
                             "redLetter": false
                         }
                     ]

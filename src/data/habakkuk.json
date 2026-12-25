@@ -50,7 +50,7 @@
                     "segments": [
                         {
                             "text": "BeholdH7200 ye among the heathen,H1471 and regard,H5027 and wonder marvellously:H8539 forH3588 I will workH6466 a workH6467 in your days,H3117 which ye will notH3808 believe,H539 thoughH3588 it be toldH5608 you.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -60,7 +60,7 @@
                     "segments": [
                         {
                             "text": "For,H3588 lo,H2009 I raise upH6965 the Chaldeans,H3778 that bitterH4751 and hastyH4116 nation,H1471 which shall marchH1980 through the breadthH4800 of the land,H776 to possessH3423 the dwellingplacesH4908 that are notH3808 theirs.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -70,7 +70,7 @@
                     "segments": [
                         {
                             "text": "TheyH1931 are terribleH366 and dreadful:H3372 their judgmentH4941 and their dignityH7613 shall proceedH3318 ofH4480 themselves.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -80,7 +80,7 @@
                     "segments": [
                         {
                             "text": "Their horsesH5483 also are swifterH7043 than the leopards,H4480 and are more fierceH2300 than the eveningH6153 wolves:H4480 and their horsemenH6571 shall spreadH6335 themselves, and their horsemenH6571 shall comeH935 from far;H4480 they shall flyH5774 as the eagleH5404 that hastethH2363 to eat.H398",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -90,7 +90,7 @@
                     "segments": [
                         {
                             "text": "They shall comeH935 allH3605 for violence:H2555 their facesH6440 shall sup upH4041 as the east wind,H6921 and they shall gatherH622 the captivityH7628 as the sand.H2344",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -100,7 +100,7 @@
                     "segments": [
                         {
                             "text": "And theyH1931 shall scoffH7046 at the kings,H4428 and the princesH7336 shall be a scornH4890 unto them: theyH1931 shall derideH7832 everyH3605 strong hold;H4013 for they shall heapH6651 dust,H6083 and takeH3920 it.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -110,7 +110,7 @@
                     "segments": [
                         {
                             "text": "ThenH227 shall his mindH7307 change,H2498 and he shall pass over,H5674 and offend,H816 imputing thisH2098 his powerH3581 unto his god.H433",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -194,8 +194,12 @@
                     "text": "And the LORDH3068 answeredH6030 me, and said,H559 WriteH3789 the vision,H2377 and make it plainH874 uponH5921 tables,H3871 thatH4616 he may runH7323 that readethH7121 it.",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 answeredH6030 me, and said,H559 WriteH3789 the vision,H2377 and make it plainH874 uponH5921 tables,H3871 thatH4616 he may runH7323 that readethH7121 it.",
+                            "text": "And the LORDH3068 answeredH6030 me, and said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "WriteH3789 the vision,H2377 and make it plainH874 uponH5921 tables,H3871 thatH4616 he may runH7323 that readethH7121 it.",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -205,7 +209,7 @@
                     "segments": [
                         {
                             "text": "ForH3588 the visionH2377 is yetH5750 for an appointed time,H4150 but at the endH7093 it shall speak,H6315 and notH3808 lie:H3576 thoughH518 it tarry,H4102 waitH2442 for it; becauseH3588 it will surely come,H935 it will notH3808 tarry.H309",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -215,7 +219,7 @@
                     "segments": [
                         {
                             "text": "Behold,H2009 his soulH5315 which is lifted upH6075 is not uprightH3474 in him: but the justH6662 shall liveH2421 by his faith.H530",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -225,7 +229,7 @@
                     "segments": [
                         {
                             "text": "YeaH637 also, becauseH3588 he transgressethH898 by wine,H3196 he is a proudH3093 man,H1397 neitherH3808 keepeth at home,H5115 whoH834 enlargethH7337 his desireH5315 as hell,H7585 and is as death,H4194 and cannotH3808 be satisfied,H7646 but gatherethH622 untoH413 him allH3605 nations,H1471 and heapethH6908 untoH413 him allH3605 people:H5971",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },

@@ -119,8 +119,12 @@
                     "text": "ThusH3541 saithH559 the LORD;H3068 ThoughH518 they be quiet,H8003 and likewiseH3651 many,H7227 yet thusH3651 shall they be cut down,H1494 when he shall pass through.H5674 Though I have afflictedH6031 thee, I will afflictH6031 thee noH3808 more.H5750",
                     "segments": [
                         {
-                            "text": "ThusH3541 saithH559 the LORD;H3068 ThoughH518 they be quiet,H8003 and likewiseH3651 many,H7227 yet thusH3651 shall they be cut down,H1494 when he shall pass through.H5674 Though I have afflictedH6031 thee, I will afflictH6031 thee noH3808 more.H5750",
+                            "text": "ThusH3541 saithH559 the LORD;H3068 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "ThoughH518 they be quiet,H8003 and likewiseH3651 many,H7227 yet thusH3651 shall they be cut down,H1494 when he shall pass through.H5674 Though I have afflictedH6031 thee, I will afflictH6031 thee noH3808 more.H5750",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -130,7 +134,7 @@
                     "segments": [
                         {
                             "text": "For nowH6258 will I breakH7665 his yokeH4132 from offH4480 thee, and will burst thy bonds in sunder.H5423 ",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -139,8 +143,12 @@
                     "text": "And the LORDH3068 hath given a commandmentH6680 concerningH5921 thee, that noH3808 moreH5750 of thy nameH4480 be sown:H2232 out of the houseH4480 of thy godsH430 will I cut offH3772 the graven imageH6459 and the molten image:H4541 I will makeH7760 thy grave;H6913 forH3588 thou art vile.H7043",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 hath given a commandmentH6680 concerningH5921 thee, that noH3808 moreH5750 of thy nameH4480 be sown:H2232 out of the houseH4480 of thy godsH430 will I cut offH3772 the graven imageH6459 and the molten image:H4541 I will makeH7760 thy grave;H6913 forH3588 thou art vile.H7043",
+                            "text": "And the LORDH3068 hath given a commandmentH6680 concerningH5921 thee, that noH3808 moreH5750 of thy nameH4480 be sown:H2232 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "out of the houseH4480 of thy godsH430 will I cut offH3772 the graven imageH6459 and the molten image:H4541 I will makeH7760 thy grave;H6913 forH3588 thou art vile.H7043",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -284,8 +292,16 @@
                     "text": "Behold,H2009 I am againstH413 thee, saithH5002 the LORDH3068 of hosts,H6635 and I will burnH1197 her chariotsH7393 in the smoke,H6227 and the swordH2719 shall devourH398 thy young lions:H3715 and I will cut offH3772 thy preyH2964 from the earth,H4480 and the voiceH6963 of thy messengersH4397 shall noH3808 moreH5750 be heard.H80852",
                     "segments": [
                         {
-                            "text": "Behold,H2009 I am againstH413 thee, saithH5002 the LORDH3068 of hosts,H6635 and I will burnH1197 her chariotsH7393 in the smoke,H6227 and the swordH2719 shall devourH398 thy young lions:H3715 and I will cut offH3772 thy preyH2964 from the earth,H4480 and the voiceH6963 of thy messengersH4397 shall noH3808 moreH5750 be heard.H80852",
+                            "text": "Behold,H2009 I am againstH413 thee",
+                            "redLetter": true
+                        },
+                        {
+                            "text": ", saithH5002 the LORDH3068 of hosts,H6635",
                             "redLetter": false
+                        },
+                        {
+                            "text": " and I will burnH1197 her chariotsH7393 in the smoke,H6227 and the swordH2719 shall devourH398 thy young lions:H3715 and I will cut offH3772 thy preyH2964 from the earth,H4480 and the voiceH6963 of thy messengersH4397 shall noH3808 moreH5750 be heard.H80852",
+                            "redLetter": true
                         }
                     ]
                 }
@@ -339,8 +355,16 @@
                     "text": "Behold,H2009 I am againstH413 thee, saithH5002 the LORDH3068 of hosts;H6635 and I will discoverH1540 thy skirtsH7757 uponH5921 thy face,H6440 and I will shewH7200 the nationsH1471 thy nakedness,H4626 and the kingdomsH4467 thy shame.H7036",
                     "segments": [
                         {
-                            "text": "Behold,H2009 I am againstH413 thee, saithH5002 the LORDH3068 of hosts;H6635 and I will discoverH1540 thy skirtsH7757 uponH5921 thy face,H6440 and I will shewH7200 the nationsH1471 thy nakedness,H4626 and the kingdomsH4467 thy shame.H7036",
+                            "text": "Behold,H2009 I am againstH413 thee",
+                            "redLetter": true
+                        },
+                        {
+                            "text": ", saithH5002 the LORDH3068 of hosts;H6635",
                             "redLetter": false
+                        },
+                        {
+                            "text": " and I will discoverH1540 thy skirtsH7757 uponH5921 thy face,H6440 and I will shewH7200 the nationsH1471 thy nakedness,H4626 and the kingdomsH4467 thy shame.H7036",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -350,7 +374,7 @@
                     "segments": [
                         {
                             "text": "And I will castH7993 abominable filthH8251 uponH5921 thee, and make thee vile,H5034 and will setH7760 thee as a gazingstock.H7210",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },

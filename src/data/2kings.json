@@ -2944,8 +2944,12 @@
                     "text": "And the LORDH3068 saidH559 untoH413 Jehu,H3058 BecauseH3282 thou hast done wellH2895 in executingH6213 that which is rightH3477 in mine eyes,H5869 and hast doneH6213 unto the houseH1004 of AhabH256 according to allH3605 thatH834 was in mine heart,H3824 thy childrenH1121 of the fourthH7243 generation shall sitH3427 onH5921 the throneH3678 of Israel.H3478",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 saidH559 untoH413 Jehu,H3058 BecauseH3282 thou hast done wellH2895 in executingH6213 that which is rightH3477 in mine eyes,H5869 and hast doneH6213 unto the houseH1004 of AhabH256 according to allH3605 thatH834 was in mine heart,H3824 thy childrenH1121 of the fourthH7243 generation shall sitH3427 onH5921 the throneH3678 of Israel.H3478",
+                            "text": "And the LORDH3068 saidH559 untoH413 Jehu,H3058 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "BecauseH3282 thou hast done wellH2895 in executingH6213 that which is rightH3477 in mine eyes,H5869 and hast doneH6213 unto the houseH1004 of AhabH256 according to allH3605 thatH834 was in mine heart,H3824 thy childrenH1121 of the fourthH7243 generation shall sitH3427 onH5921 the throneH3678 of Israel.H3478",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -3754,8 +3758,12 @@
                     "text": "But the childrenH1121 of the murderersH5221 he slewH4191 not:H3808 according unto that which is writtenH3789 in the bookH5612 of the lawH8451 of Moses,H4872 whereinH834 the LORDH3068 commanded,H6680 saying,H559 The fathersH1 shall notH3808 be put to deathH4191 forH5921 the children,H1121 norH3808 the childrenH1121 be put to deathH4191 forH5921 the fathers;H1 butH3588 every manH376 shall be put to deathH4191 for his own sin.H2399",
                     "segments": [
                         {
-                            "text": "But the childrenH1121 of the murderersH5221 he slewH4191 not:H3808 according unto that which is writtenH3789 in the bookH5612 of the lawH8451 of Moses,H4872 whereinH834 the LORDH3068 commanded,H6680 saying,H559 The fathersH1 shall notH3808 be put to deathH4191 forH5921 the children,H1121 norH3808 the childrenH1121 be put to deathH4191 forH5921 the fathers;H1 butH3588 every manH376 shall be put to deathH4191 for his own sin.H2399",
+                            "text": "But the childrenH1121 of the murderersH5221 he slewH4191 not:H3808 according unto that which is writtenH3789 in the bookH5612 of the lawH8451 of Moses,H4872 whereinH834 the LORDH3068 commanded,H6680 saying,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "The fathersH1 shall notH3808 be put to deathH4191 forH5921 the children,H1121 norH3808 the childrenH1121 be put to deathH4191 forH5921 the fathers;H1 butH3588 every manH376 shall be put to deathH4191 for his own sin.H2399",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4109,7 +4117,15 @@
                     "text": "ThisH1931 was the wordH1697 of the LORDH3068 whichH834 he spakeH1696 untoH413 Jehu,H3058 saying,H559 Thy sonsH1121 shall sitH3427 onH5921 the throneH3678 of IsraelH3478 unto the fourthH7243 generation. And soH3651 it came to pass.H1961",
                     "segments": [
                         {
-                            "text": "ThisH1931 was the wordH1697 of the LORDH3068 whichH834 he spakeH1696 untoH413 Jehu,H3058 saying,H559 Thy sonsH1121 shall sitH3427 onH5921 the throneH3678 of IsraelH3478 unto the fourthH7243 generation. And soH3651 it came to pass.H1961",
+                            "text": "ThisH1931 was the wordH1697 of the LORDH3068 whichH834 he spakeH1696 untoH413 Jehu,H3058 saying,H559 ",
+                            "redLetter": false
+                        },
+                        {
+                            "text": "Thy sonsH1121 shall sitH3427 onH5921 the throneH3678 of IsraelH3478 unto the fourthH7243 generation.",
+                            "redLetter": true
+                        },
+                        {
+                            "text": " And soH3651 it came to pass.H1961",
                             "redLetter": false
                         }
                     ]
@@ -4699,8 +4715,12 @@
                     "text": "For they servedH5647 idols,H1544 whereofH834 the LORDH3068 had saidH559 unto them, Ye shall notH3808 doH6213 thisH2088 thing.H1697",
                     "segments": [
                         {
-                            "text": "For they servedH5647 idols,H1544 whereofH834 the LORDH3068 had saidH559 unto them, Ye shall notH3808 doH6213 thisH2088 thing.H1697",
+                            "text": "For they servedH5647 idols,H1544 whereofH834 the LORDH3068 had saidH559 unto them, ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Ye shall notH3808 doH6213 thisH2088 thing.H1697",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4929,8 +4949,12 @@
                     "text": "WithH854 whom the LORDH3068 had madeH3772 a covenant,H1285 and chargedH6680 them, saying,H559 Ye shall notH3808 fearH3372 otherH312 gods,H430 norH3808 bow yourselvesH7812 to them, norH3808 serveH5647 them, norH3808 sacrificeH2076 to them:",
                     "segments": [
                         {
-                            "text": "WithH854 whom the LORDH3068 had madeH3772 a covenant,H1285 and chargedH6680 them, saying,H559 Ye shall notH3808 fearH3372 otherH312 gods,H430 norH3808 bow yourselvesH7812 to them, norH3808 serveH5647 them, norH3808 sacrificeH2076 to them:",
+                            "text": "WithH854 whom the LORDH3068 had madeH3772 a covenant,H1285 and chargedH6680 them, saying,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "Ye shall notH3808 fearH3372 otherH312 gods,H430 norH3808 bow yourselvesH7812 to them, norH3808 serveH5647 them, norH3808 sacrificeH2076 to them:",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4940,7 +4964,7 @@
                     "segments": [
                         {
                             "text": "ButH3588 the LORD,H3068 whoH834 brought you upH5927 out of the landH4480 of EgyptH4714 with greatH1419 powerH3581 and a stretched outH5186 arm,H2220 him shall ye fear,H3372 and him shall ye worship,H7812 and to him shall ye do sacrifice.H2076",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4950,7 +4974,7 @@
                     "segments": [
                         {
                             "text": "And the statutes,H2706 and the ordinances,H4941 and the law,H8451 and the commandment,H4687 whichH834 he wroteH3789 for you, ye shall observeH8104 to doH6213 for evermore;H3605 and ye shall notH3808 fearH3372 otherH312 gods.H430",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4960,7 +4984,7 @@
                     "segments": [
                         {
                             "text": "And the covenantH1285 thatH834 I have madeH3772 withH854 you ye shall notH3808 forget;H7911 neitherH3808 shall ye fearH3372 otherH312 gods.H430",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -4970,7 +4994,7 @@
                     "segments": [
                         {
                             "text": "ButH3588 the LORDH3068 your GodH430 ye shall fear;H3372 and heH1931 shall deliverH5337 you out of the handH4480 of allH3605 your enemies.H341",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5795,7 +5819,7 @@
                     "segments": [
                         {
                             "text": "Turn again,H7725 and tellH559 HezekiahH2396 the captainH5057 of my people,H5971 ThusH3541 saithH559 the LORD,H3068 the GodH430 of DavidH1732 thy father,H1 I have heardH8085 thy prayer,H8605 I have seenH7200 thy tears:H1832 behold,H2009 I will healH7495 thee: on the thirdH7992 dayH3117 thou shalt go upH5927 unto the houseH1004 of the LORD.H3068",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5805,7 +5829,7 @@
                     "segments": [
                         {
                             "text": "And I will addH3254 untoH5921 thy daysH3117 fifteenH2568 years;H8141 and I will deliverH5337 thee and thisH2063 cityH5892 out of the handH4480 of the kingH4428 of Assyria;H804 and I will defendH1598 thisH2063 cityH5892 for mine own sake,H4616 and for my servantH5650 David'sH1732 sake.H4616",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -5999,8 +6023,12 @@
                     "text": "And he builtH1129 altarsH4196 in the houseH1004 of the LORD,H3068 of whichH834 the LORDH3068 said,H559 In JerusalemH3389 will I putH7760 my name.H8034",
                     "segments": [
                         {
-                            "text": "And he builtH1129 altarsH4196 in the houseH1004 of the LORD,H3068 of whichH834 the LORDH3068 said,H559 In JerusalemH3389 will I putH7760 my name.H8034",
+                            "text": "And he builtH1129 altarsH4196 in the houseH1004 of the LORD,H3068 of whichH834 the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "In JerusalemH3389 will I putH7760 my name.H8034",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6029,8 +6057,12 @@
                     "text": "And he setH7760 a graven imageH6459 of the groveH842 thatH834 he had madeH6213 in the house,H1004 of whichH834 the LORDH3068 saidH559 toH413 David,H1732 and toH413 SolomonH8010 his son,H1121 In thisH2088 house,H1004 and in Jerusalem,H3389 whichH834 I have chosenH977 out of allH4480 tribesH7626 of Israel,H3478 will I putH7760 my nameH8034 for ever:H5769",
                     "segments": [
                         {
-                            "text": "And he setH7760 a graven imageH6459 of the groveH842 thatH834 he had madeH6213 in the house,H1004 of whichH834 the LORDH3068 saidH559 toH413 David,H1732 and toH413 SolomonH8010 his son,H1121 In thisH2088 house,H1004 and in Jerusalem,H3389 whichH834 I have chosenH977 out of allH4480 tribesH7626 of Israel,H3478 will I putH7760 my nameH8034 for ever:H5769",
+                            "text": "And he setH7760 a graven imageH6459 of the groveH842 thatH834 he had madeH6213 in the house,H1004 of whichH834 the LORDH3068 saidH559 toH413 David,H1732 and toH413 SolomonH8010 his son,H1121 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "In thisH2088 house,H1004 and in Jerusalem,H3389 whichH834 I have chosenH977 out of allH4480 tribesH7626 of Israel,H3478 will I putH7760 my nameH8034 for ever:H5769",
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6040,7 +6072,7 @@
                     "segments": [
                         {
                             "text": "NeitherH3808 will I make the feetH7272 of IsraelH3478 moveH5110 any moreH3254 out ofH4480 the landH127 whichH834 I gaveH5414 their fathers;H1 onlyH7535 ifH518 they will observeH8104 to doH6213 according to allH3605 thatH834 I have commandedH6680 them, and according to allH3605 the lawH8451 thatH834 my servantH5650 MosesH4872 commandedH6680 them.",
-                            "redLetter": false
+                            "redLetter": true
                         }
                     ]
                 },
@@ -6699,8 +6731,12 @@
                     "text": "And the LORDH3068 said,H559 I will removeH5493 JudahH3063 alsoH1571 out ofH4480 my sight,H6440 asH834 I have removedH5493 Israel,H3478 and will cast offH3988 thisH2063 cityH5892 JerusalemH3389 whichH834 I have chosen,H977 and the houseH1004 of whichH834 I said,H559 My nameH8034 shall beH1961 there.H8033",
                     "segments": [
                         {
-                            "text": "And the LORDH3068 said,H559 I will removeH5493 JudahH3063 alsoH1571 out ofH4480 my sight,H6440 asH834 I have removedH5493 Israel,H3478 and will cast offH3988 thisH2063 cityH5892 JerusalemH3389 whichH834 I have chosen,H977 and the houseH1004 of whichH834 I said,H559 My nameH8034 shall beH1961 there.H8033",
+                            "text": "And the LORDH3068 said,H559 ",
                             "redLetter": false
+                        },
+                        {
+                            "text": "I will removeH5493 JudahH3063 alsoH1571 out ofH4480 my sight,H6440 asH834 I have removedH5493 Israel,H3478 and will cast offH3988 thisH2063 cityH5892 JerusalemH3389 whichH834 I have chosen,H977 and the houseH1004 of whichH834 I said,H559 My nameH8034 shall beH1961 there.H8033",
+                            "redLetter": true
                         }
                     ]
                 },
