@@ -1,3 +1,4 @@
+import OfflineDownload from './OfflineDownload';
 import { useState, useEffect } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faSun, faMoon } from '@fortawesome/free-solid-svg-icons';
@@ -335,6 +336,7 @@ const formattedTime = today.toLocaleTimeString('en-US', {
                         Continue Reading
 
                     </button>
+                    <OfflineDownload />
 
                 </div>
 

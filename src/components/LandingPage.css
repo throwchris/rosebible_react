@@ -396,3 +396,42 @@
     opacity: 0.8;
     font-variant-numeric: tabular-nums;
 }
+
+/* OFFLINE BIBLE DOWNLOAD */
+
+.offline-download {
+    width: 100%;
+    text-align: center;
+}
+
+.offline-download button {
+    width: 100%;
+}
+
+.offline-download button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.offline-progress {
+    width: 90%;
+    height: 10px;
+    margin-top: 12px;
+    accent-color: #990000;
+}
+
+.offline-message {
+    font-size: 13px;
+    margin-top: 6px;
+    color: inherit;
+}
+
+.offline-ready {
+    color: #16a34a;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.dark-mode .offline-ready {
+    color: #86efac;
+}

@@ -3,7 +3,11 @@ import { oldTestament, newTestament } from './books';
 // DISCOVER BIBLE JSON FILES
 
 const bookFiles = import.meta.glob(
-    ['./*.json', '!./strongs-*.json'],
+    [
+        './*.json',
+        '!./strongs-*.json',
+        '!./*_backup.json'
+    ],
     { import: 'default' }
 );
 
