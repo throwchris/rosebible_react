@@ -395,7 +395,14 @@ function App() {
         setShowSearchModal(false);
 
     }
+     
+    function handleDailyScriptureSelect(scripture) {
 
+        handleContinueReading();
+    
+        handleSearchSelect(scripture);
+    
+    }
 
     // LANDING PAGE
 
@@ -410,6 +417,7 @@ function App() {
                     season={season}
                     onSelectTestament={handleTestamentSelect}
                     onContinueReading={handleContinueReading}
+                    onSelectScripture={handleDailyScriptureSelect}
                     onToggleDarkMode={() => setDarkMode(!darkMode)}
                 />
 

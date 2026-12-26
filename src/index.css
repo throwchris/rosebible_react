@@ -998,5 +998,80 @@ body {
     text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
 }
 
+/* DAILY SCRIPTURE DATE */
+
+.rose-landing-date {
+  font-size: 14px;
+  font-weight: 500;
+  color: inherit;
+  opacity: 0.8;
+  margin-bottom: 12px;
+}
+
+
+/* CLICKABLE DAILY SCRIPTURE */
+
+.rose-landing-scripture .rose-scripture-link {
+  display: block;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: inherit;
+  font-family: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+
+
+/* SCRIPTURE TEXT */
+
+.rose-landing-scripture .rose-daily-text {
+  display: block;
+  font-size: clamp(16px, 4vw, 20px);
+  font-style: italic;
+  line-height: 1.5;
+  color: inherit;
+  margin-bottom: 10px;
+}
+
+
+/* SCRIPTURE REFERENCE */
+
+.rose-landing-scripture .rose-daily-reference {
+  display: block;
+  color: #2563eb;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.dark-mode .rose-landing-scripture .rose-daily-reference {
+  color: #93c5fd;
+}
+
+.rose-scripture-link:hover .rose-daily-reference {
+  text-decoration: underline;
+}
+
+/* DAILY SCRIPTURE SEGMENTS */
+
+.rose-daily-text .daily-segment {
+  display: inline;
+  color: inherit;
+  font: inherit;
+}
+
+
+/* RED-LETTER DAILY SCRIPTURE */
+
+.rose-daily-text .daily-red-letter {
+  color: #bb0000;
+}
+
+
+.dark-mode .rose-daily-text .daily-red-letter {
+  color: #ff5555;
+}
 
 

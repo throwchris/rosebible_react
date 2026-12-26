@@ -385,3 +385,14 @@
         transition: none;
     }
 }
+
+/* LANDING PAGE LOCAL TIME */
+
+.rose-landing-time {
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 4px;
+    color: inherit;
+    opacity: 0.8;
+    font-variant-numeric: tabular-nums;
+}
